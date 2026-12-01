@@ -17,3 +17,9 @@ HTML e CSS estáticos, sem build: a raiz do repositório é a raiz do site.
 - `404.html` e `.htaccess` (página de erro, compressão, cache e cabeçalhos de segurança).
 - Quando a app sair: pôr o link da App Store nos botões `#app-store` e acrescentar
   `<meta name="apple-itunes-app" content="app-id=…">` no `<head>` da página inicial.
+
+## Cache
+
+O `.htaccess` guarda o CSS e o JS uma semana no browser. Por isso, depois de mudar `style.css` ou
+`app.js`, corre `./bump-assets.sh` antes do commit: põe uma versão nova nos links e os browsers
+vão buscar os ficheiros novos.
