@@ -2,7 +2,7 @@
 // the pricing switch, the lines carousel and section entrances.
 (() => {
   // Version of the cactus images (set by bump-assets.sh), so browsers fetch new ones.
-  const ART_V = '7e2840be';
+  const ART_V = '3f5be30d';
   const root = document.documentElement;
   requestAnimationFrame(() => root.classList.add('loaded'));
 
