@@ -75,7 +75,16 @@
     const waterOut = document.getElementById('water-out');
     const sittingOut = document.getElementById('sitting-out');
 
-    Object.keys(moods).forEach((k) => { new Image().src = `img/cactus/state-${k}.png`; });
+    // Fetch the other states only when the stage gets near the screen.
+    const warm = () => Object.keys(moods).forEach((k) => { new Image().src = `img/cactus/state-${k}.png`; });
+    if ('IntersectionObserver' in window) {
+      const near = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) { warm(); near.disconnect(); }
+      }, { rootMargin: '600px 0px' });
+      near.observe(stage);
+    } else {
+      warm();
+    }
 
     let current = '';
     const show = (file, mood) => {
