@@ -1,8 +1,31 @@
-// Cactoo site: the "try the cactus" stage, section entrances and the hero reveal.
+// Cactoo site: hero reveal, feature tabs, the "try the cactus" stage,
+// the pricing switch, the lines carousel and section entrances.
 (() => {
   const root = document.documentElement;
   requestAnimationFrame(() => root.classList.add('loaded'));
 
+  /* ---------- Feature tabs ---------- */
+  const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+  function select(tab, focus) {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(tab));
+    tab.addEventListener('keydown', (e) => {
+      const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!step) return;
+      e.preventDefault();
+      select(tabs[(i + step + tabs.length) % tabs.length], true);
+    });
+  });
+
+  /* ---------- Try the cactus ---------- */
   // Moods per render, exported by the app (SiteArtExporter): w = water step, s = sitting step.
   const moods = {
     'w0-s0': 'parched', 'w0-s1': 'parched', 'w0-s2': 'parched', 'w0-s3': 'sleepy', 'w0-s4': 'asleep',
@@ -15,16 +38,19 @@
   const lines = {
     thriving: 'Olha-me esta flor. Somos uma equipa imparável.',
     happy: 'Tudo verde por aqui. Continua assim.',
-    okay: 'Um golinho não fazia mal a nenhum de nós.',
     thirsty: 'Eu sou um cacto e até eu bebo mais água que tu.',
     parched: 'Isto já não é sede, é um deserto. Água, por favor!',
     restless: 'Levanta-te. Eu não posso, mas tu podes.',
-    sleepy: 'Há uma aranha a mudar-se para o meu braço…',
+    sleepy: 'Se não te levantares, vou dormir uma sesta.',
     asleep: 'Zzz… (levanta-te para me acordar)',
   };
   const names = {
-    thriving: 'a florir', happy: 'feliz', okay: 'mais ou menos', thirsty: 'com sede',
-    parched: 'a secar', restless: 'inquieto', sleepy: 'com sono', asleep: 'a dormir',
+    thriving: 'A florir', happy: 'Feliz', thirsty: 'Com sede', parched: 'A secar',
+    restless: 'Inquieto', sleepy: 'Com sono', asleep: 'A dormir',
+  };
+  const dots = {
+    thriving: '#E0B53A', happy: '#3E7F52', thirsty: '#DE8D6C', parched: '#B25A39',
+    restless: '#8A847A', sleepy: '#8A847A', asleep: '#5F5A53',
   };
   const alts = {
     thriving: 'O cacto verde, com uma flor no topo',
@@ -39,58 +65,76 @@
   const sittingMin = [0, 30, 55, 80, 110];
 
   const stage = document.getElementById('stage');
-  const img = document.getElementById('cactus');
-  const line = document.getElementById('line');
   const water = document.getElementById('water');
   const sitting = document.getElementById('sitting');
-  const waterOut = document.getElementById('water-out');
-  const sittingOut = document.getElementById('sitting-out');
-  const moodOut = document.getElementById('mood');
-  const bloom = document.getElementById('bloom');
-  if (!stage || !water || !sitting) return;
+  if (stage && water && sitting) {
+    const img = document.getElementById('cactus');
+    const line = document.getElementById('line');
+    const moodOut = document.getElementById('mood');
+    const moodDot = document.getElementById('mood-dot');
+    const waterOut = document.getElementById('water-out');
+    const sittingOut = document.getElementById('sitting-out');
 
-  // Warm the cache so the swap is instant.
-  Object.keys(moods).concat(['bloom']).forEach((k) => {
-    const pre = new Image();
-    pre.src = `img/cactus/${k === 'bloom' ? 'bloom' : 'state-' + k}.png`;
-  });
+    Object.keys(moods).forEach((k) => { new Image().src = `img/cactus/state-${k}.png`; });
 
-  let current = '';
-  function show(file, mood) {
-    if (file === current) return;
-    current = file;
-    img.classList.add('swap');
-    setTimeout(() => {
-      img.src = `img/cactus/${file}.png`;
-      img.alt = alts[mood] || alts.happy;
-      img.classList.remove('swap');
-    }, 120);
-    stage.dataset.mood = mood;
-    line.textContent = lines[mood];
-    moodOut.textContent = `Estado: ${names[mood]}`;
+    let current = '';
+    const show = (file, mood) => {
+      if (file === current) return;
+      current = file;
+      img.classList.add('swap');
+      setTimeout(() => {
+        img.src = `img/cactus/${file}.png`;
+        img.alt = alts[mood];
+        img.classList.remove('swap');
+      }, 110);
+      stage.dataset.mood = mood;
+      line.textContent = lines[mood];
+      moodOut.textContent = names[mood];
+      moodDot.style.background = dots[mood];
+    };
+    const update = () => {
+      const w = Number(water.value);
+      const s = Number(sitting.value);
+      waterOut.textContent = `${waterML[w]} de 2000 ml`;
+      water.setAttribute('aria-valuetext', `${waterML[w]} ml de 2000 ml`);
+      sittingOut.textContent = `${sittingMin[s]} min`;
+      sitting.setAttribute('aria-valuetext', `${sittingMin[s]} minutos sentado`);
+      const key = `w${w}-s${s}`;
+      show(`state-${key}`, moods[key]);
+    };
+    water.addEventListener('input', update);
+    sitting.addEventListener('input', update);
+    document.getElementById('bloom').addEventListener('click', () => {
+      water.value = 4;
+      sitting.value = 0;
+      update();
+      show('bloom', 'thriving');
+    });
   }
 
-  function update() {
-    const w = Number(water.value);
-    const s = Number(sitting.value);
-    waterOut.innerHTML = `${waterML[w]} <small>de 2000 ml</small>`;
-    water.setAttribute('aria-valuetext', `${waterML[w]} ml de 2000 ml`);
-    sittingOut.innerHTML = `${sittingMin[s]} min <small>sentado (limite de 45 min)</small>`;
-    sitting.setAttribute('aria-valuetext', `${sittingMin[s]} minutos sentado`);
-    const key = `w${w}-s${s}`;
-    show(`state-${key}`, moods[key]);
-  }
+  /* ---------- Pricing switch ---------- */
+  const periods = {
+    month: { price: '1,99 € <small>/mês</small>', note: 'Cancelas quando quiseres.', tag: 'Mensal' },
+    year: { price: '9,99 € <small>/ano</small>', note: 'Cerca de 0,83 € por mês.', tag: 'Poupa 58%' },
+  };
+  const switchBtns = document.querySelectorAll('.switch button');
+  switchBtns.forEach((btn) => btn.addEventListener('click', () => {
+    switchBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+    const p = periods[btn.dataset.period];
+    document.getElementById('plan-price').innerHTML = p.price;
+    document.getElementById('plan-note').textContent = p.note;
+    document.getElementById('plan-tag').textContent = p.tag;
+  }));
 
-  water.addEventListener('input', update);
-  sitting.addEventListener('input', update);
-  bloom.addEventListener('click', () => {
-    water.value = 4;
-    sitting.value = 0;
-    update();
-    show('bloom', 'thriving');
-  });
+  /* ---------- Lines carousel ---------- */
+  const scroller = document.getElementById('scroller');
+  document.querySelectorAll('.scroll-btns button').forEach((btn) => btn.addEventListener('click', () => {
+    const card = scroller.querySelector('.quote');
+    const step = card ? card.getBoundingClientRect().width + 16 : 300;
+    scroller.scrollBy({ left: step * Number(btn.dataset.dir), behavior: 'smooth' });
+  }));
 
-  // Section entrances: heading, then text, then picture.
+  /* ---------- Section entrances ---------- */
   const items = document.querySelectorAll('.reveal');
   if (!('IntersectionObserver' in window)) {
     items.forEach((el) => el.classList.add('in'));
@@ -101,10 +145,10 @@
       if (!entry.isIntersecting) return;
       const el = entry.target;
       const siblings = Array.from(el.parentElement.querySelectorAll(':scope > .reveal'));
-      el.style.transitionDelay = `${Math.min(siblings.indexOf(el), 6) * 75}ms`;
+      el.style.transitionDelay = `${Math.min(siblings.indexOf(el), 6) * 70}ms`;
       el.classList.add('in');
       io.unobserve(el);
     });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
   items.forEach((el) => io.observe(el));
 })();

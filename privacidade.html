@@ -5,31 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Política de privacidade — Cactoo</title>
   <meta name="description" content="Que dados a app Cactoo usa, onde ficam e o que acontece com os anúncios da versão gratuita.">
-  <meta name="theme-color" content="#3E7F52">
+  <meta name="theme-color" content="#0E0E0D">
   <link rel="icon" href="img/favicon.png">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#texto">Saltar para o texto</a>
-<header class="doc-top">
-  <div class="bar">
-    <a class="home" href="index.html"><img src="img/icon.png" alt="" width="30" height="30">Cactoo</a>
-    <nav aria-label="Documentos">
-      <a href="privacidade.html" aria-current="page">Privacidade</a>
-      <a href="termos.html">Termos</a>
-      <a class="hide-s" href="index.html#perguntas">Perguntas</a>
+<header class="doc-hero">
+  <div class="container">
+    <nav class="nav" aria-label="Principal">
+      <a class="brand" href="index.html"><img src="img/icon.png" alt="" width="30" height="30">Cactoo</a>
+      <div class="nav-links">
+        <a href="privacidade.html" aria-current="page">Privacidade</a>
+        <a href="termos.html">Termos</a>
+        <a href="index.html#perguntas">Perguntas</a>
+        <a class="pill pill--light pill--sm" href="index.html">Conhecer a app</a>
+      </div>
     </nav>
-  </div>
-  <div class="head">
-    <div>
-    <h1>Política de privacidade</h1>
-    <p class="updated">Em vigor desde 1 de dezembro de 2026.</p>
+    <div class="head">
+      <div>
+        <h1>Política de privacidade</h1>
+        <p class="updated">Em vigor desde 1 de dezembro de 2026.</p>
+      </div>
+      <img class="breathe" src="img/cactus/look-office.png" alt="O cacto de gravata e óculos, com uma caneca de café" width="360" height="450">
     </div>
-    <img class="breathe" src="img/cactus/look-office.png" alt="O cacto de gravata e óculos, com uma caneca de café" width="360" height="450">
   </div>
+  <div class="glowwrap" aria-hidden="true"><div class="horizon"></div></div>
 </header>
 
-<main class="doc grid" id="texto">
+<main class="light doc" id="texto">
+  <div class="container layout">
   <aside class="summary" aria-labelledby="resumo">
     <h2 id="resumo">Em resumo</h2>
     <ul>
@@ -112,25 +118,26 @@
     <h2>Alterações a esta política</h2>
     <p>Se mudarmos esta política, atualizamos a data no topo desta página. Se a mudança for importante, avisamos na app.</p>
   </article>
+  </div>
 </main>
 
 <footer class="foot">
-  <div class="wrap grid links">
-    <div class="reach">
-      <a href="mailto:support@cactooapp.com">support@cactooapp.com</a>
-      <a href="termos.html">Termos de utilização</a>
+  <div class="container">
+    <div class="foot-top">
+      <div>
+        <a class="brand" href="index.html"><img src="img/icon.png" alt="" width="30" height="30">Cactoo</a>
+        <p class="tagline">O cacto de escritório que te põe a beber água e a levantar.</p>
+      </div>
+      <div><h4>App</h4><ul><li><a href="index.html#funcionalidades">Funcionalidades</a></li><li><a href="index.html#experimenta">Experimentar</a></li><li><a href="index.html#precos">Preços</a></li></ul></div>
+      <div><h4>Ajuda</h4><ul><li><a href="index.html#perguntas">Perguntas</a></li><li><a href="mailto:support@cactooapp.com">support@cactooapp.com</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="privacidade.html">Privacidade</a></li><li><a href="termos.html">Termos</a></li><li><a href="privacidade.html#anuncios">Anúncios</a></li></ul></div>
     </div>
-    <nav aria-label="Rodapé">
-      <a href="index.html">Início</a>
-      <a href="index.html#precos">Preços</a>
-      <a href="index.html#perguntas">Perguntas</a>
-    </nav>
+    <div class="foot-bottom">
+      <span>© 2026 Cactoo, por <a href="https://eduardofercosta.com">Eduardo Fernandes da Costa</a>. iPhone e App Store são marcas da Apple Inc.</span>
+      <a href="#texto">Voltar ao topo</a>
+    </div>
   </div>
-  <div class="wrap legal">
-    <span>© 2026 Cactoo, por <a href="https://eduardofercosta.com">Eduardo Fernandes da Costa</a>. iPhone e App Store são marcas da Apple Inc.</span>
-    <a href="#texto">Voltar ao topo</a>
-  </div>
-  <p class="giant" aria-hidden="true">Cactoo</p>
 </footer>
+<script>requestAnimationFrame(() => document.documentElement.classList.add('loaded'))</script>
 </body>
 </html>
