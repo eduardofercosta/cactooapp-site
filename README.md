@@ -1,0 +1,9 @@
+# cactooapp.com
+
+Site da app Cactoo: página de divulgação, política de privacidade e termos de utilização.
+HTML e CSS estáticos, sem build: a raiz do repositório é a raiz do site.
+
+- `index.html`, `privacidade.html`, `termos.html`
+- `style.css`, `app.js`
+- `img/cactus/`: o cacto exportado pela própria app (`CACTO_EXPORT_SITE=1`, em Debug)
+- `img/shots/`, `video/`: capturas e gravação do simulador

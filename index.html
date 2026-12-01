@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cactoo — o cacto que te põe a beber água e a levantar</title>
+  <meta name="description" content="A Cactoo é uma app para iPhone com um cacto de escritório, um bocado sarcástico, que seca quando te esqueces de beber água e adormece quando ficas sentado demasiado tempo.">
+  <meta name="theme-color" content="#F6F4EF">
+  <meta property="og:title" content="Cactoo — Bebe água. Levanta-te.">
+  <meta property="og:description" content="Um cacto de escritório que seca se não beberes e adormece se não te levantares. Para iPhone.">
+  <meta property="og:image" content="img/cactus/look-santos.png">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="hero" id="topo">
+  <div class="band" aria-hidden="false">
+    <div class="topbar">
+      <a class="wordmark" href="#topo"><img src="img/icon.png" alt="" width="30" height="30">Cactoo</a>
+      <nav class="tab" aria-label="Principal">
+        <a href="#experimenta">Experimenta</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#precos">Preços</a>
+        <a href="#perguntas">Perguntas</a>
+      </nav>
+      <span class="spacer"></span>
+      <a class="btn store" href="#app-store">Em breve na App Store</a>
+    </div>
+    <div class="tile t-water"><img class="breathe" src="img/cactus/bloom.png" alt="O cacto a florir, com as duas metas do dia cumpridas" width="360" height="450"></div>
+    <div class="tile tile--wide t-terra"><img class="breathe" src="img/cactus/look-santos.png" alt="O cacto num vaso de azulejo azul, com um manjerico ao lado" width="360" height="450"></div>
+    <div class="tile tile--tall tile--shot t-sand hide-s"><video src="video/app-beber.mp4" poster="img/shots/home-light.png" autoplay muted loop playsinline preload="metadata" aria-label="Gravação da app: tocar em Beber enche a água e o cacto reage"></video></div>
+    <div class="tile t-gold"><img class="breathe" src="img/cactus/look-barrel-ceramic.png" alt="Um cacto redondo num vaso de cerâmica" width="360" height="450"></div>
+    <div class="tile t-green hide-s"><img class="breathe" src="img/cactus/look-office.png" alt="O cacto de gravata e óculos, com uma caneca de café" width="360" height="450"></div>
+    <div class="tile t-sand"><img class="breathe" src="img/cactus/state-w0-s0.png" alt="O cacto seco e castanho, cheio de sede" width="360" height="450"></div>
+    <div class="tile t-night hide-s"><img class="breathe" src="img/cactus/state-w3-s4.png" alt="O cacto a dormir no vaso, com teias de aranha" width="360" height="450"></div>
+    <div class="tile t-water"><img class="breathe" src="img/cactus/look-tall-azulejo.png" alt="Um cacto alto num vaso de azulejo" width="360" height="450"></div>
+    <div class="tile t-gold hide-s"><img class="breathe" src="img/cactus/look-lime-pink.png" alt="Um cacto lima de óculos de sol, num vaso cor-de-rosa" width="360" height="450"></div>
+    <div class="tile t-terra hide-s"><img class="breathe" src="img/cactus/look-christmas.png" alt="O cacto com gorro de Natal e luzes" width="360" height="450"></div>
+  </div>
+
+  <div class="masthead" id="conteudo">
+    <p class="standfirst after">Um cacto de escritório, um bocado sarcástico, que seca quando te esqueces de beber e adormece quando ficas sentado demasiado tempo.</p>
+    <div>
+      <h1><span class="line"><span>Bebe água.</span></span><span class="line"><span>Levanta-te.</span></span></h1>
+      <div class="actions after">
+        <a class="btn" href="#experimenta">Experimentar o cacto</a>
+        <span class="soon" id="app-store">Para iPhone (iOS 17 ou mais recente). Em breve na App Store.</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- The live thing: the app's real renders, chosen by water and time sitting. -->
+  <section class="chapter try" id="experimenta" aria-labelledby="try-title">
+    <div class="wrap grid">
+      <div class="stage" id="stage" data-mood="happy">
+        <div class="bubble" aria-live="polite"><b>Picos</b><p id="line">Tudo verde por aqui. Continua assim.</p></div>
+        <figure><img id="cactus" src="img/cactus/state-w3-s0.png" alt="O cacto, verde e bem-disposto" width="360" height="450"></figure>
+      </div>
+      <div class="controls">
+        <h2 id="try-title" class="reveal">Experimenta o cacto</h2>
+        <p class="reveal">Este é o cacto da app, desenhado pelo mesmo código. Mexe nos controlos como se fosse o teu dia de trabalho.</p>
+
+        <div class="ctl reveal">
+          <h3>A água muda-lhe a cor.</h3>
+          <p>Verde quando bebes a horas, oliva com sede, castanho e seco quando te esqueces. Às 9h com o copo vazio ainda não se zanga: compara com o que já devias ter bebido.</p>
+          <output id="water-out" for="water">1500 <small>de 2000 ml</small></output>
+          <label class="sr" for="water" style="position:absolute;left:-999px">Água bebida hoje</label>
+          <input id="water" type="range" min="0" max="4" step="1" value="3" aria-valuetext="1500 ml de 2000 ml">
+        </div>
+
+        <div class="ctl reveal">
+          <h3>Ficar sentado cansa-o.</h3>
+          <p>Ao passar o teu limite fica mais pequeno, afunda-se, ganha pó e olheiras. Ao dobro do limite, adormece no vaso. Levanta-te para o acordar.</p>
+          <output id="sitting-out" for="sitting">0 min <small>sentado (limite de 45 min)</small></output>
+          <label for="sitting" style="position:absolute;left:-999px">Tempo sentado</label>
+          <input id="sitting" type="range" min="0" max="4" step="1" value="0" aria-valuetext="0 minutos sentado">
+          <p class="mood" id="mood">Estado: feliz</p>
+        </div>
+
+        <div class="ctl reveal">
+          <h3>As duas metas, uma flor.</h3>
+          <p>Bebe a água toda e faz as pausas todas: o cacto floresce e o dia ganha um selo dourado.</p>
+          <button class="btn" type="button" id="bloom">Cumprir o dia</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter day" id="como-funciona" aria-labelledby="day-title">
+    <div class="wrap grid">
+      <div class="text">
+        <h2 id="day-title" class="big reveal">Um dia com o Picos</h2>
+        <p class="lead reveal">Dizes-lhe o teu horário uma vez. Ele trata de te lembrar, só nesse horário, e nunca ao fim de semana se não quiseres.</p>
+        <ul class="facts">
+          <li class="reveal"><strong>Lembra-te de beber.</strong> A cada 45, 60, 90 ou 120 minutos, até cumprires a meta. Depois cala-se.</li>
+          <li class="reveal"><strong>Lembra-te de te levantar.</strong> Quando passas o teu limite sentado. O iPhone conta os passos e percebe sozinho quando já te mexeste.</li>
+          <li class="reveal"><strong>Responde na própria notificação.</strong> «+250 ml» e «Levantar» registam sem abrir a app.</li>
+          <li class="reveal"><strong>Fala contigo.</strong> 36 frases, de «Eu sou um cacto e até eu bebo mais água que tu» a «Há uma aranha a mudar-se para o meu braço…».</li>
+        </ul>
+      </div>
+      <figure class="shot reveal">
+        <img src="img/shots/home-light.png" alt="O ecrã Hoje: o cacto, 1250 de 2000 ml de água e 3 de 6 pausas" width="414" height="900" loading="lazy">
+        <figcaption class="caption">O ecrã Hoje, tal como aparece no iPhone.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="chapter widgets" aria-labelledby="widgets-title">
+    <div class="wrap grid">
+      <div class="text">
+        <h2 id="widgets-title" class="big reveal">Sem abrir a app</h2>
+        <p class="lead reveal">Widgets no ecrã principal e no ecrã bloqueado, com botões que registam a água e as pausas. E a Siri também ajuda:</p>
+        <ul class="siri reveal">
+          <li>Beber um copo no Cacto</li>
+          <li>Levantar no Cacto</li>
+        </ul>
+      </div>
+      <div class="pics">
+        <figure class="reveal">
+          <img src="img/shots/widget-medium.png" alt="O widget médio: 1250 de 2000 ml, 3 de 6 pausas e os botões Beber e Levantar" width="1000" height="473" loading="lazy">
+          <figcaption class="caption">O widget médio, com os botões Beber e Levantar.</figcaption>
+        </figure>
+        <figure class="phone reveal">
+          <img src="img/shots/home-dark.png" alt="A app no modo escuro" width="414" height="900" loading="lazy">
+          <figcaption class="caption">No modo escuro.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter wardrobe" aria-labelledby="wardrobe-title">
+    <div class="wrap">
+      <h2 id="wardrobe-title" class="big reveal">Um cacto à tua medida</h2>
+      <p class="lead reveal">Escolhe a espécie, a cor e o vaso, do terracota ao azulejo. Nos Santos Populares ganha um manjerico; no Natal, um gorro.</p>
+      <ul class="counts">
+        <li class="reveal"><b>3</b> espécies</li>
+        <li class="reveal"><b>6</b> vasos</li>
+        <li class="reveal"><b>24</b> acessórios</li>
+        <li class="reveal"><b>16</b> flores por ano</li>
+      </ul>
+      <div class="pots">
+        <figure class="reveal"><img src="img/cactus/look-tall-azulejo.png" alt="Cacto alto em vaso de azulejo" width="360" height="450" loading="lazy"><figcaption>Alto, vaso de azulejo</figcaption></figure>
+        <figure class="reveal"><img src="img/cactus/look-agave-concrete.png" alt="Cacto cor de agave, de auscultadores, em vaso de betão" width="360" height="450" loading="lazy"><figcaption>Agave, auscultadores</figcaption></figure>
+        <figure class="reveal"><img src="img/cactus/look-lime-pink.png" alt="Cacto lima de óculos de sol em vaso cor-de-rosa" width="360" height="450" loading="lazy"><figcaption>Lima, óculos de sol</figcaption></figure>
+        <figure class="reveal"><img src="img/cactus/look-classic.png" alt="Cacto no estilo Clássico, de gorro e cachecol" width="360" height="450" loading="lazy"><figcaption>Estilo Clássico</figcaption></figure>
+        <figure class="reveal"><img src="img/cactus/look-bloom-queen.png" alt="Cacto com a flor Rainha da noite e laço" width="360" height="450" loading="lazy"><figcaption>Rainha da noite</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter private" aria-labelledby="private-title">
+    <div class="wrap grid">
+      <h2 id="private-title" class="big reveal">Os teus dados ficam no iPhone</h2>
+      <div class="body">
+        <p class="lead reveal">Não há conta, nem login, nem servidor nosso. A água, as pausas, os passos e as flores ficam guardados no teu iPhone.</p>
+        <p class="reveal">A versão gratuita mostra um cartão de anúncio no ecrã Hoje, através do Google AdMob. Antes de qualquer pedido, a app explica o que isso quer dizer e pergunta-te. Se recusares, os anúncios continuam, só menos personalizados. Com o Premium não há anúncios.</p>
+        <p class="reveal"><a href="privacidade.html">Ler a política de privacidade</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter pricing" id="precos" aria-labelledby="price-title">
+    <div class="wrap">
+      <div class="plans">
+        <h2 id="price-title" class="reveal">Grátis, ou um pouco mais</h2>
+        <article class="plan p-free reveal">
+          <div class="in">
+            <h3>Grátis</h3>
+            <p class="price">0 €</p>
+            <ul>
+              <li>Água, pausas e o cacto</li>
+              <li>Lembretes e widgets</li>
+              <li>Um cartão de anúncio no ecrã Hoje</li>
+            </ul>
+          </div>
+          <a class="strip" href="#app-store">Descarregar</a>
+        </article>
+        <article class="plan p-month reveal">
+          <div class="in">
+            <h3>Mensal</h3>
+            <p class="price">1,99 € <small>/mês</small></p>
+            <ul>
+              <li>Sem anúncios</li>
+              <li>Histórico completo</li>
+              <li>Todos os vasos, cores e acessórios</li>
+            </ul>
+          </div>
+          <a class="strip" href="#app-store">Escolher na app</a>
+        </article>
+        <article class="plan p-year reveal">
+          <div class="in">
+            <h3>Anual</h3>
+            <p class="price">9,99 € <small>/ano</small></p>
+            <ul>
+              <li>Tudo o que o mensal tem</li>
+              <li>Cerca de 0,83 € por mês</li>
+              <li>Calendário com selos dourados</li>
+              <li>Tempo de pé e sentado por dia</li>
+              <li>8 ícones extra para a app</li>
+            </ul>
+          </div>
+          <a class="strip" href="#app-store">Escolher na app</a>
+        </article>
+        <article class="plan p-life reveal">
+          <div class="in">
+            <h3>Vitalício</h3>
+            <p class="price">37,99 €</p>
+            <ul>
+              <li>Pagas uma vez, é teu para sempre</li>
+              <li>Tudo o que o anual tem</li>
+              <li>Estilo Clássico e temas</li>
+              <li>As flores raras</li>
+              <li>Editar registos de qualquer dia</li>
+              <li>Estatísticas avançadas</li>
+            </ul>
+          </div>
+          <a class="strip" href="#app-store">Escolher na app</a>
+        </article>
+      </div>
+      <p class="fine">Preços em Portugal, com IVA. As compras são feitas pela App Store. As subscrições renovam-se sozinhas até as cancelares nas definições da tua conta Apple; podes cancelar quando quiseres.</p>
+    </div>
+  </section>
+
+  <section id="perguntas" aria-labelledby="faq-title">
+    <div class="faq-head"><h2 id="faq-title" class="reveal">Perguntas</h2></div>
+    <div class="qa grid"><h3 class="reveal">Preciso de criar conta?</h3><div class="reveal"><p>Não. Abres a app, dás um nome ao cacto, dizes quanta água queres beber e o teu horário. Mais nada.</p></div></div>
+    <div class="qa grid"><h3 class="reveal">Como sabe que me levantei?</h3><div class="reveal"><p>Com os passos que o iPhone já conta (Movimento e fitness). Uma pequena caminhada conta como pausa. Também podes tocar em «Levantar».</p><p>O iOS não deixa contar passos sem parar em segundo plano, por isso a app vê as caminhadas quando a voltas a abrir.</p></div></div>
+    <div class="qa grid"><h3 class="reveal">Quanta água devo beber?</h3><div class="reveal"><p>Na introdução, a app sugere uma meta a partir do teu peso, e podes mudá-la quando quiseres. A Cactoo é um lembrete simpático, não um conselho médico: se tens alguma condição de saúde, segue o que o teu médico te disser.</p></div></div>
+    <div class="qa grid"><h3 class="reveal">Vai encher-me de notificações?</h3><div class="reveal"><p>Só dentro do teu horário de trabalho e nos dias que escolheres. Quando cumpres a meta da água, deixa de te lembrar. Se dois lembretes calharem quase juntos, fica só um.</p></div></div>
+    <div class="qa grid"><h3 class="reveal">E os anúncios?</h3><div class="reveal"><p>Na versão gratuita há um cartão de anúncio no fim do ecrã Hoje, marcado como «Patrocinado». Nada de anúncios em ecrã inteiro. Com qualquer plano Premium desaparece.</p></div></div>
+    <div class="qa grid"><h3 class="reveal">Há para Android?</h3><div class="reveal"><p>Por agora não. A Cactoo é feita só para iPhone, com iOS 17 ou mais recente.</p></div></div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="wrap grid">
+      <div class="words">
+        <h2 id="cta-title" class="reveal">O teu cacto está à espera</h2>
+        <p class="reveal">A Cactoo chega em breve à App Store. Até lá, vai beber um copo de água. Ele agradece.</p>
+        <p class="reveal"><a class="btn" href="#experimenta">Voltar a experimentar</a></p>
+      </div>
+      <figure class="reveal"><img class="breathe" src="img/cactus/look-violet-black.png" alt="Um cacto violeta de coroa, num vaso preto" width="360" height="450" loading="lazy"></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap grid links">
+    <div class="reach">
+      <a href="mailto:support@cactooapp.com">support@cactooapp.com</a>
+      <a href="privacidade.html">Política de privacidade</a>
+      <a href="termos.html">Termos de utilização</a>
+    </div>
+    <nav aria-label="Rodapé">
+      <a href="#experimenta">Experimenta</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#precos">Preços</a>
+      <a href="#perguntas">Perguntas</a>
+      <a href="mailto:support@cactooapp.com?subject=Suporte%20Cactoo">Suporte</a>
+      <a href="privacidade.html#anuncios">Anúncios</a>
+    </nav>
+  </div>
+  <div class="wrap legal">
+    <span>© 2026 Cactoo, por <a href="https://eduardofercosta.com">Eduardo Fernandes da Costa</a>. iPhone e App Store são marcas da Apple Inc.</span>
+    <a href="#topo">Voltar ao topo</a>
+  </div>
+  <p class="giant" aria-hidden="true">Cactoo</p>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
