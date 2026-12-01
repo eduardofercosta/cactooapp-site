@@ -1,0 +1,335 @@
+{
+  "meta": {
+    "title": "Cactoo — Rappels pour boire de l’eau et faire des pauses sur iPhone",
+    "desc": "App iPhone qui te rappelle de boire de l’eau et de te lever au travail. Un cactus de bureau qui se dessèche si tu ne bois pas et s’endort si tu restes assis trop longtemps.",
+    "og_title": "Cactoo — Bois plus d’eau. Lève-toi plus souvent.",
+    "og_desc": "Un cactus de bureau qui se dessèche si tu ne bois pas et s’endort si tu ne te lèves pas. Rappels d’eau et de pauses pour iPhone.",
+    "og_alt": "Le cactus de Cactoo en fleur, avec le texte « Bois plus d’eau. Lève-toi plus souvent. », les badges de l’App Store et de Google Play, « Sans IA » et « Aucune donnée collectée ».",
+    "tw_desc": "Un cactus de bureau qui te rappelle de boire de l’eau et de te lever. Pour iPhone."
+  },
+  "og": {
+    "h1a": "Bois plus d’eau.",
+    "h1b": "Lève-toi plus souvent.",
+    "p": "Le cactus de bureau qui te rappelle de boire et de faire des pauses.",
+    "noai": "Sans IA",
+    "nodata": "Aucune donnée collectée"
+  },
+  "ld": {
+    "desc": "App iPhone avec un cactus de bureau qui te rappelle de boire de l’eau et de te lever pendant la journée de travail. Il se dessèche quand tu oublies de boire et s’endort quand tu restes assis trop longtemps.",
+    "os": "iOS 17 ou version ultérieure",
+    "subcat": "Hydratation et pauses",
+    "offer_free": "Gratuit",
+    "offer_month": "Premium mensuel",
+    "offer_year": "Premium annuel",
+    "offer_life": "Premium à vie",
+    "features": [
+      "Rappels pour boire de l’eau pendant tes heures de travail",
+      "Rappels pour te lever quand tu es assis depuis trop longtemps",
+      "Pauses détectées grâce aux pas de l’iPhone",
+      "Widgets et raccourcis Siri",
+      "Historique avec tampons et collection de fleurs",
+      "Garde-robe pour le cactus"
+    ]
+  },
+  "picos": "Picos",
+  "nav": {
+    "skip": "Aller au contenu",
+    "label": "Principal",
+    "features": "Fonctions",
+    "pricing": "Tarifs",
+    "faq": "Questions",
+    "download": "Télécharger",
+    "language": "Langue"
+  },
+  "hero": {
+    "h1a": "Bois plus d’eau.",
+    "h1b": "Lève-toi plus souvent.",
+    "sub": "Un cactus de bureau, un brin sarcastique, qui se dessèche quand tu oublies de boire et s’endort quand tu restes assis trop longtemps.",
+    "cta": "Essayer le cactus",
+    "note": "Bientôt sur iPhone (iOS 17 ou version ultérieure). La version Android suivra.",
+    "phone_alt": "L’écran Aujourd’hui de Cactoo : le cactus, 1 250 ml d’eau sur 2 000 et 3 pauses sur 6"
+  },
+  "stores": {
+    "as": "Bientôt sur l’App Store",
+    "gp": "Bientôt sur Google Play",
+    "label": "Boutiques"
+  },
+  "num": {
+    "accounts": "compte à créer",
+    "lines": "répliques du cactus",
+    "accessories": "accessoires",
+    "flowers": "fleurs par an"
+  },
+  "feat": {
+    "h2a": "Un cactus qui réagit",
+    "h2b": "à ta journée de travail.",
+    "sub": "Tu lui donnes tes horaires une fois. Il s’occupe du reste, et te laisse tranquille en dehors.",
+    "tab1": "Aujourd’hui",
+    "tab2": "Rappels",
+    "tab3": "Widgets",
+    "tab4": "Historique",
+    "tab5": "Garde-robe"
+  },
+  "p1": {
+    "h3": "Tout ce qui compte aujourd’hui, sur un seul écran.",
+    "p": "Le cactus en haut, l’eau et les pauses côte à côte. Un toucher sur « Boire » ou « Me lever » et il réagit aussitôt.",
+    "t1": "Sa couleur t’indique si tu as assez bu pour l’heure de la journée.",
+    "t2": "L’iPhone compte tes pas et remarque tout seul quand tu t’es levé.",
+    "t3": "Atteins les deux objectifs et le cactus fleurit.",
+    "alt": "L’écran Aujourd’hui en mode sombre"
+  },
+  "p2": {
+    "h3": "Il te le rappelle seulement quand c’est utile.",
+    "p": "Pendant tes horaires et les jours que tu choisis. Une fois l’objectif d’eau atteint, il se tait.",
+    "t1": "De l’eau toutes les 45, 60, 90 ou 120 minutes.",
+    "t2": "Un rappel pour te lever à la fin de ta limite assis.",
+    "t3": "Réponds directement dans la notification : « +250 ml » ou « Me lever ».",
+    "alt": "Les réglages des rappels d’eau et de lever"
+  },
+  "p3": {
+    "h3": "Note sans ouvrir l’app.",
+    "p": "Des widgets sur l’écran d’accueil et l’écran verrouillé, avec des boutons qui marchent directement.",
+    "t1": "Petit, moyen et trois tailles pour l’écran verrouillé.",
+    "t2": "Siri et Raccourcis : note un verre ou une pause à la voix.",
+    "t3": "Clairs ou sombres, assortis à ton iPhone.",
+    "alt": "Le widget moyen : 1 250 ml sur 2 000, 3 pauses sur 6 et les boutons Boire et Me lever"
+  },
+  "p4": {
+    "h3": "Tampons dorés, séries et fleurs.",
+    "p": "Chaque jour où tu atteins les deux objectifs te vaut un tampon. Les tampons débloquent une nouvelle collection de fleurs chaque année.",
+    "t1": "L’eau de la semaine dans un graphique, avec un résumé écrit.",
+    "t2": "Le calendrier du mois et le temps debout et assis de chaque jour.",
+    "t3": "La fleur la plus rare demande 250 tampons.",
+    "alt": "L’Historique : une série de 7 jours, 39 tampons et le graphique de la semaine"
+  },
+  "p5": {
+    "h3": "Un cactus sur mesure.",
+    "p": "Trois espèces, quatre couleurs, six pots (dont un en azulejos portugais) et 24 accessoires. Pour les fêtes de juin à Lisbonne, il reçoit un pot de basilic ; à Noël, un bonnet.",
+    "t1": "Deux styles de dessin : Moderne et Classique.",
+    "t2": "Les accessoires de fête sont gratuits pendant chaque fête.",
+    "t3": "Neuf icônes pour l’app, claires et sombres.",
+    "alt": "La garde-robe du cactus, avec le choix du style et de l’espèce"
+  },
+  "day": {
+    "h2a": "Une journée avec Picos,",
+    "h2b": "de 9 h à 18 h.",
+    "sub": "Le cactus suit tes horaires de travail et change selon ce que tu bois et ta façon de bouger. Voici ce que tu verras.",
+    "t1": "09:00",
+    "m1h": "Ta journée commence.",
+    "m1p": "Tes horaires commencent et Picos se réveille avec toi. Un verre vide à 9 h ne le fâche pas encore : il compare avec ce que tu aurais déjà dû boire.",
+    "t2": "11:30",
+    "m2h": "Tu as oublié de boire.",
+    "m2p": "Il vire au vert olive et un rappel arrive. Touche « +250 ml » dans la notification et c’est fait, sans ouvrir l’app.",
+    "t3": "15:30",
+    "m3h": "45 minutes assis.",
+    "m3p": "Il s’enfonce et prend la poussière. Tu vas chercher un café à pied : l’iPhone compte les pas et la pause s’enregistre toute seule.",
+    "t4": "18:00",
+    "m4h": "Journée réussie.",
+    "m4p": "Eau et pauses faites : le cactus fleurit et la journée gagne un tampon doré pour ta collection de fleurs."
+  },
+  "try": {
+    "h2a": "Essaie Picos",
+    "h2b": "juste ici.",
+    "sub": "C’est le cactus de l’app, dessiné par le même code. Règle l’eau et le temps assis comme si c’était ta journée.",
+    "water": "Eau bue aujourd’hui",
+    "water_init": "1 500 sur 2 000 ml",
+    "water_init_aria": "1 500 ml sur 2 000 ml",
+    "water_hint": "Vert quand tu bois à temps, olive quand il a soif, brun quand tu oublies.",
+    "sit": "Temps assis",
+    "sit_init": "0 min",
+    "sit_init_aria": "0 minute assis",
+    "sit_hint": "Avec une limite de 45 min : il s’enfonce, prend la poussière et, au double, s’endort.",
+    "bloom": "Réussir la journée"
+  },
+  "mini": {
+    "h1": "Sans compte",
+    "p1": "Tu donnes un nom au cactus, un objectif et tes horaires. C’est tout.",
+    "h2": "Données sur l’iPhone",
+    "p2": "L’eau, les pauses et les pas restent sur ton téléphone.",
+    "h3": "Siri et Raccourcis",
+    "p3": "Note un verre ou une pause rien qu’à la voix.",
+    "h4": "Mode sombre",
+    "p4": "Et texte agrandi, VoiceOver et Réduire les animations."
+  },
+  "lines": {
+    "h2a": "Il a toujours",
+    "h2b": "quelque chose à dire.",
+    "prev": "Répliques précédentes",
+    "next": "Répliques suivantes",
+    "label": "Répliques du cactus",
+    "c1": "Les deux objectifs atteints",
+    "q2": "Aujourd’hui, je suis presque jaloux de toi. Bon travail.",
+    "c2": "Bien hydraté",
+    "q3": "Ma langue se dessèche. Littéralement.",
+    "q4": "Je vois des mirages de verres d’eau.",
+    "q5": "On est assis depuis si longtemps que je prends la poussière.",
+    "c5": "Après la limite assis",
+    "q6": "Une araignée emménage dans mon bras…",
+    "q7": "Zzz… je rêve d’une chaise vide…",
+    "c7": "Endormi : lève-toi pour le réveiller"
+  },
+  "price": {
+    "h2a": "Gratuit pour toujours.",
+    "h2b": "Premium, si tu veux.",
+    "sub": "La version gratuite fait l’essentiel, sans publicité. Premium ouvre tout le reste.",
+    "switch": "Période de Premium",
+    "month": "Mensuel",
+    "year": "Annuel",
+    "fine": "Prix au Portugal, TVA comprise. Dans les autres pays, l’App Store affiche le prix local. Les achats se font via l’App Store. Les abonnements se renouvellent automatiquement jusqu’à ce que tu les résilies dans les réglages de ton compte Apple, et tu peux résilier quand tu veux."
+  },
+  "free": {
+    "h3": "Gratuit",
+    "who": "Pour commencer à boire plus d’eau dès demain.",
+    "price": "0 €",
+    "note": "Sans pub, sans compte.",
+    "l1": "L’eau, les pauses et le cactus",
+    "l2": "Des rappels pendant tes horaires",
+    "l3": "Widgets et Siri"
+  },
+  "prem": {
+    "who": "Pour qui veut le cactus en entier.",
+    "cta": "Essayer 7 jours gratuits",
+    "l1": "Historique complet, tampons et séries",
+    "l2": "Tous les pots, couleurs et accessoires",
+    "l3": "Style Classique, thèmes et 8 icônes en plus",
+    "l4": "Modifier les données de n’importe quel jour"
+  },
+  "life": {
+    "h3": "À vie",
+    "tag": "Un seul paiement",
+    "who": "Pour qui sait déjà qu’il va rester.",
+    "price": "69,99 €",
+    "note": "Sans renouvellement.",
+    "cta": "Choisir dans l’app",
+    "l1": "Tout ce qu’offre Premium",
+    "l2": "Les fleurs rares",
+    "l3": "Statistiques avancées"
+  },
+  "priv": {
+    "h2a": "Tes données",
+    "h2b": "restent sur l’iPhone.",
+    "sub": "Pas de compte, pas de connexion, pas de serveur à nous. Cactoo ne collecte aucune donnée.",
+    "cta": "Lire la politique de confidentialité",
+    "s1": "L’eau, les pauses et les pas.",
+    "l1": "Enregistrés et lus uniquement sur ton téléphone.",
+    "s2": "Ni pub ni pistage.",
+    "l2": "L’app n’a aucun système de publicité ni de statistiques, et tes données ne quittent pas ton téléphone.",
+    "s3": "Sans IA.",
+    "l3": "Les répliques du cactus et les bilans de la semaine sont écrits à la main, à partir de modèles."
+  },
+  "faq": {
+    "h2a": "Questions",
+    "h2b": "fréquentes.",
+    "sub": "Une autre question ? Écris à",
+    "q1": "Faut-il créer un compte ?",
+    "a1": "<p>Non. Tu ouvres l’app, tu donnes un nom au cactus, tu dis combien d’eau tu veux boire et quels sont tes horaires. C’est tout.</p>",
+    "q2": "Comment sait-il que je me suis levé ?",
+    "a2": "<p>Grâce aux pas que l’iPhone compte déjà (Mouvements et forme). Une petite marche compte comme une pause. Tu peux aussi toucher « Me lever ».</p><p>iOS ne permet pas de compter les pas en continu en arrière-plan, donc l’app voit tes marches quand tu la rouvres.</p>",
+    "q3": "Combien d’eau dois-je boire ?",
+    "a3": "<p>Lors de la configuration, l’app propose un objectif selon ton poids, et tu peux le changer quand tu veux. Cactoo est un rappel sympathique, pas un avis médical : si tu as un problème de santé, suis les conseils de ton médecin.</p>",
+    "q4": "Va-t-il me noyer sous les notifications ?",
+    "a4": "<p>Seulement pendant tes heures de travail et les jours que tu choisis. Une fois ton objectif d’eau atteint, il arrête de te le rappeler. Si deux rappels tombent presque en même temps, tu n’en reçois qu’un.</p>",
+    "q5": "Y a-t-il de la pub ou une collecte de données ?",
+    "a5": "<p>Non. Cactoo n’a ni pub, ni compte, ni serveur à nous. Tes données restent sur l’iPhone et l’app ne contient aucun système de publicité ou de statistiques. Les achats Premium sont gérés par Apple.</p>",
+    "q6": "Y a-t-il une version Android ?",
+    "a6": "<p>Elle arrive. Cactoo sort d’abord sur iPhone (iOS 17 ou version ultérieure), puis la version Android suivra sur Google Play.</p>"
+  },
+  "final": {
+    "h2a": "Ton cactus",
+    "h2b": "t’attend.",
+    "sub": "Cactoo arrive bientôt sur l’App Store, puis sur Google Play. En attendant, va boire un verre d’eau. Il te remercie.",
+    "again": "Essayer à nouveau",
+    "notify": "Préviens-moi à la sortie",
+    "subject": "Préviens-moi quand Cactoo sort"
+  },
+  "foot": {
+    "tagline": "Le cactus de bureau qui te fait boire de l’eau et te lever.",
+    "try": "Essayer",
+    "help": "Aide",
+    "legal": "Mentions",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "language": "Langue",
+    "by": "par",
+    "tm": "iPhone et App Store sont des marques d’Apple Inc.",
+    "top": "Retour en haut"
+  },
+  "legal": {
+    "skip": "Aller au texte",
+    "nav_cta": "Découvrir l’app",
+    "updated": "En vigueur depuis le 1er décembre 2026.",
+    "summary": "En bref",
+    "translation_note": "Ceci est une traduction du texte original en portugais, fournie pour plus de commodité. En cas de divergence, la version portugaise prévaut."
+  },
+  "e404": {
+    "title": "Page introuvable",
+    "home": "Accueil",
+    "h1a": "Cette page",
+    "h1b": "s’est endormie.",
+    "p": "Elle est restée assise trop longtemps. Retourne à l’accueil et emmène-la faire un tour.",
+    "cta": "Retour à l’accueil"
+  },
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "desc": "Politique de confidentialité de Cactoo : l’app ne collecte aucune donnée. Sans compte, sans pub, sans statistiques ; tes données restent sur l’iPhone.",
+    "img_alt": "Le cactus en cravate et lunettes, avec une tasse de café",
+    "summary": [
+      "<strong>Cactoo ne collecte aucune donnée.</strong> Pas de compte, de connexion, de serveur à nous, de pub ni de statistiques d’utilisation.",
+      "L’eau, les pauses, les pas et les préférences restent uniquement sur ton iPhone.",
+      "Nous n’utilisons pas d’IA et n’envoyons rien à des services tiers.",
+      "Les paiements Premium sont gérés par Apple. Nous ne voyons jamais tes données bancaires."
+    ],
+    "body": "<h2>Responsable</h2>\n<p>L’app Cactoo (« l’app ») est développée et publiée par <a href='https://eduardofercosta.com' rel='author'>Eduardo Fernandes da Costa</a>. Pour toute question sur la confidentialité, écris à <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>.</p>\n<h2>Nous ne collectons aucune donnée</h2>\n<p>Cactoo a été conçue pour fonctionner sans savoir qui tu es. Elle n’a ni compte ni connexion, ni serveur propre, et n’intègre aucun outil tiers de publicité, de statistiques, de pistage ou d’analyse des plantages. Rien de ce que tu fais dans l’app n’est envoyé chez nous ou chez d’autres entreprises.</p>\n<p>C’est pourquoi l’étiquette de confidentialité de Cactoo sur l’App Store indique « Aucune donnée collectée ».</p>\n<h2>Ce qui est enregistré sur ton iPhone</h2>\n<p>Pour fonctionner, l’app enregistre sur ton appareil :</p>\n<ul>\n<li>le nom que tu donnes au cactus ;</li>\n<li>le poids que tu indiques lors de la configuration, uniquement pour proposer un objectif d’eau ;</li>\n<li>l’objectif d’eau, la taille du verre, la limite de temps assis et tes horaires de travail ;</li>\n<li>tes données d’eau, de pauses et de temps debout et assis, les tampons et les fleurs débloquées ;</li>\n<li>tes choix d’apparence (cactus, pot, accessoires, icône, thème).</li>\n</ul>\n<p>Ces données sont dans une base de données locale, partagée uniquement entre l’app et ses widgets sur le même iPhone. Nous n’y avons pas accès. Si les sauvegardes de ton iPhone sont activées (iCloud ou ordinateur), elles font partie de ces sauvegardes, gérées par Apple ou par toi. Elles restent sur l’iPhone jusqu’à ce que tu supprimes l’app ; la supprimer les efface.</p>\n<h2>Mouvements et forme</h2>\n<p>Si tu l’autorises, l’app lit le nombre de pas que l’iPhone mesure déjà (Mouvements et forme), pour savoir quand tu t’es levé et compter les pauses. Les pas sont lus et utilisés sur l’appareil et n’en sortent pas. Tu peux retirer l’autorisation dans Réglages › Confidentialité et sécurité › Mouvements et forme.</p>\n<h2>Notifications</h2>\n<p>Les rappels sont des notifications locales, programmées par l’iPhone lui-même pendant tes horaires. Ils ne passent par aucun serveur. Tu peux les désactiver dans les réglages de l’app ou de l’iPhone.</p>\n<h2>Siri, Raccourcis et widgets</h2>\n<p>Les raccourcis Siri et les widgets enregistrent l’eau et les pauses directement dans la base de données locale de l’app. Ils fonctionnent sur ton iPhone, sans nous envoyer tes données.</p>\n<h2>Achats et abonnements</h2>\n<p>Les achats Premium sont traités par Apple, via l’App Store, selon la politique de confidentialité d’Apple. L’app reçoit seulement la confirmation que tu as un achat valide, pour débloquer les fonctions. Elle ne reçoit ni ton nom, ni ton e-mail, ni tes données de paiement.</p>\n<h2>Tes droits</h2>\n<p>En vertu du RGPD, tu as un droit d’accès, de rectification, d’effacement, de limitation, de portabilité et d’opposition. Comme les données de l’app restent uniquement sur ton iPhone, tu peux les consulter, les modifier et les supprimer directement dans l’app, ou supprimer l’app. Pour toute question, écris à <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>. Tu peux aussi déposer une réclamation auprès de l’autorité portugaise de protection des données, la CNPD (<a href='https://www.cnpd.pt' rel='noopener'>cnpd.pt</a>), ou de l’autorité de ton pays.</p>\n<h2>Ce site</h2>\n<p>cactooapp.com n’utilise pas de cookies, n’a pas de statistiques de visites et ne charge aucun outil tiers. Il enregistre seulement dans ton navigateur la langue que tu choisis (stockage local), pour t’afficher le site dans cette langue. L’hébergeur (Hostinger) peut conserver des journaux techniques d’accès, comme l’adresse IP, pendant une courte période, pour la sécurité et le fonctionnement. Si tu nous écris par e-mail, nous utilisons ton adresse uniquement pour te répondre.</p>\n<h2>Enfants</h2>\n<p>L’app ne s’adresse pas aux moins de 13 ans et ne collecte de données sur personne, enfants compris.</p>\n<h2>Sécurité</h2>\n<p>Tes données sont protégées par la sécurité de l’iPhone lui-même : code, Face ID ou Touch ID et chiffrement de l’appareil.</p>\n<h2>Modifications de cette politique</h2>\n<p>Si nous modifions cette politique, nous mettrons à jour la date en haut de cette page. Si le changement est important, nous te préviendrons dans l’app.</p>"
+  },
+  "terms": {
+    "title": "Conditions d’utilisation",
+    "desc": "Conditions d’utilisation de Cactoo : licence, version gratuite sans pub, Premium et abonnements via l’App Store, remboursements et droit applicable.",
+    "img_alt": "Le cactus en style Classique, avec bonnet et écharpe",
+    "summary": [
+      "Cactoo est un rappel sympathique, pas un avis médical.",
+      "La version gratuite est sans pub ; Premium débloque des fonctions en plus, avec 7 jours gratuits sur l’abonnement annuel.",
+      "Les abonnements se renouvellent automatiquement jusqu’à ce que tu les résilies dans ton compte Apple.",
+      "Les remboursements se demandent à Apple."
+    ],
+    "body": "<h2>Qui nous sommes et à quoi servent ces conditions</h2>\n<p>Ces conditions régissent l’utilisation de l’app Cactoo (« l’app »), développée par <a href='https://eduardofercosta.com' rel='author'>Eduardo Fernandes da Costa</a>. En téléchargeant ou en utilisant l’app, tu acceptes ces conditions et le <a href='https://www.apple.com/legal/internet-services/itunes/dev/stdeula/' rel='noopener'>contrat de licence utilisateur final standard d’Apple</a>, qui s’applique à tout ce que ces conditions ne prévoient pas. Contact : <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>.</p>\n<h2>Ce n’est pas un avis médical</h2>\n<p>Cactoo t’aide à penser à boire de l’eau et à te lever pendant le travail. Les objectifs proposés sont indicatifs et ne remplacent pas l’avis d’un professionnel de santé. Si tu as un problème médical (par exemple des troubles rénaux ou cardiaques, ou une restriction hydrique), suis les indications de ton médecin. Le comptage des pas et du temps assis dépend de l’iPhone et peut ne pas être exact.</p>\n<h2>Ta licence</h2>\n<p>Nous t’accordons une licence personnelle, non exclusive et non transférable pour utiliser l’app sur les appareils Apple que tu contrôles, selon les règles de l’App Store. Tu ne peux pas copier, modifier, décompiler ni revendre l’app, ni l’utiliser de manière illégale. Le cactus, les illustrations, les répliques et le reste du contenu de l’app appartiennent à Eduardo Fernandes da Costa.</p>\n<h2>Version gratuite</h2>\n<p>La version gratuite comprend les fonctions principales (eau, pauses, le cactus, rappels, widgets et raccourcis Siri), sans pub et sans limite de durée.</p>\n<h2>Premium</h2>\n<p>Premium débloque des fonctions en plus, comme l’historique complet, plus d’apparences pour le cactus, des icônes alternatives et des statistiques. Il existe trois options :</p>\n<table>\n<thead><tr><th scope='col'>Formule</th><th scope='col'>Prix au Portugal</th><th scope='col'>Durée</th></tr></thead>\n<tbody>\n<tr><td>Mensuel</td><td>1,99 €</td><td>Se renouvelle chaque mois</td></tr>\n<tr><td>Annuel</td><td>9,99 €</td><td>Se renouvelle chaque année. Comprend 7 jours gratuits au premier abonnement</td></tr>\n<tr><td>À vie</td><td>69,99 €</td><td>Paiement unique, sans renouvellement</td></tr>\n</tbody>\n</table>\n<p>Les prix incluent la TVA et peuvent varier selon les pays et les devises ; le prix applicable est celui que l’App Store t’affiche avant que tu confirmes l’achat.</p>\n<h3>Essai gratuit</h3>\n<p>L’abonnement annuel peut inclure un essai gratuit de 7 jours, une fois par compte Apple. Si tu ne résilies pas au moins 24 heures avant la fin de l’essai, l’abonnement annuel commence et est facturé à la fin des 7 jours. Si tu résilies pendant l’essai, tu ne paies rien et tu gardes Premium jusqu’à la fin de l’essai. L’app t’envoie une notification la veille, si les notifications sont activées.</p>\n<h3>Abonnements</h3>\n<ul>\n<li>Le paiement est débité de ton compte Apple quand tu confirmes l’achat.</li>\n<li>L’abonnement se renouvelle automatiquement pour la même durée et au même prix, sauf si tu le résilies au moins 24 heures avant la fin de la période en cours.</li>\n<li>Le renouvellement est facturé dans les 24 heures précédant la fin de la période.</li>\n<li>Tu peux gérer et résilier tes abonnements sur l’iPhone, dans Réglages › [ton nom] › Abonnements. Résilier ne rembourse pas la période déjà payée, mais tu gardes Premium jusqu’à sa fin.</li>\n<li>Pour restaurer tes achats sur un nouvel iPhone, utilise « Restaurer les achats » sur la page Premium de l’app.</li>\n</ul>\n<h3>Remboursements</h3>\n<p>Les achats sont effectués et facturés par Apple, donc les remboursements se demandent à Apple sur <a href='https://reportaproblem.apple.com' rel='noopener'>reportaproblem.apple.com</a>, selon ses règles. Cela ne limite pas tes droits de consommateur prévus par le droit portugais et européen.</p>\n<h2>Tes données</h2>\n<p>Tes données restent sur ton iPhone, comme l’explique la <a href='{{@base}}privacy.html'>politique de confidentialité</a>. Comme nous ne gardons aucune copie, nous ne pouvons pas récupérer des données que tu supprimes ou que tu perds en supprimant l’app. Garde les sauvegardes de ton iPhone activées si tu veux les conserver.</p>\n<h2>Modifications et disponibilité</h2>\n<p>Nous pouvons améliorer, modifier ou retirer des fonctions. Si un changement supprime quelque chose d’important pour lequel tu as payé, nous chercherons à te proposer une alternative raisonnable. Nous pouvons aussi mettre à jour ces conditions ; la date en haut indique la version en vigueur, et les changements importants seront annoncés dans l’app.</p>\n<h2>Responsabilité</h2>\n<p>L’app est fournie en l’état. Nous faisons de notre mieux pour qu’elle fonctionne bien, mais nous ne garantissons pas qu’elle ne tombera jamais en panne, que les rappels arriveront toujours à l’heure ni que les données ne seront jamais perdues. Dans la mesure permise par la loi, nous ne sommes pas responsables des dommages indirects liés à l’utilisation de l’app. Rien dans ces conditions n’exclut une responsabilité que la loi ne permet pas d’exclure, ni tes droits légaux de consommateur.</p>\n<h2>Droit applicable et litiges</h2>\n<p>Ces conditions sont régies par le droit portugais. En cas de litige, tu peux t’adresser à un centre d’arbitrage des litiges de consommation ; la liste figure sur le <a href='https://www.consumidor.gov.pt' rel='noopener'>Portail du consommateur</a> portugais. Tu as aussi accès au <a href='https://www.livroreclamacoes.pt' rel='noopener'>Livre de réclamations électronique</a>.</p>\n<h2>Apple</h2>\n<p>Ces conditions sont conclues entre toi et Eduardo Fernandes da Costa, et non avec Apple. Apple n’est pas responsable de l’app ni de son assistance, et n’a aucune obligation de maintenance ou de garantie au-delà de celles prévues par la loi et les règles de l’App Store. iPhone, Siri et App Store sont des marques d’Apple Inc.</p>"
+  },
+  "js": {
+    "lines": {
+      "thriving": "Regarde-moi cette fleur. On est une équipe imbattable.",
+      "happy": "Tout est vert par ici. Continue comme ça.",
+      "thirsty": "Je suis un cactus et même moi je bois plus d’eau que toi.",
+      "parched": "Ce n’est plus de la soif, c’est un désert. De l’eau, s’il te plaît !",
+      "restless": "Lève-toi. Moi je ne peux pas, mais toi si.",
+      "sleepy": "Si tu ne te lèves pas, je fais une sieste.",
+      "asleep": "Zzz… (lève-toi pour me réveiller)"
+    },
+    "names": {
+      "thriving": "En fleur",
+      "happy": "Heureux",
+      "thirsty": "Assoiffé",
+      "parched": "Desséché",
+      "restless": "Agité",
+      "sleepy": "Somnolent",
+      "asleep": "Endormi"
+    },
+    "alts": {
+      "thriving": "Le cactus vert, avec une fleur au sommet",
+      "happy": "Le cactus, vert et de bonne humeur",
+      "thirsty": "Le cactus vert olive, assoiffé",
+      "parched": "Le cactus brun et desséché",
+      "restless": "Le cactus qui s’enfonce dans son pot, couvert de poussière",
+      "sleepy": "Le petit cactus gris, avec des cernes et des toiles d’araignée",
+      "asleep": "Le cactus endormi dans son pot"
+    },
+    "fmt": {
+      "water": "{ml} sur {max} ml",
+      "water_aria": "{ml} ml sur {max} ml",
+      "sit": "{min} min",
+      "sit_aria": "{min} minutes assis"
+    },
+    "periods": {
+      "month": { "price": "1,99 € <small>/mois</small>", "note": "Résiliable à tout moment.", "tag": "Mensuel" },
+      "year": { "price": "9,99 € <small>/an</small>", "note": "7 jours gratuits, puis environ 0,83 € par mois.", "tag": "−58 %" }
+    }
+  }
+}

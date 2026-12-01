@@ -1,0 +1,335 @@
+{
+  "meta": {
+    "title": "Cactoo — Lembretes para beber água e fazer pausas no iPhone",
+    "desc": "App para iPhone que te lembra de beber água e de te levantar no trabalho. Um cacto de escritório que seca se não beberes e adormece se ficares sentado.",
+    "og_title": "Cactoo — Bebe mais água. Levanta-te mais vezes.",
+    "og_desc": "Um cacto de escritório que seca se não beberes e adormece se não te levantares. Lembretes de água e pausas para iPhone.",
+    "og_alt": "O cacto da Cactoo a florir, com o texto «Bebe mais água. Levanta-te mais vezes.», os selos da App Store e do Google Play, «Sem IA» e «Sem recolha de dados».",
+    "tw_desc": "Um cacto de escritório que te lembra de beber água e de te levantar. Para iPhone."
+  },
+  "og": {
+    "h1a": "Bebe mais água.",
+    "h1b": "Levanta-te mais vezes.",
+    "p": "O cacto de escritório que te lembra de beber e de fazer pausas.",
+    "noai": "Sem IA",
+    "nodata": "Sem recolha de dados"
+  },
+  "ld": {
+    "desc": "App para iPhone com um cacto de escritório que te lembra de beber água e de te levantar durante o trabalho. Seca quando te esqueces de beber e adormece quando ficas sentado demasiado tempo.",
+    "os": "iOS 17 ou mais recente",
+    "subcat": "Hidratação e pausas",
+    "offer_free": "Grátis",
+    "offer_month": "Premium mensal",
+    "offer_year": "Premium anual",
+    "offer_life": "Premium vitalício",
+    "features": [
+      "Lembretes para beber água no horário de trabalho",
+      "Lembretes para te levantares ao fim do tempo sentado",
+      "Deteção de pausas pelos passos do iPhone",
+      "Widgets e atalhos da Siri",
+      "Histórico com selos e coleção de flores",
+      "Guarda-roupa do cacto"
+    ]
+  },
+  "picos": "Picos",
+  "nav": {
+    "skip": "Saltar para o conteúdo",
+    "label": "Principal",
+    "features": "Funcionalidades",
+    "pricing": "Preços",
+    "faq": "Perguntas",
+    "download": "Descarregar",
+    "language": "Idioma"
+  },
+  "hero": {
+    "h1a": "Bebe mais água.",
+    "h1b": "Levanta-te mais vezes.",
+    "sub": "Um cacto de escritório, um bocado sarcástico, que seca quando te esqueces de beber e adormece quando ficas sentado demasiado tempo.",
+    "cta": "Experimentar o cacto",
+    "note": "Em breve no iPhone (iOS 17 ou mais recente). A versão Android vem a seguir.",
+    "phone_alt": "O ecrã Hoje da Cactoo: o cacto, 1250 de 2000 ml de água e 3 de 6 pausas"
+  },
+  "stores": {
+    "as": "Em breve na App Store",
+    "gp": "Em breve no Google Play",
+    "label": "Lojas"
+  },
+  "num": {
+    "accounts": "contas para criar",
+    "lines": "frases do cacto",
+    "accessories": "acessórios",
+    "flowers": "flores por ano"
+  },
+  "feat": {
+    "h2a": "Um cacto que reage",
+    "h2b": "ao teu dia de trabalho.",
+    "sub": "Dizes-lhe o teu horário uma vez. Ele trata do resto, sem te chatear fora dele.",
+    "tab1": "Hoje",
+    "tab2": "Lembretes",
+    "tab3": "Widgets",
+    "tab4": "Histórico",
+    "tab5": "Guarda-roupa"
+  },
+  "p1": {
+    "h3": "Tudo o que importa hoje, num só ecrã.",
+    "p": "O cacto em cima, a água e as pausas lado a lado. Um toque em «Beber» ou «Levantar» e ele reage na hora.",
+    "t1": "A cor diz-te se bebeste o suficiente para a hora do dia.",
+    "t2": "O iPhone conta os passos e percebe sozinho quando te levantaste.",
+    "t3": "Cumpre as duas metas e o cacto floresce.",
+    "alt": "O ecrã Hoje no modo escuro"
+  },
+  "p2": {
+    "h3": "Lembra-te só quando faz sentido.",
+    "p": "Dentro do teu horário e nos dias que escolheres. Quando cumpres a meta da água, cala-se.",
+    "t1": "Água a cada 45, 60, 90 ou 120 minutos.",
+    "t2": "Levantar ao fim do teu limite de tempo sentado.",
+    "t3": "Respondes na própria notificação: «+250 ml» ou «Levantar».",
+    "alt": "As definições dos lembretes de água e de levantar"
+  },
+  "p3": {
+    "h3": "Regista sem abrir a app.",
+    "p": "Widgets no ecrã principal e no ecrã bloqueado, com botões que funcionam ali mesmo.",
+    "t1": "Pequeno, médio e três tamanhos para o ecrã bloqueado.",
+    "t2": "Siri e Atalhos: «Beber um copo no Cacto», «Levantar no Cacto».",
+    "t3": "Claros ou escuros, a acompanhar o teu iPhone.",
+    "alt": "O widget médio: 1250 de 2000 ml, 3 de 6 pausas e os botões Beber e Levantar"
+  },
+  "p4": {
+    "h3": "Selos dourados, sequências e flores.",
+    "p": "Cada dia com as duas metas cumpridas ganha um selo. Os selos desbloqueiam uma coleção de flores nova todos os anos.",
+    "t1": "A água da semana num gráfico, com um resumo escrito.",
+    "t2": "Calendário do mês e tempo de pé e sentado em cada dia.",
+    "t3": "A flor mais rara precisa de 250 selos.",
+    "alt": "O Histórico: sequência de 7 dias, 39 selos e o gráfico da semana"
+  },
+  "p5": {
+    "h3": "Um cacto à tua medida.",
+    "p": "Três espécies, quatro cores, seis vasos (incluindo azulejo) e 24 acessórios. Nos Santos Populares ganha um manjerico; no Natal, um gorro.",
+    "t1": "Dois estilos de desenho: Moderno e Clássico.",
+    "t2": "Os acessórios das festas são grátis na época de cada festa.",
+    "t3": "Nove ícones para a app, claros e escuros.",
+    "alt": "O guarda-roupa do cacto, com a escolha de estilo e espécie"
+  },
+  "day": {
+    "h2a": "Um dia com o Picos,",
+    "h2b": "das 9h às 18h.",
+    "sub": "O cacto segue o teu horário de trabalho e muda conforme bebes e te mexes. Isto é o que vais ver.",
+    "t1": "09:00",
+    "m1h": "Começas o dia.",
+    "m1p": "O horário começa e o Picos acorda contigo. Com o copo vazio às 9h ainda não se zanga: compara com o que já devias ter bebido.",
+    "t2": "11:30",
+    "m2h": "Esqueceste-te de beber.",
+    "m2p": "Fica cor de oliva e chega um lembrete. Tocas em «+250 ml» na notificação e pronto, sem abrir a app.",
+    "t3": "15:30",
+    "m3h": "45 minutos sentado.",
+    "m3p": "Afunda-se e ganha pó. Vais buscar um café a pé: o iPhone conta os passos e a pausa fica registada sozinha.",
+    "t4": "18:00",
+    "m4h": "Dia cumprido.",
+    "m4p": "Água e pausas feitas: o cacto floresce e o dia ganha um selo dourado para a tua coleção de flores."
+  },
+  "try": {
+    "h2a": "Experimenta o Picos",
+    "h2b": "aqui mesmo.",
+    "sub": "É o cacto da app, desenhado pelo mesmo código. Mexe na água e no tempo sentado como se fosse o teu dia.",
+    "water": "Água bebida hoje",
+    "water_init": "1500 de 2000 ml",
+    "water_init_aria": "1500 ml de 2000 ml",
+    "water_hint": "Verde quando bebes a horas, oliva com sede, castanho quando te esqueces.",
+    "sit": "Tempo sentado",
+    "sit_init": "0 min",
+    "sit_init_aria": "0 minutos sentado",
+    "sit_hint": "Com o limite de 45 min: afunda-se, ganha pó e, ao dobro, adormece.",
+    "bloom": "Cumprir o dia"
+  },
+  "mini": {
+    "h1": "Sem conta",
+    "p1": "Dás um nome ao cacto, a meta e o horário. Mais nada.",
+    "h2": "Dados no iPhone",
+    "p2": "Água, pausas e passos ficam no teu telemóvel.",
+    "h3": "Siri e Atalhos",
+    "p3": "Regista um copo ou uma pausa só com a voz.",
+    "h4": "Modo escuro",
+    "p4": "E texto grande, VoiceOver e Reduzir movimento."
+  },
+  "lines": {
+    "h2a": "Ele tem sempre",
+    "h2b": "uma coisa a dizer.",
+    "prev": "Frases anteriores",
+    "next": "Frases seguintes",
+    "label": "Frases do cacto",
+    "c1": "Com as duas metas cumpridas",
+    "q2": "Hoje até tenho inveja de ti. Bom trabalho.",
+    "c2": "Bem hidratado",
+    "q3": "A minha língua está a secar. Literalmente.",
+    "q4": "Estou a ver miragens de copos de água.",
+    "q5": "Estamos sentados há tanto tempo que já ganhei pó.",
+    "c5": "Depois do limite sentado",
+    "q6": "Há uma aranha a mudar-se para o meu braço…",
+    "q7": "Zzz… estou a sonhar com uma cadeira vazia…",
+    "c7": "A dormir: levanta-te para o acordar"
+  },
+  "price": {
+    "h2a": "Grátis para sempre.",
+    "h2b": "Premium, se quiseres.",
+    "sub": "A versão gratuita faz o essencial, sem anúncios. O Premium abre o resto.",
+    "switch": "Período do Premium",
+    "month": "Mensal",
+    "year": "Anual",
+    "fine": "Preços em Portugal, com IVA. Noutros países a App Store mostra o preço local. As compras são feitas pela App Store. As subscrições renovam-se sozinhas até as cancelares nas definições da tua conta Apple, e podes cancelar quando quiseres."
+  },
+  "free": {
+    "h3": "Grátis",
+    "who": "Para começar a beber mais água amanhã.",
+    "price": "0 €",
+    "note": "Sem anúncios, sem conta.",
+    "l1": "Água, pausas e o cacto",
+    "l2": "Lembretes no teu horário",
+    "l3": "Widgets e Siri"
+  },
+  "prem": {
+    "who": "Para quem quer o cacto todo.",
+    "cta": "Experimentar 7 dias grátis",
+    "l1": "Histórico completo, selos e sequências",
+    "l2": "Todos os vasos, cores e acessórios",
+    "l3": "Estilo Clássico, temas e 8 ícones extra",
+    "l4": "Editar registos de qualquer dia"
+  },
+  "life": {
+    "h3": "Vitalício",
+    "tag": "Pagas uma vez",
+    "who": "Para quem já sabe que vai ficar.",
+    "price": "69,99 €",
+    "note": "Sem renovações.",
+    "cta": "Escolher na app",
+    "l1": "Tudo o que o Premium tem",
+    "l2": "As flores raras",
+    "l3": "Estatísticas avançadas"
+  },
+  "priv": {
+    "h2a": "Os teus dados",
+    "h2b": "ficam no iPhone.",
+    "sub": "Não há conta, nem login, nem servidor nosso. A Cactoo não recolhe dados.",
+    "cta": "Ler a política de privacidade",
+    "s1": "Água, pausas e passos.",
+    "l1": "Guardados e lidos só no teu telemóvel.",
+    "s2": "Sem anúncios nem rastreio.",
+    "l2": "A app não tem sistemas de publicidade nem de estatísticas, e os teus registos não saem do telemóvel.",
+    "s3": "Sem IA.",
+    "l3": "As frases do cacto e os relatórios da semana são escritos à mão, com frases-modelo."
+  },
+  "faq": {
+    "h2a": "Perguntas",
+    "h2b": "frequentes.",
+    "sub": "Outra dúvida? Escreve para",
+    "q1": "Preciso de criar conta?",
+    "a1": "<p>Não. Abres a app, dás um nome ao cacto, dizes quanta água queres beber e o teu horário. Mais nada.</p>",
+    "q2": "Como sabe que me levantei?",
+    "a2": "<p>Com os passos que o iPhone já conta (Movimento e fitness). Uma pequena caminhada conta como pausa. Também podes tocar em «Levantar».</p><p>O iOS não deixa contar passos sem parar em segundo plano, por isso a app vê as caminhadas quando a voltas a abrir.</p>",
+    "q3": "Quanta água devo beber?",
+    "a3": "<p>Na introdução, a app sugere uma meta a partir do teu peso, e podes mudá-la quando quiseres. A Cactoo é um lembrete simpático, não um conselho médico: se tens alguma condição de saúde, segue o que o teu médico te disser.</p>",
+    "q4": "Vai encher-me de notificações?",
+    "a4": "<p>Só dentro do teu horário de trabalho e nos dias que escolheres. Quando cumpres a meta da água, deixa de te lembrar. Se dois lembretes calharem quase juntos, fica só um.</p>",
+    "q5": "Tem anúncios ou recolhe dados?",
+    "a5": "<p>Não. A Cactoo não tem anúncios, nem conta, nem servidor nosso. Os teus registos ficam no iPhone e não há nenhum sistema de publicidade ou de estatísticas dentro da app. As compras do Premium são feitas pela Apple.</p>",
+    "q6": "Há para Android?",
+    "a6": "<p>Está a caminho. A Cactoo chega primeiro ao iPhone (iOS 17 ou mais recente) e a versão Android, no Google Play, vem a seguir.</p>"
+  },
+  "final": {
+    "h2a": "O teu cacto",
+    "h2b": "está à espera.",
+    "sub": "A Cactoo chega em breve à App Store e depois ao Google Play. Até lá, vai beber um copo de água. Ele agradece.",
+    "again": "Voltar a experimentar",
+    "notify": "Avisa-me quando chegar",
+    "subject": "Avisa-me quando a Cactoo chegar"
+  },
+  "foot": {
+    "tagline": "O cacto de escritório que te põe a beber água e a levantar.",
+    "try": "Experimentar",
+    "help": "Ajuda",
+    "legal": "Legal",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "language": "Idioma",
+    "by": "por",
+    "tm": "iPhone e App Store são marcas da Apple Inc.",
+    "top": "Voltar ao topo"
+  },
+  "legal": {
+    "skip": "Saltar para o texto",
+    "nav_cta": "Conhecer a app",
+    "updated": "Em vigor desde 1 de dezembro de 2026.",
+    "summary": "Em resumo",
+    "translation_note": ""
+  },
+  "e404": {
+    "title": "Página não encontrada",
+    "home": "Página inicial",
+    "h1a": "Esta página",
+    "h1b": "adormeceu.",
+    "p": "Ficou sentada tempo demais. Volta ao início e leva-a a dar uma volta.",
+    "cta": "Voltar à página inicial"
+  },
+  "privacy": {
+    "title": "Política de privacidade",
+    "desc": "Política de privacidade da Cactoo: a app não recolhe dados. Sem conta, sem anúncios, sem estatísticas; os teus registos ficam no iPhone.",
+    "img_alt": "O cacto de gravata e óculos, com uma caneca de café",
+    "summary": [
+      "<strong>A Cactoo não recolhe dados.</strong> Não há conta, login, servidor nosso, anúncios nem estatísticas de utilização.",
+      "A água, as pausas, os passos e as preferências ficam só no teu iPhone.",
+      "Não usamos IA nem enviamos nada para serviços de terceiros.",
+      "Os pagamentos do Premium são feitos pela Apple. Nunca vemos os dados do teu cartão."
+    ],
+    "body": "<h2>Quem é responsável</h2>\n<p>A app Cactoo («a app») é desenvolvida e publicada por <a href='https://eduardofercosta.com' rel='author'>Eduardo Fernandes da Costa</a>. Para qualquer questão sobre privacidade, escreve para <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>.</p>\n<h2>Não recolhemos dados</h2>\n<p>A Cactoo foi feita para funcionar sem saber quem és. Não tem conta nem login, não tem servidor próprio e não inclui anúncios, ferramentas de estatísticas, de rastreio ou de análise de erros de terceiros. Nada do que fazes na app é enviado para nós ou para outras empresas.</p>\n<p>Por isso, na App Store, a etiqueta de privacidade da Cactoo é «Dados não recolhidos».</p>\n<h2>O que fica guardado no teu iPhone</h2>\n<p>Para funcionar, a app guarda no teu dispositivo:</p>\n<ul>\n<li>o nome que dás ao cacto;</li>\n<li>o peso que indicares na introdução, só para sugerir uma meta de água;</li>\n<li>a meta de água, o tamanho do copo, o limite de tempo sentado e o teu horário de trabalho;</li>\n<li>os registos de água, das pausas e do tempo de pé e sentado, os selos e as flores desbloqueadas;</li>\n<li>as tuas escolhas de aparência (cacto, vaso, acessórios, ícone, tema).</li>\n</ul>\n<p>Estes dados ficam numa base de dados local, partilhada apenas entre a app e os seus widgets no mesmo iPhone. Não temos acesso a eles. Se tiveres as cópias de segurança do iPhone ligadas (iCloud ou computador), passam a fazer parte dessas cópias, geridas pela Apple ou por ti. Ficam no iPhone até apagares a app; ao apagá-la, são apagados.</p>\n<h2>Movimento e fitness</h2>\n<p>Se deres autorização, a app lê o número de passos que o iPhone já mede (Movimento e fitness), para perceber quando te levantaste e contar as pausas. Os passos são lidos e usados no próprio dispositivo e não saem dele. Podes retirar a autorização em Definições › Privacidade e segurança › Movimento e fitness.</p>\n<h2>Notificações</h2>\n<p>Os lembretes são notificações locais, agendadas pelo próprio iPhone dentro do teu horário. Não passam por nenhum servidor. Podes desligá-las nas Definições da app ou do iPhone.</p>\n<h2>Siri, Atalhos e widgets</h2>\n<p>Os atalhos da Siri e os widgets registam a água e as pausas diretamente na base de dados local da app. Funcionam no teu iPhone, sem enviar os teus registos para nós.</p>\n<h2>Compras e subscrições</h2>\n<p>As compras do Premium são processadas pela Apple, através da App Store, segundo a política de privacidade da Apple. A app recebe apenas a confirmação de que tens uma compra válida, para desbloquear as funcionalidades. Não recebe o teu nome, email nem dados de pagamento.</p>\n<h2>Os teus direitos</h2>\n<p>Ao abrigo do RGPD tens direito de acesso, retificação, apagamento, limitação, portabilidade e oposição. Como os dados da app ficam só no teu iPhone, podes vê-los, mudá-los e apagá-los diretamente na app, ou apagar a app. Para qualquer dúvida, escreve para <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>. Podes também apresentar reclamação à Comissão Nacional de Proteção de Dados (<a href='https://www.cnpd.pt' rel='noopener'>cnpd.pt</a>) ou à autoridade de proteção de dados do teu país.</p>\n<h2>Este site</h2>\n<p>O site cactooapp.com não usa cookies, não tem estatísticas de visitas e não carrega ferramentas de terceiros. Guarda apenas a língua que escolheres no teu browser (armazenamento local), para te mostrar o site nessa língua. O servidor de alojamento (Hostinger) pode guardar registos técnicos de acesso, como o endereço IP, durante um período curto, para segurança e funcionamento. Se nos escreveres por email, usamos o teu endereço apenas para te responder.</p>\n<h2>Crianças</h2>\n<p>A app não se destina a menores de 13 anos e não recolhe dados de ninguém, incluindo crianças.</p>\n<h2>Segurança</h2>\n<p>Os dados ficam protegidos pela segurança do próprio iPhone: código, Face ID ou Touch ID e encriptação do dispositivo.</p>\n<h2>Alterações a esta política</h2>\n<p>Se mudarmos esta política, atualizamos a data no topo desta página. Se a mudança for importante, avisamos na app.</p>"
+  },
+  "terms": {
+    "title": "Termos de utilização",
+    "desc": "Termos de utilização da Cactoo: licença, versão gratuita sem anúncios, Premium e subscrições pela App Store, reembolsos e lei aplicável.",
+    "img_alt": "O cacto no estilo Clássico, de gorro e cachecol",
+    "summary": [
+      "A Cactoo é um lembrete simpático, não um aconselhamento médico.",
+      "A versão gratuita não tem anúncios; o Premium desbloqueia funcionalidades extra, com 7 dias grátis no plano anual.",
+      "As subscrições renovam-se sozinhas até as cancelares na tua conta Apple.",
+      "Reembolsos são pedidos à Apple."
+    ],
+    "body": "<h2>Quem somos e o que são estes termos</h2>\n<p>Estes termos regem a utilização da app Cactoo («a app»), desenvolvida por <a href='https://eduardofercosta.com' rel='author'>Eduardo Fernandes da Costa</a>. Ao descarregar ou usar a app, aceitas estes termos e o <a href='https://www.apple.com/legal/internet-services/itunes/dev/stdeula/' rel='noopener'>Contrato de Licença de Utilizador Final padrão da Apple</a>, que se aplica em tudo o que estes termos não disserem. Contacto: <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>.</p>\n<h2>Não é aconselhamento médico</h2>\n<p>A Cactoo ajuda-te a lembrar de beber água e de te levantares durante o trabalho. As metas que sugere são indicativas e não substituem a opinião de um profissional de saúde. Se tens uma condição médica (por exemplo, problemas renais ou cardíacos, ou uma restrição de líquidos), segue as indicações do teu médico. A contagem de passos e de tempo sentado depende do iPhone e pode não ser exata.</p>\n<h2>A tua licença</h2>\n<p>Damos-te uma licença pessoal, não exclusiva e intransmissível para usar a app nos dispositivos Apple que controlas, nos termos das regras da App Store. Não podes copiar, modificar, descompilar ou revender a app, nem usá-la de forma ilegal. O cacto, as ilustrações, as frases e o resto do conteúdo da app pertencem a Eduardo Fernandes da Costa.</p>\n<h2>Versão gratuita</h2>\n<p>A versão gratuita inclui as funcionalidades principais (água, pausas, o cacto, lembretes, widgets e atalhos da Siri), sem anúncios e sem prazo.</p>\n<h2>Premium</h2>\n<p>O Premium desbloqueia funcionalidades extra, como o histórico completo, mais aparências para o cacto, ícones alternativos e estatísticas. Há três opções:</p>\n<table>\n<thead><tr><th scope='col'>Plano</th><th scope='col'>Preço em Portugal</th><th scope='col'>Duração</th></tr></thead>\n<tbody>\n<tr><td>Mensal</td><td>1,99 €</td><td>Renova-se todos os meses</td></tr>\n<tr><td>Anual</td><td>9,99 €</td><td>Renova-se todos os anos. Inclui 7 dias grátis na primeira subscrição</td></tr>\n<tr><td>Vitalício</td><td>69,99 €</td><td>Pagamento único, sem renovação</td></tr>\n</tbody>\n</table>\n<p>Os preços incluem IVA e podem variar noutros países e moedas; o preço que vale é o que a App Store te mostrar antes de confirmares a compra.</p>\n<h3>Teste gratuito</h3>\n<p>O plano anual pode incluir um teste gratuito de 7 dias, uma vez por conta Apple. Se não cancelares pelo menos 24 horas antes do fim do teste, a subscrição anual começa e é cobrada no fim dos 7 dias. Se cancelares durante o teste, não pagas nada e manténs o Premium até ao fim do teste. A app envia-te uma notificação na véspera, se tiveres as notificações ligadas.</p>\n<h3>Subscrições</h3>\n<ul>\n<li>O pagamento é cobrado na tua conta Apple quando confirmas a compra.</li>\n<li>A subscrição renova-se automaticamente pelo mesmo período e preço, a não ser que a canceles pelo menos 24 horas antes do fim do período atual.</li>\n<li>A renovação é cobrada nas 24 horas antes do fim do período.</li>\n<li>Podes gerir e cancelar as subscrições em Definições › [o teu nome] › Subscrições, no iPhone. Cancelar não devolve o período já pago, mas manténs o Premium até ao fim dele.</li>\n<li>Para restaurar compras num iPhone novo, usa «Restaurar compras» na página Premium da app.</li>\n</ul>\n<h3>Reembolsos</h3>\n<p>As compras são feitas e cobradas pela Apple, por isso os reembolsos são pedidos à Apple em <a href='https://reportaproblem.apple.com' rel='noopener'>reportaproblem.apple.com</a>, segundo as regras dela. Isto não limita os teus direitos enquanto consumidor ao abrigo da lei portuguesa e europeia.</p>\n<h2>Os teus dados</h2>\n<p>Os teus registos ficam no teu iPhone, como explica a <a href='{{@base}}privacy.html'>política de privacidade</a>. Como não guardamos cópias, não conseguimos recuperar dados que apagues ou percas ao apagar a app. Mantém as cópias de segurança do iPhone ligadas se os quiseres guardar.</p>\n<h2>Alterações e disponibilidade</h2>\n<p>Podemos melhorar, mudar ou retirar funcionalidades. Se uma mudança tirar algo importante que pagaste, procuraremos dar-te uma alternativa razoável. Podemos também atualizar estes termos; a data no topo indica a versão em vigor, e mudanças importantes serão avisadas na app.</p>\n<h2>Responsabilidade</h2>\n<p>A app é fornecida tal como está. Fazemos o possível para que funcione bem, mas não garantimos que nunca falhe, que os lembretes cheguem sempre a horas ou que os dados nunca se percam. Na medida permitida por lei, não somos responsáveis por danos indiretos resultantes do uso da app. Nada nestes termos exclui responsabilidades que a lei não permita excluir, nem os teus direitos legais como consumidor.</p>\n<h2>Lei aplicável e litígios</h2>\n<p>Estes termos regem-se pela lei portuguesa. Em caso de litígio, podes recorrer a um centro de arbitragem de conflitos de consumo; a lista está no <a href='https://www.consumidor.gov.pt' rel='noopener'>Portal do Consumidor</a>. Tens também acesso ao <a href='https://www.livroreclamacoes.pt' rel='noopener'>Livro de Reclamações Eletrónico</a>.</p>\n<h2>Apple</h2>\n<p>Estes termos são entre ti e Eduardo Fernandes da Costa, não com a Apple. A Apple não é responsável pela app nem pelo seu suporte, e não tem obrigações de manutenção ou de garantia além das previstas na lei e nas regras da App Store. iPhone, Siri e App Store são marcas da Apple Inc.</p>"
+  },
+  "js": {
+    "lines": {
+      "thriving": "Olha-me esta flor. Somos uma equipa imparável.",
+      "happy": "Tudo verde por aqui. Continua assim.",
+      "thirsty": "Eu sou um cacto e até eu bebo mais água que tu.",
+      "parched": "Isto já não é sede, é um deserto. Água, por favor!",
+      "restless": "Levanta-te. Eu não posso, mas tu podes.",
+      "sleepy": "Se não te levantares, vou dormir uma sesta.",
+      "asleep": "Zzz… (levanta-te para me acordar)"
+    },
+    "names": {
+      "thriving": "A florir",
+      "happy": "Feliz",
+      "thirsty": "Com sede",
+      "parched": "A secar",
+      "restless": "Inquieto",
+      "sleepy": "Com sono",
+      "asleep": "A dormir"
+    },
+    "alts": {
+      "thriving": "O cacto verde, com uma flor no topo",
+      "happy": "O cacto, verde e bem-disposto",
+      "thirsty": "O cacto cor de oliva, com sede",
+      "parched": "O cacto castanho e seco",
+      "restless": "O cacto a afundar-se no vaso, com pó",
+      "sleepy": "O cacto pequeno e cinzento, com olheiras e teias",
+      "asleep": "O cacto a dormir no vaso"
+    },
+    "fmt": {
+      "water": "{ml} de {max} ml",
+      "water_aria": "{ml} ml de {max} ml",
+      "sit": "{min} min",
+      "sit_aria": "{min} minutos sentado"
+    },
+    "periods": {
+      "month": { "price": "1,99 € <small>/mês</small>", "note": "Cancelas quando quiseres.", "tag": "Mensal" },
+      "year": { "price": "9,99 € <small>/ano</small>", "note": "7 dias grátis, depois cerca de 0,83 € por mês.", "tag": "Poupa 58%" }
+    }
+  }
+}

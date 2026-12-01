@@ -1,23 +1,225 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cactooapp.com/</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <image:image><image:loc>https://cactooapp.com/img/og-cactoo.png</image:loc></image:image>
-    <image:image><image:loc>https://cactooapp.com/img/shots/home-light.png</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/"/>
+    <image:image><image:loc>https://cactooapp.com/img/og/en.png</image:loc></image:image>
   </url>
   <url>
-    <loc>https://cactooapp.com/privacidade.html</loc>
+    <loc>https://cactooapp.com/pt/</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>yearly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/"/>
+    <image:image><image:loc>https://cactooapp.com/img/og/pt.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/"/>
+    <image:image><image:loc>https://cactooapp.com/img/og/es.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/de/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/"/>
+    <image:image><image:loc>https://cactooapp.com/img/og/de.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/fr/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/"/>
+    <image:image><image:loc>https://cactooapp.com/img/og/fr.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/ja/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/"/>
+    <image:image><image:loc>https://cactooapp.com/img/og/ja.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/privacy.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/privacy.html"/>
   </url>
   <url>
-    <loc>https://cactooapp.com/termos.html</loc>
+    <loc>https://cactooapp.com/pt/privacy.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/es/privacy.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/de/privacy.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/fr/privacy.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/ja/privacy.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/terms.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/pt/terms.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/es/terms.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/de/terms.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/fr/terms.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://cactooapp.com/ja/terms.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cactooapp.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cactooapp.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cactooapp.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cactooapp.com/terms.html"/>
   </url>
 </urlset>

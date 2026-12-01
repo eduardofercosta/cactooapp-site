@@ -11,6 +11,20 @@ Options -Indexes
   RewriteEngine On
   RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
   RewriteRule ^index\.html$ / [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/(pt|es|de|fr|ja)/index\.html[\s?] [NC]
+  RewriteRule ^(pt|es|de|fr|ja)/index\.html$ /$1/ [R=301,L]
+
+  # Old Portuguese addresses (the app and App Store Connect may still link to them)
+  RewriteRule ^privacidade\.html$ /pt/privacy.html [R=301,L]
+  RewriteRule ^termos\.html$ /pt/terms.html [R=301,L]
+  RewriteRule ^img/og-cactoo\.png$ /img/og/pt.png [R=301,L]
+
+  # Build sources are not part of the site
+  RewriteRule ^(src|i18n)(/|$) - [R=404,L]
+  RewriteRule ^(build\.py|README\.md)$ - [R=404,L]
+
+  # /pt → /pt/
+  RewriteRule ^(pt|es|de|fr|ja)$ /$1/ [R=301,L]
 </IfModule>
 
 # Compressão

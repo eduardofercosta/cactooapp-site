@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  
+  <title>Cactoo — iPhoneで水分補給と休憩をリマインド</title>
+  <meta name="description" content="仕事中に水を飲むこと、立ち上がることを思い出させてくれるiPhoneアプリ。水を飲まないと枯れて、座りっぱなしだと眠ってしまうデスクのサボテンです。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Eduardo Fernandes da Costa">
+  <meta name="theme-color" content="#0E0E0D">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://cactooapp.com/ja/">
+  <link rel="alternate" hreflang="en" href="https://cactooapp.com/">
+  <link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/">
+  <link rel="alternate" hreflang="es" href="https://cactooapp.com/es/">
+  <link rel="alternate" hreflang="de" href="https://cactooapp.com/de/">
+  <link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/">
+  <link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://cactooapp.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cactoo">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="pt_PT">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:url" content="https://cactooapp.com/ja/">
+  <meta property="og:title" content="Cactoo — もっと水を。もっと立ち上がろう。">
+  <meta property="og:description" content="水を飲まないと枯れて、立ち上がらないと眠ってしまうデスクのサボテン。iPhone向けの水分補給と休憩のリマインダー。">
+  <meta property="og:image" content="https://cactooapp.com/img/og/ja.png?v=28484ad6">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="花を咲かせたCactooのサボテンと「もっと水を。もっと立ち上がろう。」の文字、App StoreとGoogle Playのバッジ、「AIなし」「データ収集なし」の表示。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cactoo — もっと水を。もっと立ち上がろう。">
+  <meta name="twitter:description" content="水を飲むこと、立ち上がることを思い出させてくれるデスクのサボテン。iPhone向け。">
+  <meta name="twitter:image" content="https://cactooapp.com/img/og/ja.png?v=28484ad6">
+
+  <link rel="icon" href="/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/img/icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" as="image" href="/img/shots/home-light.png?v=28484ad6" fetchpriority="high">
+  <link rel="stylesheet" href="/style.css?v=40572cea">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cactooapp.com/#website",
+      "url": "https://cactooapp.com/",
+      "name": "Cactoo",
+      "inLanguage": ["en", "pt-PT", "es", "de", "fr", "ja"],
+      "publisher": { "@id": "https://eduardofercosta.com/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://eduardofercosta.com/#person",
+      "name": "Eduardo Fernandes da Costa",
+      "url": "https://eduardofercosta.com"
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://cactooapp.com/#app",
+      "name": "Cactoo",
+      "url": "https://cactooapp.com/ja/",
+      "description": "仕事中に水を飲むこと、立ち上がることを思い出させてくれるデスクのサボテンのiPhoneアプリ。水を飲み忘れると枯れ、座りすぎると眠ってしまいます。",
+      "operatingSystem": "iOS 17以降",
+      "applicationCategory": "HealthApplication",
+      "applicationSubCategory": "水分補給と休憩",
+      "inLanguage": ["pt-PT", "en"],
+      "image": "https://cactooapp.com/img/og/ja.png?v=28484ad6",
+      "screenshot": [
+        "https://cactooapp.com/img/shots/home-light.png",
+        "https://cactooapp.com/img/shots/history.png",
+        "https://cactooapp.com/img/shots/wardrobe.png"
+      ],
+      "author": { "@id": "https://eduardofercosta.com/#person" },
+      "offers": [
+        { "@type": "Offer", "name": "無料", "price": "0", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Premium 月額", "price": "1.99", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Premium 年額", "price": "9.99", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Premium 買い切り", "price": "69.99", "priceCurrency": "EUR" }
+      ],
+      "featureList": ["勤務時間中の水分補給リマインダー", "座りすぎたときの立ち上がりリマインダー", "iPhoneの歩数で休憩を自動検出", "ウィジェットとSiriショートカット", "スタンプと花のコレクションがある履歴", "サボテンの着せ替え"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cactooapp.com/ja/#faq",
+      "inLanguage": "ja",
+      "mainEntity": [
+        { "@type": "Question", "name": "アカウントは必要ですか？", "acceptedAnswer": { "@type": "Answer", "text": "いいえ。アプリを開いて、サボテンに名前をつけ、飲みたい水の量と勤務時間を伝えるだけです。" } },
+        { "@type": "Question", "name": "立ち上がったことをどうやって知るのですか？", "acceptedAnswer": { "@type": "Answer", "text": "iPhoneがすでに数えている歩数（モーションとフィットネス）を使います。少し歩けば休憩としてカウントされます。「立つ」をタップしても記録できます。 iOSではバックグラウンドで歩数を常に数え続けることができないため、アプリを再び開いたときに歩いた記録が反映されます。" } },
+        { "@type": "Question", "name": "どのくらい水を飲めばいいですか？", "acceptedAnswer": { "@type": "Answer", "text": "初期設定で、体重をもとにアプリが目標を提案します。目標はいつでも変更できます。Cactooは親しみやすいリマインダーであり、医療上のアドバイスではありません。持病のある方は、医師の指示に従ってください。" } },
+        { "@type": "Question", "name": "通知だらけになりませんか？", "acceptedAnswer": { "@type": "Answer", "text": "通知が届くのは、勤務時間内のあなたが選んだ曜日だけです。水の目標を達成すると、それ以上は通知しません。2つのリマインダーがほぼ同時になる場合は、1つにまとめます。" } },
+        { "@type": "Question", "name": "広告はありますか？データを収集しますか？", "acceptedAnswer": { "@type": "Answer", "text": "いいえ。Cactooには広告もアカウントも、私たちのサーバーもありません。記録はiPhoneの中に残り、アプリ内に広告や分析の仕組みは一切ありません。Premiumの購入はAppleが処理します。" } },
+        { "@type": "Question", "name": "Android版はありますか？", "acceptedAnswer": { "@type": "Answer", "text": "準備中です。CactooはまずiPhone（iOS 17以降）で登場し、その後Google PlayでAndroid版を公開します。" } }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#content">本文へスキップ</a>
+
+<!-- Small inline icon set -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.6 6-11 6-11z"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 1 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="17" height="7" rx="2"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><circle cx="12" cy="15" r="1.6" fill="currentColor"/></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2s-1-1.6-1-2.6S14 15 15.5 15H18a3 3 0 0 0 3-3c0-5-4-9-9-9z"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="11" cy="7.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="3"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5M3.5 3.5l17 17"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
+  </defs>
+</svg>
+
+
+<header class="hero" id="top">
+  <div class="container">
+    <nav class="nav" aria-label="メイン">
+      <a class="brand" href="#top"><img src="/img/icon.png" alt="" width="30" height="30">Cactoo</a>
+      <div class="nav-links">
+        <a href="#features">機能</a>
+        <a href="#pricing">料金</a>
+        <a href="#faq">よくある質問</a>
+        <details class="lang">
+          <summary aria-label="言語: 日本語"><svg aria-hidden="true"><use href="#i-globe"/></svg><span>JA</span></summary>
+          <ul class="lang-menu">
+          <li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li>
+          <li><a href="/pt/" hreflang="pt-PT" lang="pt-PT" data-lang="pt">Português</a></li>
+          <li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li>
+          <li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+          <li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+          <li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li>
+          </ul>
+        </details>
+        <a class="pill pill--light pill--sm" href="#app-store">ダウンロード</a>
+      </div>
+    </nav>
+
+    <div class="hero-copy center" id="content">
+      <h1><span class="line"><span>もっと水を。</span></span><span class="line"><span class="accent-green">もっと立ち上がろう。</span></span></h1>
+      <p class="sub after">ちょっぴり皮肉屋なデスクのサボテン。水を飲み忘れると枯れて、座りっぱなしだと眠ってしまいます。</p>
+      <div class="actions after">
+        <a class="pill pill--green" href="#try">サボテンを試す <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="stores after" id="app-store">
+        <span class="store-badge" role="img" aria-label="App Storeでまもなく配信"><img src="/img/badges/app-store-ja.svg" alt="" width="131" height="48"></span>
+        <span class="store-badge store-badge--gp" role="img" aria-label="Google Playでまもなく配信"><img src="/img/badges/google-play-ja.png" alt="" width="164" height="63"></span>
+      </div>
+      <p class="note after">iPhone版まもなく登場（iOS 17以降）。Android版はその後に。</p>
+    </div>
+  </div>
+
+  <div class="stage-hero">
+    <div class="glowwrap" aria-hidden="true"><div class="horizon"></div></div>
+    <div class="float float--l" aria-hidden="true"><img src="/img/cactus/state-w2-s0.png?v=28484ad6" alt=""><span><b>ピコス</b>サボテンのぼくでさえ、きみより水を飲んでるよ。</span></div>
+    <div class="phone"><img fetchpriority="high" src="/img/shots/home-light.png?v=28484ad6" alt="Cactooの「今日」画面：サボテン、水2,000 mlのうち1,250 ml、休憩6回のうち3回" width="506" height="1100"></div>
+    <div class="float float--r" aria-hidden="true"><img src="/img/cactus/state-w4-s2.png?v=28484ad6" alt=""><span><b>ピコス</b>立って。ぼくは無理だけど、きみはできる。</span></div>
+  </div>
+
+  <ul class="container numbers">
+    <li class="reveal"><b class="c-water">0</b><span>アカウント登録</span></li>
+    <li class="reveal"><b class="c-terra">36</b><span>サボテンのセリフ</span></li>
+    <li class="reveal"><b class="c-gold">24</b><span>アクセサリー</span></li>
+    <li class="reveal"><b class="c-green">16</b><span>1年に咲く花</span></li>
+  </ul>
+</header>
+
+<main>
+  <section class="features container" id="features" aria-labelledby="feat-title">
+    <h2 class="h-lg center reveal" id="feat-title">あなたの仕事の1日に<br><span class="dim">反応するサボテン。</span></h2>
+    <p class="sub center reveal">勤務時間を一度伝えるだけ。あとはおまかせ。時間外は邪魔しません。</p>
+
+    <div class="tabs reveal" role="tablist" aria-label="機能">
+      <button class="tab tab--water" role="tab" id="t-today" aria-controls="p-today" aria-selected="true"><svg aria-hidden="true"><use href="#i-drop"/></svg>今日</button>
+      <button class="tab tab--terra" role="tab" id="t-reminders" aria-controls="p-reminders" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-bell"/></svg>リマインダー</button>
+      <button class="tab tab--gold" role="tab" id="t-widgets" aria-controls="p-widgets" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-grid"/></svg>ウィジェット</button>
+      <button class="tab tab--gold" role="tab" id="t-history" aria-controls="p-history" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-cal"/></svg>履歴</button>
+      <button class="tab tab--blossom" role="tab" id="t-wardrobe" aria-controls="p-wardrobe" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-brush"/></svg>着せ替え</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-today" aria-labelledby="t-today">
+      <div class="glow g-green" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>今日大切なことを、ひとつの画面に。</h3>
+        <p>上にサボテン、その下に水と休憩が並びます。「飲む」か「立つ」をタップすれば、すぐに反応します。</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>色を見れば、今の時間までに十分飲めているかがわかります。</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>iPhoneが歩数を数えて、立ち上がったことを自動で認識します。</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>2つの目標を達成すると、サボテンに花が咲きます。</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/home-dark.png?v=28484ad6" alt="ダークモードの「今日」画面" width="506" height="1100" loading="lazy" decoding="async"></div></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-reminders" aria-labelledby="t-reminders" hidden>
+      <div class="glow g-terra" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>必要なときだけ、お知らせ。</h3>
+        <p>勤務時間内の、あなたが選んだ曜日だけ。水の目標を達成したら静かになります。</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>水分補給は45・60・90・120分ごと。</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>座っている時間の上限が来たら、立ち上がりのお知らせ。</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>通知から直接「+250 ml」や「立つ」で記録。</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/settings.png?v=28484ad6" alt="水分補給と立ち上がりのリマインダー設定" width="414" height="900" loading="lazy" decoding="async"></div></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-widgets" aria-labelledby="t-widgets" hidden>
+      <div class="glow g-water" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>アプリを開かずに記録。</h3>
+        <p>ホーム画面とロック画面のウィジェット。ボタンはその場で使えます。</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>小・中サイズと、ロック画面用の3サイズ。</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Siriとショートカット：声で水や休憩を記録。</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>iPhoneに合わせてライトにもダークにも。</li>
+        </ul>
+      </div>
+      <div class="media"><img class="widget" src="/img/shots/widget-medium.png?v=28484ad6" alt="中サイズのウィジェット：2,000 mlのうち1,250 ml、休憩6回のうち3回、「飲む」と「立つ」のボタン" width="1000" height="473" loading="lazy" decoding="async"></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-history" aria-labelledby="t-history" hidden>
+      <div class="glow g-gold" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>金のスタンプ、連続記録、そして花。</h3>
+        <p>2つの目標を達成した日にはスタンプがもらえます。スタンプを集めると、毎年新しい花のコレクションが解放されます。</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>1週間の水分をグラフと文章のまとめで。</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>月のカレンダーと、毎日の立っていた時間・座っていた時間。</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>いちばん珍しい花には250個のスタンプが必要です。</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/history.png?v=28484ad6" alt="履歴：7日連続、スタンプ39個、週のグラフ" width="414" height="900" loading="lazy" decoding="async"></div></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-wardrobe" aria-labelledby="t-wardrobe" hidden>
+      <div class="glow g-green" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>あなた好みのサボテンに。</h3>
+        <p>3つの品種、4つの色、ポルトガルのタイル柄を含む6つの鉢、24のアクセサリー。リスボンの6月の祭りにはバジルの鉢植え、クリスマスにはニット帽が届きます。</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>モダンとクラシック、2つの描画スタイル。</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>季節のアクセサリーは、その時期は無料。</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>ライトとダークのアプリアイコンが9種類。</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/wardrobe.png?v=28484ad6" alt="サボテンの着せ替え画面。スタイルと品種を選べます" width="414" height="900" loading="lazy" decoding="async"></div></div>
+    </div>
+  </section>
+
+  <div class="light">
+    <div class="container sheet-pad">
+      <section class="day" aria-labelledby="day-title">
+        <h2 class="h-lg center reveal" id="day-title">ピコスと過ごす1日、<br><span class="accent-terra">9時から18時まで。</span></h2>
+        <p class="sub center reveal">サボテンはあなたの勤務時間に合わせて、飲んだ量や動きに応じて変わります。こんなふうに。</p>
+        <ol class="timeline">
+          <li class="moment m-water reveal">
+            <div class="art"><img src="/img/cactus/state-w3-s0.png?v=28484ad6" alt="緑色でごきげんなサボテン" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>09:00</time><h3>1日のはじまり。</h3><p>勤務時間が始まると、ピコスも一緒に目を覚まします。9時にコップが空でもまだ怒りません。その時間までに飲むべき量と比べているからです。</p></div>
+          </li>
+          <li class="moment m-terra reveal">
+            <div class="art"><img src="/img/cactus/state-w2-s0.png?v=28484ad6" alt="オリーブ色の、のどが渇いたサボテン" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>11:30</time><h3>水を飲み忘れた。</h3><p>オリーブ色になってリマインダーが届きます。通知の「+250 ml」をタップすれば完了。アプリを開く必要はありません。</p></div>
+          </li>
+          <li class="moment m-sand reveal">
+            <div class="art"><img src="/img/cactus/state-w4-s2.png?v=28484ad6" alt="鉢に沈み、ほこりをかぶったサボテン" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>15:30</time><h3>45分間座りっぱなし。</h3><p>鉢に沈んでほこりをかぶります。歩いてコーヒーを取りに行けば、iPhoneが歩数を数えて休憩が自動で記録されます。</p></div>
+          </li>
+          <li class="moment m-gold reveal">
+            <div class="art"><img src="/img/cactus/bloom.png?v=28484ad6" alt="てっぺんに花が咲いた緑のサボテン" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>18:00</time><h3>今日も達成。</h3><p>水も休憩もクリア。サボテンに花が咲き、花のコレクション用の金のスタンプがもらえます。</p></div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block" id="try" aria-labelledby="try-title">
+        <h2 class="h-lg center reveal" id="try-title">ピコスを<br><span class="accent-green">ここで試そう。</span></h2>
+        <p class="sub center reveal">アプリと同じコードで描かれた、アプリのサボテンです。自分の1日のつもりで、水と座っている時間を動かしてみてください。</p>
+
+        <div class="try-card reveal">
+          <div class="try-stage" id="stage" data-mood="happy">
+            <div class="cloud c1" aria-hidden="true"></div><div class="cloud c2" aria-hidden="true"></div>
+            <div class="bubble" aria-live="polite"><b>ピコス</b><p id="line">こっちは緑でいっぱい。その調子！</p></div>
+            <figure><img id="cactus" src="/img/cactus/state-w3-s0.png?v=28484ad6" alt="緑色でごきげんなサボテン" width="360" height="450"></figure>
+          </div>
+          <div class="try-controls">
+            <div class="ctl">
+              <label for="water">今日飲んだ水 <output id="water-out" for="water">2,000 mlのうち1,500 ml</output></label>
+              <input id="water" type="range" min="0" max="4" step="1" value="3" aria-valuetext="2,000 mlのうち1,500 ml">
+              <p>時間どおりに飲めば緑、のどが渇くとオリーブ色、忘れると茶色に。</p>
+            </div>
+            <div class="ctl">
+              <label for="sitting">座っている時間 <output id="sitting-out" for="sitting">0分</output></label>
+              <input id="sitting" type="range" min="0" max="4" step="1" value="0" aria-valuetext="座っている時間 0分">
+              <p>上限45分の場合：鉢に沈み、ほこりをかぶり、その2倍で眠ります。</p>
+            </div>
+            <div class="try-row">
+              <span class="mood-chip"><i id="mood-dot"></i><span id="mood">ごきげん</span></span>
+              <button class="pill pill--green" type="button" id="bloom">1日を達成</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini">
+          <div class="reveal"><span class="ico ico--blossom"><svg aria-hidden="true"><use href="#i-user"/></svg></span><h3>アカウント不要</h3><p>サボテンの名前と目標、勤務時間を決めるだけ。</p></div>
+          <div class="reveal"><span class="ico ico--green"><svg aria-hidden="true"><use href="#i-lock"/></svg></span><h3>データはiPhoneに</h3><p>水、休憩、歩数はあなたのスマホに残ります。</p></div>
+          <div class="reveal"><span class="ico ico--water"><svg aria-hidden="true"><use href="#i-mic"/></svg></span><h3>Siriとショートカット</h3><p>声だけで水や休憩を記録。</p></div>
+          <div class="reveal"><span class="ico ico--slate"><svg aria-hidden="true"><use href="#i-moon"/></svg></span><h3>ダークモード</h3><p>さらに大きな文字、VoiceOver、視差効果を減らすにも対応。</p></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="block" aria-labelledby="lines-title">
+      <div class="container lines-head">
+        <h2 class="h-lg reveal" id="lines-title">いつだって<br><span class="accent-terra">ひとこと言いたい。</span></h2>
+        <div class="scroll-btns reveal">
+          <button type="button" data-dir="-1" aria-label="前のセリフ"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button type="button" data-dir="1" aria-label="次のセリフ"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="scroller" id="scroller" tabindex="0" aria-label="サボテンのセリフ">
+        <figure class="quote q-gold"><div class="art"><img src="/img/cactus/bloom.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>この花を見てよ。ぼくたち、最強のチームだね。</blockquote><span>2つの目標を達成</span></figure>
+        <figure class="quote q-green"><div class="art"><img src="/img/cactus/state-w4-s0.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>今日はちょっとうらやましいくらい。よくやったね。</blockquote><span>水分たっぷり</span></figure>
+        <figure class="quote q-terra"><div class="art"><img src="/img/cactus/state-w2-s0.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>舌が乾いてきた。文字どおりね。</blockquote><span>のどが渇いた</span></figure>
+        <figure class="quote q-terra"><div class="art"><img src="/img/cactus/state-w0-s0.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>水の入ったコップの蜃気楼が見える…</blockquote><span>からからに</span></figure>
+        <figure class="quote q-sand"><div class="art"><img src="/img/cactus/state-w4-s2.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>座りっぱなしすぎて、ほこりがたまってきた。</blockquote><span>座りすぎの上限を超えたとき</span></figure>
+        <figure class="quote q-sand"><div class="art"><img src="/img/cactus/state-w4-s3.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>クモが腕に引っ越してきたんだけど…</blockquote><span>眠そう</span></figure>
+        <figure class="quote q-water"><div class="art"><img src="/img/cactus/state-w4-s4.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>Zzz… 空っぽの椅子の夢を見てる…</blockquote><span>睡眠中：立ち上がれば起きます</span></figure>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="block" id="pricing" aria-labelledby="price-title">
+        <div class="pricing-wrap reveal">
+          <div class="pricing-top">
+            <div>
+              <h2 class="h-lg" id="price-title">ずっと無料。<br><span class="accent-water">Premiumはお好みで。</span></h2>
+              <p class="sub">無料版で基本はすべてそろいます。広告もありません。Premiumでさらに楽しめます。</p>
+            </div>
+            <div class="switch" role="group" aria-label="Premiumの期間">
+              <button type="button" aria-pressed="false" data-period="month">月額</button>
+              <button type="button" aria-pressed="true" data-period="year">年額 <span class="save">−58%</span></button>
+            </div>
+          </div>
+
+          <div class="plans">
+            <article class="plan">
+              <div class="plan-head"><img src="/img/cactus/state-w3-s0.png?v=28484ad6" alt=""><h3>無料</h3></div>
+              <p class="who">明日からもっと水を飲みたい人に。</p>
+              <p class="price">€0</p>
+              <p class="price-note">広告なし、アカウント不要。</p>
+              <a class="pill pill--soft" href="#app-store">ダウンロード</a>
+              <ul>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>水、休憩、そしてサボテン</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>勤務時間内のリマインダー</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>ウィジェットとSiri</li>
+              </ul>
+            </article>
+
+            <article class="plan plan--dark">
+              <div class="plan-head"><img src="/img/cactus/look-office.png?v=28484ad6" alt=""><h3>Premium</h3><span class="tag" id="plan-tag">58%お得</span></div>
+              <p class="who">サボテンをとことん楽しみたい人に。</p>
+              <p class="price" id="plan-price">€9.99 <small>/年</small></p>
+              <p class="price-note" id="plan-note">7日間無料、その後は月あたり約€0.83。</p>
+              <a class="pill pill--gold" href="#app-store">7日間無料で試す</a>
+              <ul>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>すべての履歴、スタンプ、連続記録</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>すべての鉢、色、アクセサリー</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>クラシックスタイル、テーマ、追加アイコン8種</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>どの日の記録も編集可能</li>
+              </ul>
+            </article>
+
+            <article class="plan">
+              <div class="plan-head"><img src="/img/cactus/look-bloom-queen.png?v=28484ad6" alt=""><h3>買い切り</h3><span class="tag">支払いは1回だけ</span></div>
+              <p class="who">ずっと使うと決めている人に。</p>
+              <p class="price">€69.99</p>
+              <p class="price-note">更新なし。</p>
+              <a class="pill pill--ink" href="#app-store">アプリで選ぶ</a>
+              <ul>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Premiumのすべて</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>珍しい花</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>詳しい統計</li>
+              </ul>
+            </article>
+          </div>
+          <p class="fine">価格はポルトガルでの税込価格です。その他の国では、App Storeに現地の価格が表示されます。購入はApp Storeを通じて行われます。サブスクリプションはAppleアカウントの設定で解約するまで自動更新され、いつでも解約できます。</p>
+        </div>
+      </section>
+
+      <section class="block privacy-band reveal" aria-labelledby="priv-title">
+        <div class="glow" aria-hidden="true"></div>
+        <div>
+          <h2 class="h-lg" id="priv-title">あなたのデータは<br><span class="accent-green">iPhoneの中だけに。</span></h2>
+          <p class="sub">アカウントもログインも、私たちのサーバーもありません。Cactooはデータを収集しません。</p>
+          <a class="pill pill--light" href="/ja/privacy.html">プライバシーポリシーを読む</a>
+        </div>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-lock"/></svg><span><strong>水、休憩、歩数。</strong> 保存も読み取りも、あなたのスマホの中だけで。</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>広告なし、トラッキングなし。</strong> アプリには広告や分析の仕組みがなく、記録がスマホの外に出ることはありません。</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>AIなし。</strong> サボテンのセリフと週のレポートは、テンプレートをもとに人の手で書いています。</span></li>
+        </ul>
+      </section>
+
+      <section class="block faq" id="faq" aria-labelledby="faq-title">
+        <div class="reveal">
+          <h2 class="h-lg" id="faq-title">よくある<br><span class="accent-blossom">質問。</span></h2>
+          <p class="sub">ほかにご質問があれば、こちらまで： <a href="mailto:support@cactooapp.com">support@cactooapp.com</a>.</p>
+        </div>
+        <div class="qa">
+          <details class="reveal" open><summary>アカウントは必要ですか？<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>いいえ。アプリを開いて、サボテンに名前をつけ、飲みたい水の量と勤務時間を伝えるだけです。</p></div></details>
+          <details class="reveal"><summary>立ち上がったことをどうやって知るのですか？<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>iPhoneがすでに数えている歩数（モーションとフィットネス）を使います。少し歩けば休憩としてカウントされます。「立つ」をタップしても記録できます。</p><p>iOSではバックグラウンドで歩数を常に数え続けることができないため、アプリを再び開いたときに歩いた記録が反映されます。</p></div></details>
+          <details class="reveal"><summary>どのくらい水を飲めばいいですか？<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>初期設定で、体重をもとにアプリが目標を提案します。目標はいつでも変更できます。Cactooは親しみやすいリマインダーであり、医療上のアドバイスではありません。持病のある方は、医師の指示に従ってください。</p></div></details>
+          <details class="reveal"><summary>通知だらけになりませんか？<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>通知が届くのは、勤務時間内のあなたが選んだ曜日だけです。水の目標を達成すると、それ以上は通知しません。2つのリマインダーがほぼ同時になる場合は、1つにまとめます。</p></div></details>
+          <details class="reveal"><summary>広告はありますか？データを収集しますか？<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>いいえ。Cactooには広告もアカウントも、私たちのサーバーもありません。記録はiPhoneの中に残り、アプリ内に広告や分析の仕組みは一切ありません。Premiumの購入はAppleが処理します。</p></div></details>
+          <details class="reveal"><summary>Android版はありますか？<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>準備中です。CactooはまずiPhone（iOS 17以降）で登場し、その後Google PlayでAndroid版を公開します。</p></div></details>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="final center" aria-labelledby="final-title">
+    <div class="container">
+      <h2 class="h-lg reveal" id="final-title">あなたのサボテンが<br><span class="accent-green">待っています。</span></h2>
+      <p class="sub reveal">CactooはまもなくApp Storeに、その後Google Playに登場します。それまでは、コップ1杯の水をどうぞ。サボテンも喜びます。</p>
+      <div class="actions reveal">
+        <a class="pill pill--green" href="#try">もう一度試す</a>
+        <a class="pill pill--dark" href="mailto:support@cactooapp.com?subject=Cactoo%E3%81%AE%E9%85%8D%E4%BF%A1%E9%96%8B%E5%A7%8B%E3%82%92%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84">配信開始を知らせて</a>
+      </div>
+      <div class="stores reveal" aria-label="ストア">
+        <span class="store-badge" role="img" aria-label="App Storeでまもなく配信"><img src="/img/badges/app-store-ja.svg" alt="" width="131" height="48" loading="lazy"></span>
+        <span class="store-badge store-badge--gp" role="img" aria-label="Google Playでまもなく配信"><img src="/img/badges/google-play-ja.png" alt="" width="164" height="63" loading="lazy"></span>
+      </div>
+    </div>
+    <div class="glowwrap" aria-hidden="true"><div class="horizon"></div></div>
+    <figure><img class="breathe" src="/img/cactus/bloom.png?v=28484ad6" alt="てっぺんに花が咲いた緑のサボテン" width="360" height="450" loading="lazy" decoding="async"></figure>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <div class="foot-top">
+      <div>
+        <a class="brand" href="/ja/"><img src="/img/icon.png" alt="" width="30" height="30">Cactoo</a>
+        <p class="tagline">水を飲んで、立ち上がる習慣をくれるデスクのサボテン。</p>
+      </div>
+      <div><h4>App</h4><ul><li><a href="/ja/#features">機能</a></li><li><a href="/ja/#try">試してみる</a></li><li><a href="/ja/#pricing">料金</a></li></ul></div>
+      <div><h4>ヘルプ</h4><ul><li><a href="/ja/#faq">よくある質問</a></li><li><a href="mailto:support@cactooapp.com">support@cactooapp.com</a></li></ul></div>
+      <div><h4>規約</h4><ul><li><a href="/ja/privacy.html">プライバシー</a></li><li><a href="/ja/terms.html">利用規約</a></li></ul></div>
+      <div><h4>言語</h4><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt/" hreflang="pt-PT" lang="pt-PT" data-lang="pt">Português</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li></ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Cactoo, 制作： <a href="https://eduardofercosta.com">Eduardo Fernandes da Costa</a>. iPhoneおよびApp Storeは、Apple Inc.の商標です。</span>
+      <a href="#top">ページの先頭へ</a>
+    </div>
+  </div>
+</footer>
+<script>
+  // Remember the language picked, and close the language menu on an outside click or Escape.
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('[data-lang]');
+    if (a) try { localStorage.setItem('lang', a.dataset.lang); } catch (_) {}
+    document.querySelectorAll('.lang[open]').forEach((d) => { if (!d.contains(e.target)) d.open = false; });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    document.querySelectorAll('.lang[open]').forEach((d) => { d.open = false; d.querySelector('summary').focus(); });
+  });
+</script>
+
+
+<script id="i18n" type="application/json">{"lines": {"thriving": "この花を見てよ。ぼくたち、最強のチームだね。", "happy": "こっちは緑でいっぱい。その調子！", "thirsty": "サボテンのぼくでさえ、きみより水を飲んでるよ。", "parched": "もう渇きじゃなくて砂漠だよ。水をちょうだい！", "restless": "立って。ぼくは無理だけど、きみはできる。", "sleepy": "立ち上がらないなら、ぼく昼寝しちゃうよ。", "asleep": "Zzz…（立ち上がると起きるよ）"}, "names": {"thriving": "開花中", "happy": "ごきげん", "thirsty": "のどが渇いた", "parched": "からからに", "restless": "そわそわ", "sleepy": "眠そう", "asleep": "睡眠中"}, "alts": {"thriving": "てっぺんに花が咲いた緑のサボテン", "happy": "緑色でごきげんなサボテン", "thirsty": "オリーブ色の、のどが渇いたサボテン", "parched": "茶色く枯れかけたサボテン", "restless": "鉢に沈み、ほこりをかぶったサボテン", "sleepy": "目の下にくまがあり、クモの巣がかかった小さな灰色のサボテン", "asleep": "鉢の中で眠っているサボテン"}, "fmt": {"water": "{max} mlのうち{ml} ml", "water_aria": "{max} mlのうち{ml} ml", "sit": "{min}分", "sit_aria": "座っている時間 {min}分"}, "periods": {"month": {"price": "€1.99 <small>/月<\/small>", "note": "いつでも解約できます。", "tag": "月額"}, "year": {"price": "€9.99 <small>/年<\/small>", "note": "7日間無料、その後は月あたり約€0.83。", "tag": "58%お得"}}}</script>
+<script src="/app.js?v=4e290bb8" defer></script>
+</body>
+</html>

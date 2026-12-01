@@ -1,25 +1,40 @@
 # cactooapp.com
 
-Site da app Cactoo: página de divulgação, política de privacidade e termos de utilização.
-HTML e CSS estáticos, sem build: a raiz do repositório é a raiz do site.
+Site da app Cactoo: página de divulgação, política de privacidade e termos de utilização,
+em seis línguas. HTML e CSS estáticos: a raiz do repositório é a raiz do site.
 
-- `index.html`, `privacidade.html`, `termos.html`
-- `style.css`, `app.js`
-- `img/cactus/`: o cacto exportado pela própria app (`CACTO_EXPORT_SITE=1`, em Debug)
-- `img/shots/`, `video/`: capturas e gravação do simulador
+## Línguas
+
+Inglês na raiz (língua principal) e as outras em pastas: `/pt/`, `/es/`, `/de/`, `/fr/`, `/ja/`.
+Cada língua tem `index.html`, `privacy.html` e `terms.html`.
+
+- `src/`: os modelos das páginas (o layout é um só para todas as línguas).
+- `i18n/<língua>.json`: o texto de cada língua, incluindo as frases que o `app.js` usa (`js`).
+- `build.py`: gera as páginas, o `sitemap.xml` e as versões (`?v=`) do CSS, do JS e das imagens.
+
+Depois de mudar um modelo, um texto, o `style.css` ou o `app.js`, corre antes do commit:
+
+    python3 build.py
+
+As imagens de partilha (`img/og/<língua>.png`) são geradas com o Chrome a partir de `src/og.html`.
+Com o site servido localmente (`python3 -m http.server 8765`), corre `python3 build.py --og`.
+
+Para acrescentar uma língua: cria `i18n/<código>.json` (com as mesmas chaves que `en.json`),
+os selos `img/badges/app-store-<código>.svg` e `google-play-<código>.png`, e junta-a a `LANGS`
+em `build.py` e às regras do `.htaccess`.
+
+Na primeira visita à raiz, quem tem o browser noutra língua do site é levado para essa língua.
+A escolha no menu de línguas fica guardada no browser (`localStorage`), e não volta a ser redirecionado.
 
 ## SEO
 
-- Títulos e descrições por página, `canonical`, Open Graph e Twitter com `img/og-cactoo.png` (1200×630).
+- Títulos e descrições por página e língua, `canonical`, `hreflang` (com `x-default` em inglês),
+  Open Graph e Twitter com a imagem de cada língua.
 - Dados estruturados (JSON-LD): `WebSite`, `Person`, `MobileApplication` com preços e `FAQPage`
   na página inicial; `BreadcrumbList` nas páginas legais.
-- `robots.txt`, `sitemap.xml` (atualizar `lastmod` quando o conteúdo mudar), `site.webmanifest`.
-- `404.html` e `.htaccess` (página de erro, compressão, cache e cabeçalhos de segurança).
+- `robots.txt`, `sitemap.xml` (gerado, com as versões de cada página noutras línguas), `site.webmanifest`.
+- `404.html` e `.htaccess`: página de erro, redirecionamentos dos endereços antigos
+  (`/privacidade.html` → `/pt/privacy.html`, `/termos.html` → `/pt/terms.html`), compressão, cache
+  e cabeçalhos de segurança. `src/`, `i18n/` e `build.py` não são servidos.
 - Quando a app sair: pôr o link da App Store nos botões `#app-store` e acrescentar
-  `<meta name="apple-itunes-app" content="app-id=…">` no `<head>` da página inicial.
-
-## Cache
-
-O `.htaccess` guarda o CSS e o JS uma semana no browser. Por isso, depois de mudar `style.css` ou
-`app.js`, corre `./bump-assets.sh` antes do commit: põe uma versão nova nos links e os browsers
-vão buscar os ficheiros novos.
+  `<meta name="apple-itunes-app" content="app-id=…">` no `<head>` de `src/index.html`.

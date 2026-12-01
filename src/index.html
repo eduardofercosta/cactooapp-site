@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="{{@htmllang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  {{@redirect}}
+  <title>{{meta.title}}</title>
+  <meta name="description" content="{{meta.desc}}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Eduardo Fernandes da Costa">
+  <meta name="theme-color" content="#0E0E0D">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="{{@url}}">
+{{@alternates}}
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cactoo">
+  <meta property="og:locale" content="{{@oglocale}}">
+{{@ogalts}}
+  <meta property="og:url" content="{{@url}}">
+  <meta property="og:title" content="{{meta.og_title}}">
+  <meta property="og:description" content="{{meta.og_desc}}">
+  <meta property="og:image" content="{{@og}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{meta.og_alt}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{meta.og_title}}">
+  <meta name="twitter:description" content="{{meta.tw_desc}}">
+  <meta name="twitter:image" content="{{@og}}">
+
+  <link rel="icon" href="/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/img/icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" as="image" href="/img/shots/home-light.png?v={{@v.art}}" fetchpriority="high">
+  <link rel="stylesheet" href="/style.css?v={{@v.css}}">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cactooapp.com/#website",
+      "url": "https://cactooapp.com/",
+      "name": "Cactoo",
+      "inLanguage": ["en", "pt-PT", "es", "de", "fr", "ja"],
+      "publisher": { "@id": "https://eduardofercosta.com/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://eduardofercosta.com/#person",
+      "name": "Eduardo Fernandes da Costa",
+      "url": "https://eduardofercosta.com"
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://cactooapp.com/#app",
+      "name": "Cactoo",
+      "url": "{{@url}}",
+      "description": {{json:ld.desc}},
+      "operatingSystem": {{json:ld.os}},
+      "applicationCategory": "HealthApplication",
+      "applicationSubCategory": {{json:ld.subcat}},
+      "inLanguage": ["pt-PT", "en"],
+      "image": "{{@og}}",
+      "screenshot": [
+        "https://cactooapp.com/img/shots/home-light.png",
+        "https://cactooapp.com/img/shots/history.png",
+        "https://cactooapp.com/img/shots/wardrobe.png"
+      ],
+      "author": { "@id": "https://eduardofercosta.com/#person" },
+      "offers": [
+        { "@type": "Offer", "name": {{json:ld.offer_free}}, "price": "0", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": {{json:ld.offer_month}}, "price": "1.99", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": {{json:ld.offer_year}}, "price": "9.99", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": {{json:ld.offer_life}}, "price": "69.99", "priceCurrency": "EUR" }
+      ],
+      "featureList": {{json:ld.features}}
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "{{@url}}#faq",
+      "inLanguage": "{{@htmllang}}",
+      "mainEntity": [
+        { "@type": "Question", "name": {{json:faq.q1}}, "acceptedAnswer": { "@type": "Answer", "text": {{json:faq.a1}} } },
+        { "@type": "Question", "name": {{json:faq.q2}}, "acceptedAnswer": { "@type": "Answer", "text": {{json:faq.a2}} } },
+        { "@type": "Question", "name": {{json:faq.q3}}, "acceptedAnswer": { "@type": "Answer", "text": {{json:faq.a3}} } },
+        { "@type": "Question", "name": {{json:faq.q4}}, "acceptedAnswer": { "@type": "Answer", "text": {{json:faq.a4}} } },
+        { "@type": "Question", "name": {{json:faq.q5}}, "acceptedAnswer": { "@type": "Answer", "text": {{json:faq.a5}} } },
+        { "@type": "Question", "name": {{json:faq.q6}}, "acceptedAnswer": { "@type": "Answer", "text": {{json:faq.a6}} } }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#content">{{nav.skip}}</a>
+
+{{@icons}}
+
+<header class="hero" id="top">
+  <div class="container">
+    <nav class="nav" aria-label="{{nav.label}}">
+      <a class="brand" href="#top"><img src="/img/icon.png" alt="" width="30" height="30">Cactoo</a>
+      <div class="nav-links">
+        <a href="#features">{{nav.features}}</a>
+        <a href="#pricing">{{nav.pricing}}</a>
+        <a href="#faq">{{nav.faq}}</a>
+        {{@langmenu}}
+        <a class="pill pill--light pill--sm" href="#app-store">{{nav.download}}</a>
+      </div>
+    </nav>
+
+    <div class="hero-copy center" id="content">
+      <h1><span class="line"><span>{{hero.h1a}}</span></span><span class="line"><span class="accent-green">{{hero.h1b}}</span></span></h1>
+      <p class="sub after">{{hero.sub}}</p>
+      <div class="actions after">
+        <a class="pill pill--green" href="#try">{{hero.cta}} <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="stores after" id="app-store">
+        <span class="store-badge" role="img" aria-label="{{stores.as}}"><img src="/img/badges/app-store-{{@lang}}.svg" alt="" width="{{@as_w}}" height="48"></span>
+        <span class="store-badge store-badge--gp" role="img" aria-label="{{stores.gp}}"><img src="/img/badges/google-play-{{@lang}}.png" alt="" width="164" height="63"></span>
+      </div>
+      <p class="note after">{{hero.note}}</p>
+    </div>
+  </div>
+
+  <div class="stage-hero">
+    <div class="glowwrap" aria-hidden="true"><div class="horizon"></div></div>
+    <div class="float float--l" aria-hidden="true"><img src="/img/cactus/state-w2-s0.png?v={{@v.art}}" alt=""><span><b>{{picos}}</b>{{js.lines.thirsty}}</span></div>
+    <div class="phone"><img fetchpriority="high" src="/img/shots/home-light.png?v={{@v.art}}" alt="{{hero.phone_alt}}" width="506" height="1100"></div>
+    <div class="float float--r" aria-hidden="true"><img src="/img/cactus/state-w4-s2.png?v={{@v.art}}" alt=""><span><b>{{picos}}</b>{{js.lines.restless}}</span></div>
+  </div>
+
+  <ul class="container numbers">
+    <li class="reveal"><b class="c-water">0</b><span>{{num.accounts}}</span></li>
+    <li class="reveal"><b class="c-terra">36</b><span>{{num.lines}}</span></li>
+    <li class="reveal"><b class="c-gold">24</b><span>{{num.accessories}}</span></li>
+    <li class="reveal"><b class="c-green">16</b><span>{{num.flowers}}</span></li>
+  </ul>
+</header>
+
+<main>
+  <section class="features container" id="features" aria-labelledby="feat-title">
+    <h2 class="h-lg center reveal" id="feat-title">{{feat.h2a}}<br><span class="dim">{{feat.h2b}}</span></h2>
+    <p class="sub center reveal">{{feat.sub}}</p>
+
+    <div class="tabs reveal" role="tablist" aria-label="{{nav.features}}">
+      <button class="tab tab--water" role="tab" id="t-today" aria-controls="p-today" aria-selected="true"><svg aria-hidden="true"><use href="#i-drop"/></svg>{{feat.tab1}}</button>
+      <button class="tab tab--terra" role="tab" id="t-reminders" aria-controls="p-reminders" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-bell"/></svg>{{feat.tab2}}</button>
+      <button class="tab tab--gold" role="tab" id="t-widgets" aria-controls="p-widgets" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-grid"/></svg>{{feat.tab3}}</button>
+      <button class="tab tab--gold" role="tab" id="t-history" aria-controls="p-history" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-cal"/></svg>{{feat.tab4}}</button>
+      <button class="tab tab--blossom" role="tab" id="t-wardrobe" aria-controls="p-wardrobe" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-brush"/></svg>{{feat.tab5}}</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-today" aria-labelledby="t-today">
+      <div class="glow g-green" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>{{p1.h3}}</h3>
+        <p>{{p1.p}}</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p1.t1}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p1.t2}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p1.t3}}</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/home-dark.png?v={{@v.art}}" alt="{{p1.alt}}" width="506" height="1100" loading="lazy" decoding="async"></div></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-reminders" aria-labelledby="t-reminders" hidden>
+      <div class="glow g-terra" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>{{p2.h3}}</h3>
+        <p>{{p2.p}}</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p2.t1}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p2.t2}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p2.t3}}</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/settings.png?v={{@v.art}}" alt="{{p2.alt}}" width="414" height="900" loading="lazy" decoding="async"></div></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-widgets" aria-labelledby="t-widgets" hidden>
+      <div class="glow g-water" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>{{p3.h3}}</h3>
+        <p>{{p3.p}}</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p3.t1}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p3.t2}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p3.t3}}</li>
+        </ul>
+      </div>
+      <div class="media"><img class="widget" src="/img/shots/widget-medium.png?v={{@v.art}}" alt="{{p3.alt}}" width="1000" height="473" loading="lazy" decoding="async"></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-history" aria-labelledby="t-history" hidden>
+      <div class="glow g-gold" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>{{p4.h3}}</h3>
+        <p>{{p4.p}}</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p4.t1}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p4.t2}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p4.t3}}</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/history.png?v={{@v.art}}" alt="{{p4.alt}}" width="414" height="900" loading="lazy" decoding="async"></div></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-wardrobe" aria-labelledby="t-wardrobe" hidden>
+      <div class="glow g-green" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>{{p5.h3}}</h3>
+        <p>{{p5.p}}</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p5.t1}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p5.t2}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{p5.t3}}</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/wardrobe.png?v={{@v.art}}" alt="{{p5.alt}}" width="414" height="900" loading="lazy" decoding="async"></div></div>
+    </div>
+  </section>
+
+  <div class="light">
+    <div class="container sheet-pad">
+      <section class="day" aria-labelledby="day-title">
+        <h2 class="h-lg center reveal" id="day-title">{{day.h2a}}<br><span class="accent-terra">{{day.h2b}}</span></h2>
+        <p class="sub center reveal">{{day.sub}}</p>
+        <ol class="timeline">
+          <li class="moment m-water reveal">
+            <div class="art"><img src="/img/cactus/state-w3-s0.png?v={{@v.art}}" alt="{{js.alts.happy}}" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>{{day.t1}}</time><h3>{{day.m1h}}</h3><p>{{day.m1p}}</p></div>
+          </li>
+          <li class="moment m-terra reveal">
+            <div class="art"><img src="/img/cactus/state-w2-s0.png?v={{@v.art}}" alt="{{js.alts.thirsty}}" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>{{day.t2}}</time><h3>{{day.m2h}}</h3><p>{{day.m2p}}</p></div>
+          </li>
+          <li class="moment m-sand reveal">
+            <div class="art"><img src="/img/cactus/state-w4-s2.png?v={{@v.art}}" alt="{{js.alts.restless}}" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>{{day.t3}}</time><h3>{{day.m3h}}</h3><p>{{day.m3p}}</p></div>
+          </li>
+          <li class="moment m-gold reveal">
+            <div class="art"><img src="/img/cactus/bloom.png?v={{@v.art}}" alt="{{js.alts.thriving}}" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>{{day.t4}}</time><h3>{{day.m4h}}</h3><p>{{day.m4p}}</p></div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block" id="try" aria-labelledby="try-title">
+        <h2 class="h-lg center reveal" id="try-title">{{try.h2a}}<br><span class="accent-green">{{try.h2b}}</span></h2>
+        <p class="sub center reveal">{{try.sub}}</p>
+
+        <div class="try-card reveal">
+          <div class="try-stage" id="stage" data-mood="happy">
+            <div class="cloud c1" aria-hidden="true"></div><div class="cloud c2" aria-hidden="true"></div>
+            <div class="bubble" aria-live="polite"><b>{{picos}}</b><p id="line">{{js.lines.happy}}</p></div>
+            <figure><img id="cactus" src="/img/cactus/state-w3-s0.png?v={{@v.art}}" alt="{{js.alts.happy}}" width="360" height="450"></figure>
+          </div>
+          <div class="try-controls">
+            <div class="ctl">
+              <label for="water">{{try.water}} <output id="water-out" for="water">{{try.water_init}}</output></label>
+              <input id="water" type="range" min="0" max="4" step="1" value="3" aria-valuetext="{{try.water_init_aria}}">
+              <p>{{try.water_hint}}</p>
+            </div>
+            <div class="ctl">
+              <label for="sitting">{{try.sit}} <output id="sitting-out" for="sitting">{{try.sit_init}}</output></label>
+              <input id="sitting" type="range" min="0" max="4" step="1" value="0" aria-valuetext="{{try.sit_init_aria}}">
+              <p>{{try.sit_hint}}</p>
+            </div>
+            <div class="try-row">
+              <span class="mood-chip"><i id="mood-dot"></i><span id="mood">{{js.names.happy}}</span></span>
+              <button class="pill pill--green" type="button" id="bloom">{{try.bloom}}</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini">
+          <div class="reveal"><span class="ico ico--blossom"><svg aria-hidden="true"><use href="#i-user"/></svg></span><h3>{{mini.h1}}</h3><p>{{mini.p1}}</p></div>
+          <div class="reveal"><span class="ico ico--green"><svg aria-hidden="true"><use href="#i-lock"/></svg></span><h3>{{mini.h2}}</h3><p>{{mini.p2}}</p></div>
+          <div class="reveal"><span class="ico ico--water"><svg aria-hidden="true"><use href="#i-mic"/></svg></span><h3>{{mini.h3}}</h3><p>{{mini.p3}}</p></div>
+          <div class="reveal"><span class="ico ico--slate"><svg aria-hidden="true"><use href="#i-moon"/></svg></span><h3>{{mini.h4}}</h3><p>{{mini.p4}}</p></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="block" aria-labelledby="lines-title">
+      <div class="container lines-head">
+        <h2 class="h-lg reveal" id="lines-title">{{lines.h2a}}<br><span class="accent-terra">{{lines.h2b}}</span></h2>
+        <div class="scroll-btns reveal">
+          <button type="button" data-dir="-1" aria-label="{{lines.prev}}"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button type="button" data-dir="1" aria-label="{{lines.next}}"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="scroller" id="scroller" tabindex="0" aria-label="{{lines.label}}">
+        <figure class="quote q-gold"><div class="art"><img src="/img/cactus/bloom.png?v={{@v.art}}" alt="" loading="lazy" decoding="async"></div><blockquote>{{js.lines.thriving}}</blockquote><span>{{lines.c1}}</span></figure>
+        <figure class="quote q-green"><div class="art"><img src="/img/cactus/state-w4-s0.png?v={{@v.art}}" alt="" loading="lazy" decoding="async"></div><blockquote>{{lines.q2}}</blockquote><span>{{lines.c2}}</span></figure>
+        <figure class="quote q-terra"><div class="art"><img src="/img/cactus/state-w2-s0.png?v={{@v.art}}" alt="" loading="lazy" decoding="async"></div><blockquote>{{lines.q3}}</blockquote><span>{{js.names.thirsty}}</span></figure>
+        <figure class="quote q-terra"><div class="art"><img src="/img/cactus/state-w0-s0.png?v={{@v.art}}" alt="" loading="lazy" decoding="async"></div><blockquote>{{lines.q4}}</blockquote><span>{{js.names.parched}}</span></figure>
+        <figure class="quote q-sand"><div class="art"><img src="/img/cactus/state-w4-s2.png?v={{@v.art}}" alt="" loading="lazy" decoding="async"></div><blockquote>{{lines.q5}}</blockquote><span>{{lines.c5}}</span></figure>
+        <figure class="quote q-sand"><div class="art"><img src="/img/cactus/state-w4-s3.png?v={{@v.art}}" alt="" loading="lazy" decoding="async"></div><blockquote>{{lines.q6}}</blockquote><span>{{js.names.sleepy}}</span></figure>
+        <figure class="quote q-water"><div class="art"><img src="/img/cactus/state-w4-s4.png?v={{@v.art}}" alt="" loading="lazy" decoding="async"></div><blockquote>{{lines.q7}}</blockquote><span>{{lines.c7}}</span></figure>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="block" id="pricing" aria-labelledby="price-title">
+        <div class="pricing-wrap reveal">
+          <div class="pricing-top">
+            <div>
+              <h2 class="h-lg" id="price-title">{{price.h2a}}<br><span class="accent-water">{{price.h2b}}</span></h2>
+              <p class="sub">{{price.sub}}</p>
+            </div>
+            <div class="switch" role="group" aria-label="{{price.switch}}">
+              <button type="button" aria-pressed="false" data-period="month">{{price.month}}</button>
+              <button type="button" aria-pressed="true" data-period="year">{{price.year}} <span class="save">−58%</span></button>
+            </div>
+          </div>
+
+          <div class="plans">
+            <article class="plan">
+              <div class="plan-head"><img src="/img/cactus/state-w3-s0.png?v={{@v.art}}" alt=""><h3>{{free.h3}}</h3></div>
+              <p class="who">{{free.who}}</p>
+              <p class="price">{{free.price}}</p>
+              <p class="price-note">{{free.note}}</p>
+              <a class="pill pill--soft" href="#app-store">{{nav.download}}</a>
+              <ul>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{free.l1}}</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{free.l2}}</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{free.l3}}</li>
+              </ul>
+            </article>
+
+            <article class="plan plan--dark">
+              <div class="plan-head"><img src="/img/cactus/look-office.png?v={{@v.art}}" alt=""><h3>Premium</h3><span class="tag" id="plan-tag">{{js.periods.year.tag}}</span></div>
+              <p class="who">{{prem.who}}</p>
+              <p class="price" id="plan-price">{{js.periods.year.price}}</p>
+              <p class="price-note" id="plan-note">{{js.periods.year.note}}</p>
+              <a class="pill pill--gold" href="#app-store">{{prem.cta}}</a>
+              <ul>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{prem.l1}}</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{prem.l2}}</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{prem.l3}}</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{prem.l4}}</li>
+              </ul>
+            </article>
+
+            <article class="plan">
+              <div class="plan-head"><img src="/img/cactus/look-bloom-queen.png?v={{@v.art}}" alt=""><h3>{{life.h3}}</h3><span class="tag">{{life.tag}}</span></div>
+              <p class="who">{{life.who}}</p>
+              <p class="price">{{life.price}}</p>
+              <p class="price-note">{{life.note}}</p>
+              <a class="pill pill--ink" href="#app-store">{{life.cta}}</a>
+              <ul>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{life.l1}}</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{life.l2}}</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{life.l3}}</li>
+              </ul>
+            </article>
+          </div>
+          <p class="fine">{{price.fine}}</p>
+        </div>
+      </section>
+
+      <section class="block privacy-band reveal" aria-labelledby="priv-title">
+        <div class="glow" aria-hidden="true"></div>
+        <div>
+          <h2 class="h-lg" id="priv-title">{{priv.h2a}}<br><span class="accent-green">{{priv.h2b}}</span></h2>
+          <p class="sub">{{priv.sub}}</p>
+          <a class="pill pill--light" href="{{@base}}privacy.html">{{priv.cta}}</a>
+        </div>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-lock"/></svg><span><strong>{{priv.s1}}</strong> {{priv.l1}}</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>{{priv.s2}}</strong> {{priv.l2}}</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>{{priv.s3}}</strong> {{priv.l3}}</span></li>
+        </ul>
+      </section>
+
+      <section class="block faq" id="faq" aria-labelledby="faq-title">
+        <div class="reveal">
+          <h2 class="h-lg" id="faq-title">{{faq.h2a}}<br><span class="accent-blossom">{{faq.h2b}}</span></h2>
+          <p class="sub">{{faq.sub}} <a href="mailto:support@cactooapp.com">support@cactooapp.com</a>.</p>
+        </div>
+        <div class="qa">
+          <details class="reveal" open><summary>{{faq.q1}}<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer">{{faq.a1}}</div></details>
+          <details class="reveal"><summary>{{faq.q2}}<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer">{{faq.a2}}</div></details>
+          <details class="reveal"><summary>{{faq.q3}}<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer">{{faq.a3}}</div></details>
+          <details class="reveal"><summary>{{faq.q4}}<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer">{{faq.a4}}</div></details>
+          <details class="reveal"><summary>{{faq.q5}}<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer">{{faq.a5}}</div></details>
+          <details class="reveal"><summary>{{faq.q6}}<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer">{{faq.a6}}</div></details>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="final center" aria-labelledby="final-title">
+    <div class="container">
+      <h2 class="h-lg reveal" id="final-title">{{final.h2a}}<br><span class="accent-green">{{final.h2b}}</span></h2>
+      <p class="sub reveal">{{final.sub}}</p>
+      <div class="actions reveal">
+        <a class="pill pill--green" href="#try">{{final.again}}</a>
+        <a class="pill pill--dark" href="mailto:support@cactooapp.com?subject={{url:final.subject}}">{{final.notify}}</a>
+      </div>
+      <div class="stores reveal" aria-label="{{stores.label}}">
+        <span class="store-badge" role="img" aria-label="{{stores.as}}"><img src="/img/badges/app-store-{{@lang}}.svg" alt="" width="{{@as_w}}" height="48" loading="lazy"></span>
+        <span class="store-badge store-badge--gp" role="img" aria-label="{{stores.gp}}"><img src="/img/badges/google-play-{{@lang}}.png" alt="" width="164" height="63" loading="lazy"></span>
+      </div>
+    </div>
+    <div class="glowwrap" aria-hidden="true"><div class="horizon"></div></div>
+    <figure><img class="breathe" src="/img/cactus/bloom.png?v={{@v.art}}" alt="{{js.alts.thriving}}" width="360" height="450" loading="lazy" decoding="async"></figure>
+  </section>
+</main>
+
+{{@footer}}
+
+{{@i18n}}
+<script src="/app.js?v={{@v.js}}" defer></script>
+</body>
+</html>

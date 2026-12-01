@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  
+  <title>Cactoo — Recordatorios para beber agua y hacer pausas en el iPhone</title>
+  <meta name="description" content="App para iPhone que te recuerda beber agua y levantarte en el trabajo. Un cactus de escritorio que se seca si no bebes y se duerme si pasas mucho tiempo sentado.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Eduardo Fernandes da Costa">
+  <meta name="theme-color" content="#0E0E0D">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://cactooapp.com/es/">
+  <link rel="alternate" hreflang="en" href="https://cactooapp.com/">
+  <link rel="alternate" hreflang="pt" href="https://cactooapp.com/pt/">
+  <link rel="alternate" hreflang="es" href="https://cactooapp.com/es/">
+  <link rel="alternate" hreflang="de" href="https://cactooapp.com/de/">
+  <link rel="alternate" hreflang="fr" href="https://cactooapp.com/fr/">
+  <link rel="alternate" hreflang="ja" href="https://cactooapp.com/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://cactooapp.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cactoo">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="pt_PT">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:url" content="https://cactooapp.com/es/">
+  <meta property="og:title" content="Cactoo — Bebe más agua. Levántate más a menudo.">
+  <meta property="og:description" content="Un cactus de escritorio que se seca si no bebes y se duerme si no te levantas. Recordatorios de agua y pausas para iPhone.">
+  <meta property="og:image" content="https://cactooapp.com/img/og/es.png?v=28484ad6">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="El cactus de Cactoo en flor, con el texto «Bebe más agua. Levántate más a menudo.», las insignias de App Store y Google Play, «Sin IA» y «Sin recogida de datos».">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cactoo — Bebe más agua. Levántate más a menudo.">
+  <meta name="twitter:description" content="Un cactus de escritorio que te recuerda beber agua y levantarte. Para iPhone.">
+  <meta name="twitter:image" content="https://cactooapp.com/img/og/es.png?v=28484ad6">
+
+  <link rel="icon" href="/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/img/icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" as="image" href="/img/shots/home-light.png?v=28484ad6" fetchpriority="high">
+  <link rel="stylesheet" href="/style.css?v=40572cea">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cactooapp.com/#website",
+      "url": "https://cactooapp.com/",
+      "name": "Cactoo",
+      "inLanguage": ["en", "pt-PT", "es", "de", "fr", "ja"],
+      "publisher": { "@id": "https://eduardofercosta.com/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://eduardofercosta.com/#person",
+      "name": "Eduardo Fernandes da Costa",
+      "url": "https://eduardofercosta.com"
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://cactooapp.com/#app",
+      "name": "Cactoo",
+      "url": "https://cactooapp.com/es/",
+      "description": "App para iPhone con un cactus de escritorio que te recuerda beber agua y levantarte durante la jornada. Se seca cuando olvidas beber y se duerme cuando pasas demasiado tiempo sentado.",
+      "operatingSystem": "iOS 17 o posterior",
+      "applicationCategory": "HealthApplication",
+      "applicationSubCategory": "Hidratación y pausas",
+      "inLanguage": ["pt-PT", "en"],
+      "image": "https://cactooapp.com/img/og/es.png?v=28484ad6",
+      "screenshot": [
+        "https://cactooapp.com/img/shots/home-light.png",
+        "https://cactooapp.com/img/shots/history.png",
+        "https://cactooapp.com/img/shots/wardrobe.png"
+      ],
+      "author": { "@id": "https://eduardofercosta.com/#person" },
+      "offers": [
+        { "@type": "Offer", "name": "Gratis", "price": "0", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Premium mensual", "price": "1.99", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Premium anual", "price": "9.99", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Premium de por vida", "price": "69.99", "priceCurrency": "EUR" }
+      ],
+      "featureList": ["Recordatorios para beber agua en tu horario de trabajo", "Recordatorios para levantarte cuando llevas mucho tiempo sentado", "Pausas detectadas con los pasos del iPhone", "Widgets y Atajos de Siri", "Historial con sellos y colección de flores", "Armario para el cactus"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cactooapp.com/es/#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        { "@type": "Question", "name": "¿Tengo que crear una cuenta?", "acceptedAnswer": { "@type": "Answer", "text": "No. Abres la app, le pones nombre al cactus, dices cuánta agua quieres beber y tu horario. Nada más." } },
+        { "@type": "Question", "name": "¿Cómo sabe que me he levantado?", "acceptedAnswer": { "@type": "Answer", "text": "Con los pasos que el iPhone ya cuenta (Movimiento y forma física). Un paseo corto cuenta como pausa. También puedes tocar «Levantarme». iOS no deja contar pasos sin parar en segundo plano, así que la app ve tus paseos cuando vuelves a abrirla." } },
+        { "@type": "Question", "name": "¿Cuánta agua debo beber?", "acceptedAnswer": { "@type": "Answer", "text": "En la configuración inicial, la app sugiere una meta a partir de tu peso, y puedes cambiarla cuando quieras. Cactoo es un recordatorio simpático, no un consejo médico: si tienes alguna condición de salud, sigue lo que te diga tu médico." } },
+        { "@type": "Question", "name": "¿Me va a llenar de notificaciones?", "acceptedAnswer": { "@type": "Answer", "text": "Solo dentro de tu horario de trabajo y los días que elijas. Cuando cumples la meta de agua, deja de recordártelo. Si dos recordatorios coinciden casi a la vez, solo recibes uno." } },
+        { "@type": "Question", "name": "¿Tiene anuncios o recoge datos?", "acceptedAnswer": { "@type": "Answer", "text": "No. Cactoo no tiene anuncios, ni cuenta, ni servidor nuestro. Tus registros se quedan en el iPhone y no hay ningún sistema de publicidad ni de estadísticas dentro de la app. Las compras de Premium las gestiona Apple." } },
+        { "@type": "Question", "name": "¿Hay versión para Android?", "acceptedAnswer": { "@type": "Answer", "text": "Está en camino. Cactoo llega primero al iPhone (iOS 17 o posterior) y después la versión para Android, en Google Play." } }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#content">Saltar al contenido</a>
+
+<!-- Small inline icon set -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.6 6-11 6-11z"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 1 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="17" height="7" rx="2"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><circle cx="12" cy="15" r="1.6" fill="currentColor"/></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2s-1-1.6-1-2.6S14 15 15.5 15H18a3 3 0 0 0 3-3c0-5-4-9-9-9z"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="11" cy="7.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="3"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5M3.5 3.5l17 17"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
+  </defs>
+</svg>
+
+
+<header class="hero" id="top">
+  <div class="container">
+    <nav class="nav" aria-label="Principal">
+      <a class="brand" href="#top"><img src="/img/icon.png" alt="" width="30" height="30">Cactoo</a>
+      <div class="nav-links">
+        <a href="#features">Funciones</a>
+        <a href="#pricing">Precios</a>
+        <a href="#faq">Preguntas</a>
+        <details class="lang">
+          <summary aria-label="Idioma: Español"><svg aria-hidden="true"><use href="#i-globe"/></svg><span>ES</span></summary>
+          <ul class="lang-menu">
+          <li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li>
+          <li><a href="/pt/" hreflang="pt-PT" lang="pt-PT" data-lang="pt">Português</a></li>
+          <li><a href="/es/" hreflang="es" lang="es" data-lang="es" aria-current="true">Español</a></li>
+          <li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+          <li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+          <li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+          </ul>
+        </details>
+        <a class="pill pill--light pill--sm" href="#app-store">Descargar</a>
+      </div>
+    </nav>
+
+    <div class="hero-copy center" id="content">
+      <h1><span class="line"><span>Bebe más agua.</span></span><span class="line"><span class="accent-green">Levántate más a menudo.</span></span></h1>
+      <p class="sub after">Un cactus de escritorio, un poco sarcástico, que se seca cuando olvidas beber y se duerme cuando pasas demasiado tiempo sentado.</p>
+      <div class="actions after">
+        <a class="pill pill--green" href="#try">Probar el cactus <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="stores after" id="app-store">
+        <span class="store-badge" role="img" aria-label="Muy pronto en App Store"><img src="/img/badges/app-store-es.svg" alt="" width="144" height="48"></span>
+        <span class="store-badge store-badge--gp" role="img" aria-label="Muy pronto en Google Play"><img src="/img/badges/google-play-es.png" alt="" width="164" height="63"></span>
+      </div>
+      <p class="note after">Muy pronto en iPhone (iOS 17 o posterior). La versión para Android llegará después.</p>
+    </div>
+  </div>
+
+  <div class="stage-hero">
+    <div class="glowwrap" aria-hidden="true"><div class="horizon"></div></div>
+    <div class="float float--l" aria-hidden="true"><img src="/img/cactus/state-w2-s0.png?v=28484ad6" alt=""><span><b>Picos</b>Soy un cactus y hasta yo bebo más agua que tú.</span></div>
+    <div class="phone"><img fetchpriority="high" src="/img/shots/home-light.png?v=28484ad6" alt="La pantalla Hoy de Cactoo: el cactus, 1250 de 2000 ml de agua y 3 de 6 pausas" width="506" height="1100"></div>
+    <div class="float float--r" aria-hidden="true"><img src="/img/cactus/state-w4-s2.png?v=28484ad6" alt=""><span><b>Picos</b>Levántate. Yo no puedo, pero tú sí.</span></div>
+  </div>
+
+  <ul class="container numbers">
+    <li class="reveal"><b class="c-water">0</b><span>cuentas que crear</span></li>
+    <li class="reveal"><b class="c-terra">36</b><span>frases del cactus</span></li>
+    <li class="reveal"><b class="c-gold">24</b><span>accesorios</span></li>
+    <li class="reveal"><b class="c-green">16</b><span>flores al año</span></li>
+  </ul>
+</header>
+
+<main>
+  <section class="features container" id="features" aria-labelledby="feat-title">
+    <h2 class="h-lg center reveal" id="feat-title">Un cactus que reacciona<br><span class="dim">a tu jornada.</span></h2>
+    <p class="sub center reveal">Le dices tu horario una vez. Él se encarga del resto y no te molesta fuera de él.</p>
+
+    <div class="tabs reveal" role="tablist" aria-label="Funciones">
+      <button class="tab tab--water" role="tab" id="t-today" aria-controls="p-today" aria-selected="true"><svg aria-hidden="true"><use href="#i-drop"/></svg>Hoy</button>
+      <button class="tab tab--terra" role="tab" id="t-reminders" aria-controls="p-reminders" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-bell"/></svg>Recordatorios</button>
+      <button class="tab tab--gold" role="tab" id="t-widgets" aria-controls="p-widgets" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-grid"/></svg>Widgets</button>
+      <button class="tab tab--gold" role="tab" id="t-history" aria-controls="p-history" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-cal"/></svg>Historial</button>
+      <button class="tab tab--blossom" role="tab" id="t-wardrobe" aria-controls="p-wardrobe" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-brush"/></svg>Armario</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-today" aria-labelledby="t-today">
+      <div class="glow g-green" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>Todo lo que importa hoy, en una sola pantalla.</h3>
+        <p>El cactus arriba, el agua y las pausas lado a lado. Toca «Beber» o «Levantarme» y reacciona al momento.</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Su color te dice si has bebido suficiente para la hora del día.</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>El iPhone cuenta tus pasos y nota solo cuándo te has levantado.</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Cumple las dos metas y el cactus florece.</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/home-dark.png?v=28484ad6" alt="La pantalla Hoy en modo oscuro" width="506" height="1100" loading="lazy" decoding="async"></div></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-reminders" aria-labelledby="t-reminders" hidden>
+      <div class="glow g-terra" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>Te avisa solo cuando tiene sentido.</h3>
+        <p>Dentro de tu horario y los días que elijas. Cuando cumples la meta de agua, se calla.</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Agua cada 45, 60, 90 o 120 minutos.</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Un aviso para levantarte al llegar a tu límite sentado.</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Respondes en la propia notificación: «+250 ml» o «Levantarme».</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/settings.png?v=28484ad6" alt="Los ajustes de los recordatorios de agua y de levantarse" width="414" height="900" loading="lazy" decoding="async"></div></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-widgets" aria-labelledby="t-widgets" hidden>
+      <div class="glow g-water" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>Registra sin abrir la app.</h3>
+        <p>Widgets en la pantalla de inicio y en la pantalla bloqueada, con botones que funcionan ahí mismo.</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Pequeño, mediano y tres tamaños para la pantalla bloqueada.</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Siri y Atajos: registra un vaso o una pausa con la voz.</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Claros u oscuros, a juego con tu iPhone.</li>
+        </ul>
+      </div>
+      <div class="media"><img class="widget" src="/img/shots/widget-medium.png?v=28484ad6" alt="El widget mediano: 1250 de 2000 ml, 3 de 6 pausas y los botones Beber y Levantarme" width="1000" height="473" loading="lazy" decoding="async"></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-history" aria-labelledby="t-history" hidden>
+      <div class="glow g-gold" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>Sellos dorados, rachas y flores.</h3>
+        <p>Cada día con las dos metas cumplidas gana un sello. Los sellos desbloquean una colección de flores nueva cada año.</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>El agua de la semana en un gráfico, con un resumen escrito.</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Calendario del mes y tiempo de pie y sentado de cada día.</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>La flor más rara necesita 250 sellos.</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/history.png?v=28484ad6" alt="El Historial: racha de 7 días, 39 sellos y el gráfico de la semana" width="414" height="900" loading="lazy" decoding="async"></div></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-wardrobe" aria-labelledby="t-wardrobe" hidden>
+      <div class="glow g-green" aria-hidden="true"></div>
+      <div class="copy">
+        <h3>Un cactus a tu medida.</h3>
+        <p>Tres especies, cuatro colores, seis macetas (incluida una de azulejo portugués) y 24 accesorios. En las fiestas de junio de Lisboa recibe una maceta de albahaca; en Navidad, un gorro.</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Dos estilos de dibujo: Moderno y Clásico.</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Los accesorios de fiestas son gratis durante cada fiesta.</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Nueve iconos para la app, claros y oscuros.</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="/img/shots/wardrobe.png?v=28484ad6" alt="El armario del cactus, con la elección de estilo y especie" width="414" height="900" loading="lazy" decoding="async"></div></div>
+    </div>
+  </section>
+
+  <div class="light">
+    <div class="container sheet-pad">
+      <section class="day" aria-labelledby="day-title">
+        <h2 class="h-lg center reveal" id="day-title">Un día con Picos,<br><span class="accent-terra">de 9 a 18 h.</span></h2>
+        <p class="sub center reveal">El cactus sigue tu horario de trabajo y cambia según bebes y te mueves. Esto es lo que verás.</p>
+        <ol class="timeline">
+          <li class="moment m-water reveal">
+            <div class="art"><img src="/img/cactus/state-w3-s0.png?v=28484ad6" alt="El cactus, verde y de buen humor" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>09:00</time><h3>Empieza el día.</h3><p>Empieza tu horario y Picos se despierta contigo. Con el vaso vacío a las 9 aún no se enfada: lo compara con lo que ya deberías haber bebido.</p></div>
+          </li>
+          <li class="moment m-terra reveal">
+            <div class="art"><img src="/img/cactus/state-w2-s0.png?v=28484ad6" alt="El cactus color oliva, con sed" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>11:30</time><h3>Se te olvidó beber.</h3><p>Se vuelve color oliva y llega un recordatorio. Tocas «+250 ml» en la notificación y listo, sin abrir la app.</p></div>
+          </li>
+          <li class="moment m-sand reveal">
+            <div class="art"><img src="/img/cactus/state-w4-s2.png?v=28484ad6" alt="El cactus hundiéndose en la maceta, con polvo" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>15:30</time><h3>45 minutos sentado.</h3><p>Se hunde y coge polvo. Vas andando a por un café: el iPhone cuenta los pasos y la pausa se registra sola.</p></div>
+          </li>
+          <li class="moment m-gold reveal">
+            <div class="art"><img src="/img/cactus/bloom.png?v=28484ad6" alt="El cactus verde, con una flor arriba" width="360" height="450" loading="lazy" decoding="async"></div>
+            <div class="txt"><time>18:00</time><h3>Día cumplido.</h3><p>Agua y pausas hechas: el cactus florece y el día gana un sello dorado para tu colección de flores.</p></div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block" id="try" aria-labelledby="try-title">
+        <h2 class="h-lg center reveal" id="try-title">Prueba a Picos<br><span class="accent-green">aquí mismo.</span></h2>
+        <p class="sub center reveal">Es el cactus de la app, dibujado con el mismo código. Mueve el agua y el tiempo sentado como si fuera tu día.</p>
+
+        <div class="try-card reveal">
+          <div class="try-stage" id="stage" data-mood="happy">
+            <div class="cloud c1" aria-hidden="true"></div><div class="cloud c2" aria-hidden="true"></div>
+            <div class="bubble" aria-live="polite"><b>Picos</b><p id="line">Todo verde por aquí. Sigue así.</p></div>
+            <figure><img id="cactus" src="/img/cactus/state-w3-s0.png?v=28484ad6" alt="El cactus, verde y de buen humor" width="360" height="450"></figure>
+          </div>
+          <div class="try-controls">
+            <div class="ctl">
+              <label for="water">Agua bebida hoy <output id="water-out" for="water">1500 de 2000 ml</output></label>
+              <input id="water" type="range" min="0" max="4" step="1" value="3" aria-valuetext="1500 ml de 2000 ml">
+              <p>Verde cuando bebes a tiempo, oliva con sed, marrón cuando te olvidas.</p>
+            </div>
+            <div class="ctl">
+              <label for="sitting">Tiempo sentado <output id="sitting-out" for="sitting">0 min</output></label>
+              <input id="sitting" type="range" min="0" max="4" step="1" value="0" aria-valuetext="0 minutos sentado">
+              <p>Con el límite de 45 min: se hunde, coge polvo y, al doble, se duerme.</p>
+            </div>
+            <div class="try-row">
+              <span class="mood-chip"><i id="mood-dot"></i><span id="mood">Feliz</span></span>
+              <button class="pill pill--green" type="button" id="bloom">Cumplir el día</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini">
+          <div class="reveal"><span class="ico ico--blossom"><svg aria-hidden="true"><use href="#i-user"/></svg></span><h3>Sin cuenta</h3><p>Le pones nombre al cactus, la meta y el horario. Nada más.</p></div>
+          <div class="reveal"><span class="ico ico--green"><svg aria-hidden="true"><use href="#i-lock"/></svg></span><h3>Datos en el iPhone</h3><p>Agua, pausas y pasos se quedan en tu móvil.</p></div>
+          <div class="reveal"><span class="ico ico--water"><svg aria-hidden="true"><use href="#i-mic"/></svg></span><h3>Siri y Atajos</h3><p>Registra un vaso o una pausa solo con la voz.</p></div>
+          <div class="reveal"><span class="ico ico--slate"><svg aria-hidden="true"><use href="#i-moon"/></svg></span><h3>Modo oscuro</h3><p>Y texto grande, VoiceOver y Reducir movimiento.</p></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="block" aria-labelledby="lines-title">
+      <div class="container lines-head">
+        <h2 class="h-lg reveal" id="lines-title">Siempre tiene<br><span class="accent-terra">algo que decir.</span></h2>
+        <div class="scroll-btns reveal">
+          <button type="button" data-dir="-1" aria-label="Frases anteriores"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button type="button" data-dir="1" aria-label="Frases siguientes"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="scroller" id="scroller" tabindex="0" aria-label="Frases del cactus">
+        <figure class="quote q-gold"><div class="art"><img src="/img/cactus/bloom.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>Mira qué flor. Somos un equipo imparable.</blockquote><span>Con las dos metas cumplidas</span></figure>
+        <figure class="quote q-green"><div class="art"><img src="/img/cactus/state-w4-s0.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>Hoy hasta te tengo envidia. Buen trabajo.</blockquote><span>Bien hidratado</span></figure>
+        <figure class="quote q-terra"><div class="art"><img src="/img/cactus/state-w2-s0.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>Se me está secando la lengua. Literalmente.</blockquote><span>Con sed</span></figure>
+        <figure class="quote q-terra"><div class="art"><img src="/img/cactus/state-w0-s0.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>Estoy viendo espejismos de vasos de agua.</blockquote><span>Secándose</span></figure>
+        <figure class="quote q-sand"><div class="art"><img src="/img/cactus/state-w4-s2.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>Llevamos tanto tiempo sentados que ya tengo polvo.</blockquote><span>Pasado el límite sentado</span></figure>
+        <figure class="quote q-sand"><div class="art"><img src="/img/cactus/state-w4-s3.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>Hay una araña mudándose a mi brazo…</blockquote><span>Con sueño</span></figure>
+        <figure class="quote q-water"><div class="art"><img src="/img/cactus/state-w4-s4.png?v=28484ad6" alt="" loading="lazy" decoding="async"></div><blockquote>Zzz… soñando con una silla vacía…</blockquote><span>Dormido: levántate para despertarlo</span></figure>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="block" id="pricing" aria-labelledby="price-title">
+        <div class="pricing-wrap reveal">
+          <div class="pricing-top">
+            <div>
+              <h2 class="h-lg" id="price-title">Gratis para siempre.<br><span class="accent-water">Premium, si quieres.</span></h2>
+              <p class="sub">La versión gratuita hace lo esencial, sin anuncios. Premium abre todo lo demás.</p>
+            </div>
+            <div class="switch" role="group" aria-label="Periodo de Premium">
+              <button type="button" aria-pressed="false" data-period="month">Mensual</button>
+              <button type="button" aria-pressed="true" data-period="year">Anual <span class="save">−58%</span></button>
+            </div>
+          </div>
+
+          <div class="plans">
+            <article class="plan">
+              <div class="plan-head"><img src="/img/cactus/state-w3-s0.png?v=28484ad6" alt=""><h3>Gratis</h3></div>
+              <p class="who">Para empezar a beber más agua mañana.</p>
+              <p class="price">0 €</p>
+              <p class="price-note">Sin anuncios, sin cuenta.</p>
+              <a class="pill pill--soft" href="#app-store">Descargar</a>
+              <ul>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Agua, pausas y el cactus</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Recordatorios en tu horario</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Widgets y Siri</li>
+              </ul>
+            </article>
+
+            <article class="plan plan--dark">
+              <div class="plan-head"><img src="/img/cactus/look-office.png?v=28484ad6" alt=""><h3>Premium</h3><span class="tag" id="plan-tag">Ahorra un 58%</span></div>
+              <p class="who">Para quien quiere el cactus entero.</p>
+              <p class="price" id="plan-price">9,99 € <small>/año</small></p>
+              <p class="price-note" id="plan-note">7 días gratis, después unos 0,83 € al mes.</p>
+              <a class="pill pill--gold" href="#app-store">Probar 7 días gratis</a>
+              <ul>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Historial completo, sellos y rachas</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Todas las macetas, colores y accesorios</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Estilo Clásico, temas y 8 iconos extra</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Editar los registros de cualquier día</li>
+              </ul>
+            </article>
+
+            <article class="plan">
+              <div class="plan-head"><img src="/img/cactus/look-bloom-queen.png?v=28484ad6" alt=""><h3>De por vida</h3><span class="tag">Pagas una vez</span></div>
+              <p class="who">Para quien ya sabe que se va a quedar.</p>
+              <p class="price">69,99 €</p>
+              <p class="price-note">Sin renovaciones.</p>
+              <a class="pill pill--ink" href="#app-store">Elegir en la app</a>
+              <ul>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Todo lo que tiene Premium</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Las flores raras</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Estadísticas avanzadas</li>
+              </ul>
+            </article>
+          </div>
+          <p class="fine">Precios en Portugal, IVA incluido. En otros países, App Store muestra el precio local. Las compras se hacen a través de App Store. Las suscripciones se renuevan solas hasta que las canceles en los ajustes de tu cuenta de Apple, y puedes cancelar cuando quieras.</p>
+        </div>
+      </section>
+
+      <section class="block privacy-band reveal" aria-labelledby="priv-title">
+        <div class="glow" aria-hidden="true"></div>
+        <div>
+          <h2 class="h-lg" id="priv-title">Tus datos<br><span class="accent-green">se quedan en el iPhone.</span></h2>
+          <p class="sub">No hay cuenta, ni inicio de sesión, ni servidor nuestro. Cactoo no recoge datos.</p>
+          <a class="pill pill--light" href="/es/privacy.html">Leer la política de privacidad</a>
+        </div>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-lock"/></svg><span><strong>Agua, pausas y pasos.</strong> Guardados y leídos solo en tu móvil.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Sin anuncios ni rastreo.</strong> La app no tiene sistemas de publicidad ni de estadísticas, y tus registros no salen del móvil.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Sin IA.</strong> Las frases del cactus y los informes semanales están escritos a mano, con plantillas.</span></li>
+        </ul>
+      </section>
+
+      <section class="block faq" id="faq" aria-labelledby="faq-title">
+        <div class="reveal">
+          <h2 class="h-lg" id="faq-title">Preguntas<br><span class="accent-blossom">frecuentes.</span></h2>
+          <p class="sub">¿Otra duda? Escribe a <a href="mailto:support@cactooapp.com">support@cactooapp.com</a>.</p>
+        </div>
+        <div class="qa">
+          <details class="reveal" open><summary>¿Tengo que crear una cuenta?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>No. Abres la app, le pones nombre al cactus, dices cuánta agua quieres beber y tu horario. Nada más.</p></div></details>
+          <details class="reveal"><summary>¿Cómo sabe que me he levantado?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>Con los pasos que el iPhone ya cuenta (Movimiento y forma física). Un paseo corto cuenta como pausa. También puedes tocar «Levantarme».</p><p>iOS no deja contar pasos sin parar en segundo plano, así que la app ve tus paseos cuando vuelves a abrirla.</p></div></details>
+          <details class="reveal"><summary>¿Cuánta agua debo beber?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>En la configuración inicial, la app sugiere una meta a partir de tu peso, y puedes cambiarla cuando quieras. Cactoo es un recordatorio simpático, no un consejo médico: si tienes alguna condición de salud, sigue lo que te diga tu médico.</p></div></details>
+          <details class="reveal"><summary>¿Me va a llenar de notificaciones?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>Solo dentro de tu horario de trabajo y los días que elijas. Cuando cumples la meta de agua, deja de recordártelo. Si dos recordatorios coinciden casi a la vez, solo recibes uno.</p></div></details>
+          <details class="reveal"><summary>¿Tiene anuncios o recoge datos?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>No. Cactoo no tiene anuncios, ni cuenta, ni servidor nuestro. Tus registros se quedan en el iPhone y no hay ningún sistema de publicidad ni de estadísticas dentro de la app. Las compras de Premium las gestiona Apple.</p></div></details>
+          <details class="reveal"><summary>¿Hay versión para Android?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>Está en camino. Cactoo llega primero al iPhone (iOS 17 o posterior) y después la versión para Android, en Google Play.</p></div></details>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="final center" aria-labelledby="final-title">
+    <div class="container">
+      <h2 class="h-lg reveal" id="final-title">Tu cactus<br><span class="accent-green">te está esperando.</span></h2>
+      <p class="sub reveal">Cactoo llega muy pronto a App Store y después a Google Play. Mientras tanto, ve a beber un vaso de agua. Él te lo agradece.</p>
+      <div class="actions reveal">
+        <a class="pill pill--green" href="#try">Volver a probar</a>
+        <a class="pill pill--dark" href="mailto:support@cactooapp.com?subject=Av%C3%ADsame%20cuando%20salga%20Cactoo">Avísame cuando salga</a>
+      </div>
+      <div class="stores reveal" aria-label="Tiendas">
+        <span class="store-badge" role="img" aria-label="Muy pronto en App Store"><img src="/img/badges/app-store-es.svg" alt="" width="144" height="48" loading="lazy"></span>
+        <span class="store-badge store-badge--gp" role="img" aria-label="Muy pronto en Google Play"><img src="/img/badges/google-play-es.png" alt="" width="164" height="63" loading="lazy"></span>
+      </div>
+    </div>
+    <div class="glowwrap" aria-hidden="true"><div class="horizon"></div></div>
+    <figure><img class="breathe" src="/img/cactus/bloom.png?v=28484ad6" alt="El cactus verde, con una flor arriba" width="360" height="450" loading="lazy" decoding="async"></figure>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <div class="foot-top">
+      <div>
+        <a class="brand" href="/es/"><img src="/img/icon.png" alt="" width="30" height="30">Cactoo</a>
+        <p class="tagline">El cactus de escritorio que te hace beber agua y levantarte.</p>
+      </div>
+      <div><h4>App</h4><ul><li><a href="/es/#features">Funciones</a></li><li><a href="/es/#try">Probar</a></li><li><a href="/es/#pricing">Precios</a></li></ul></div>
+      <div><h4>Ayuda</h4><ul><li><a href="/es/#faq">Preguntas</a></li><li><a href="mailto:support@cactooapp.com">support@cactooapp.com</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="/es/privacy.html">Privacidad</a></li><li><a href="/es/terms.html">Términos</a></li></ul></div>
+      <div><h4>Idioma</h4><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt/" hreflang="pt-PT" lang="pt-PT" data-lang="pt">Português</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li></ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Cactoo, por <a href="https://eduardofercosta.com">Eduardo Fernandes da Costa</a>. iPhone y App Store son marcas de Apple Inc.</span>
+      <a href="#top">Volver arriba</a>
+    </div>
+  </div>
+</footer>
+<script>
+  // Remember the language picked, and close the language menu on an outside click or Escape.
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('[data-lang]');
+    if (a) try { localStorage.setItem('lang', a.dataset.lang); } catch (_) {}
+    document.querySelectorAll('.lang[open]').forEach((d) => { if (!d.contains(e.target)) d.open = false; });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    document.querySelectorAll('.lang[open]').forEach((d) => { d.open = false; d.querySelector('summary').focus(); });
+  });
+</script>
+
+
+<script id="i18n" type="application/json">{"lines": {"thriving": "Mira qué flor. Somos un equipo imparable.", "happy": "Todo verde por aquí. Sigue así.", "thirsty": "Soy un cactus y hasta yo bebo más agua que tú.", "parched": "Esto ya no es sed, es un desierto. ¡Agua, por favor!", "restless": "Levántate. Yo no puedo, pero tú sí.", "sleepy": "Si no te levantas, me echo una siesta.", "asleep": "Zzz… (levántate para despertarme)"}, "names": {"thriving": "En flor", "happy": "Feliz", "thirsty": "Con sed", "parched": "Secándose", "restless": "Inquieto", "sleepy": "Con sueño", "asleep": "Dormido"}, "alts": {"thriving": "El cactus verde, con una flor arriba", "happy": "El cactus, verde y de buen humor", "thirsty": "El cactus color oliva, con sed", "parched": "El cactus marrón y seco", "restless": "El cactus hundiéndose en la maceta, con polvo", "sleepy": "El cactus pequeño y gris, con ojeras y telarañas", "asleep": "El cactus dormido en la maceta"}, "fmt": {"water": "{ml} de {max} ml", "water_aria": "{ml} ml de {max} ml", "sit": "{min} min", "sit_aria": "{min} minutos sentado"}, "periods": {"month": {"price": "1,99 € <small>/mes<\/small>", "note": "Cancelas cuando quieras.", "tag": "Mensual"}, "year": {"price": "9,99 € <small>/año<\/small>", "note": "7 días gratis, después unos 0,83 € al mes.", "tag": "Ahorra un 58%"}}}</script>
+<script src="/app.js?v=4e290bb8" defer></script>
+</body>
+</html>

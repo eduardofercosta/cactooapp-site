@@ -2,7 +2,7 @@
 // the pricing switch, the lines carousel and section entrances.
 (() => {
   // Version of the cactus images (set by bump-assets.sh), so browsers fetch new ones.
-  const ART_V = '3f5be30d';
+  const ART_V = '28484ad6';
   const root = document.documentElement;
   requestAnimationFrame(() => root.classList.add('loaded'));
 
@@ -36,32 +36,14 @@
     'w3-s0': 'happy', 'w3-s1': 'happy', 'w3-s2': 'restless', 'w3-s3': 'sleepy', 'w3-s4': 'asleep',
     'w4-s0': 'happy', 'w4-s1': 'happy', 'w4-s2': 'restless', 'w4-s3': 'sleepy', 'w4-s4': 'asleep',
   };
-  // The app's own lines (CactusLines.swift).
-  const lines = {
-    thriving: 'Olha-me esta flor. Somos uma equipa imparável.',
-    happy: 'Tudo verde por aqui. Continua assim.',
-    thirsty: 'Eu sou um cacto e até eu bebo mais água que tu.',
-    parched: 'Isto já não é sede, é um deserto. Água, por favor!',
-    restless: 'Levanta-te. Eu não posso, mas tu podes.',
-    sleepy: 'Se não te levantares, vou dormir uma sesta.',
-    asleep: 'Zzz… (levanta-te para me acordar)',
-  };
-  const names = {
-    thriving: 'A florir', happy: 'Feliz', thirsty: 'Com sede', parched: 'A secar',
-    restless: 'Inquieto', sleepy: 'Com sono', asleep: 'A dormir',
-  };
+  // Words for this page's language (i18n/<lang>.json, written into the page by build.py).
+  const t = JSON.parse(document.getElementById('i18n')?.textContent || '{}');
+  const { lines = {}, names = {}, alts = {}, fmt = {}, periods = {} } = t;
+  const num = new Intl.NumberFormat(root.lang || 'en');
+  const fill = (template, values) => (template || '').replace(/\{(\w+)\}/g, (_, k) => values[k]);
   const dots = {
     thriving: '#E0B53A', happy: '#3E7F52', thirsty: '#DE8D6C', parched: '#B25A39',
     restless: '#8A847A', sleepy: '#8A847A', asleep: '#5F5A53',
-  };
-  const alts = {
-    thriving: 'O cacto verde, com uma flor no topo',
-    happy: 'O cacto, verde e bem-disposto',
-    thirsty: 'O cacto cor de oliva, com sede',
-    parched: 'O cacto castanho e seco',
-    restless: 'O cacto a afundar-se no vaso, com pó',
-    sleepy: 'O cacto pequeno e cinzento, com olheiras e teias',
-    asleep: 'O cacto a dormir no vaso',
   };
   const waterML = [0, 500, 1000, 1500, 2000];
   const sittingMin = [0, 30, 55, 80, 110];
@@ -78,7 +60,7 @@
     const sittingOut = document.getElementById('sitting-out');
 
     // Fetch the other states only when the stage gets near the screen.
-    const warm = () => Object.keys(moods).forEach((k) => { new Image().src = `img/cactus/state-${k}.png?v=${ART_V}`; });
+    const warm = () => Object.keys(moods).forEach((k) => { new Image().src = `/img/cactus/state-${k}.png?v=${ART_V}`; });
     if ('IntersectionObserver' in window) {
       const near = new IntersectionObserver((entries) => {
         if (entries.some((e) => e.isIntersecting)) { warm(); near.disconnect(); }
@@ -94,7 +76,7 @@
       current = file;
       img.classList.add('swap');
       setTimeout(() => {
-        img.src = `img/cactus/${file}.png?v=${ART_V}`;
+        img.src = `/img/cactus/${file}.png?v=${ART_V}`;
         img.alt = alts[mood];
         img.classList.remove('swap');
       }, 110);
@@ -106,10 +88,11 @@
     const update = () => {
       const w = Number(water.value);
       const s = Number(sitting.value);
-      waterOut.textContent = `${waterML[w]} de 2000 ml`;
-      water.setAttribute('aria-valuetext', `${waterML[w]} ml de 2000 ml`);
-      sittingOut.textContent = `${sittingMin[s]} min`;
-      sitting.setAttribute('aria-valuetext', `${sittingMin[s]} minutos sentado`);
+      const amounts = { ml: num.format(waterML[w]), max: num.format(2000), min: num.format(sittingMin[s]) };
+      waterOut.textContent = fill(fmt.water, amounts);
+      water.setAttribute('aria-valuetext', fill(fmt.water_aria, amounts));
+      sittingOut.textContent = fill(fmt.sit, amounts);
+      sitting.setAttribute('aria-valuetext', fill(fmt.sit_aria, amounts));
       const key = `w${w}-s${s}`;
       show(`state-${key}`, moods[key]);
     };
@@ -124,10 +107,6 @@
   }
 
   /* ---------- Pricing switch ---------- */
-  const periods = {
-    month: { price: '1,99 € <small>/mês</small>', note: 'Cancelas quando quiseres.', tag: 'Mensal' },
-    year: { price: '9,99 € <small>/ano</small>', note: '7 dias grátis, depois cerca de 0,83 € por mês.', tag: 'Poupa 58%' },
-  };
   const switchBtns = document.querySelectorAll('.switch button');
   switchBtns.forEach((btn) => btn.addEventListener('click', () => {
     switchBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
