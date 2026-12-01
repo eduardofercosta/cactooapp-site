@@ -1,6 +1,8 @@
 // Cactoo site: hero reveal, feature tabs, the "try the cactus" stage,
 // the pricing switch, the lines carousel and section entrances.
 (() => {
+  // Version of the cactus images (set by bump-assets.sh), so browsers fetch new ones.
+  const ART_V = 'ae0e1df4';
   const root = document.documentElement;
   requestAnimationFrame(() => root.classList.add('loaded'));
 
@@ -76,7 +78,7 @@
     const sittingOut = document.getElementById('sitting-out');
 
     // Fetch the other states only when the stage gets near the screen.
-    const warm = () => Object.keys(moods).forEach((k) => { new Image().src = `img/cactus/state-${k}.png`; });
+    const warm = () => Object.keys(moods).forEach((k) => { new Image().src = `img/cactus/state-${k}.png?v=${ART_V}`; });
     if ('IntersectionObserver' in window) {
       const near = new IntersectionObserver((entries) => {
         if (entries.some((e) => e.isIntersecting)) { warm(); near.disconnect(); }
@@ -92,7 +94,7 @@
       current = file;
       img.classList.add('swap');
       setTimeout(() => {
-        img.src = `img/cactus/${file}.png`;
+        img.src = `img/cactus/${file}.png?v=${ART_V}`;
         img.alt = alts[mood];
         img.classList.remove('swap');
       }, 110);
