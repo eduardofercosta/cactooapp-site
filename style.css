@@ -313,6 +313,14 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.1); }
 .qa summary .plus { background: var(--blossom-soft); color: var(--blossom); }
 .qa summary:hover .plus { background: #F0D3DD; }
 
+/* Store badges (official artwork, shown as "coming soon" until the apps are live) */
+.stores { margin-top: 26px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
+.store-badge { display: inline-flex; align-items: center; height: 48px; }
+.store-badge img { height: 48px; width: auto; }
+/* Google's PNG has its clear space built in: scale it so the black shapes match */
+.store-badge--gp img { height: 63px; margin: 0 -6px; }
+.hero .note { margin-top: 12px; }
+
 /* ---------- A day with Picos ---------- */
 .timeline { position: relative; margin-top: 52px; padding: 34px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; list-style: none; }
 /* The working day as a track: 9h to 18h, coloured by how the cactus feels */

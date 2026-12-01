@@ -22,7 +22,7 @@
   <meta property="og:image" content="https://cactooapp.com/img/og-cactoo.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="O cacto da Cactoo a florir, com o texto: Bebe mais água. Levanta-te mais vezes.">
+  <meta property="og:image:alt" content="O cacto da Cactoo a florir, com o texto «Bebe mais água. Levanta-te mais vezes.», os selos da App Store e do Google Play, «Sem IA» e «Os teus dados ficam no iPhone».">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cactoo — Bebe mais água. Levanta-te mais vezes.">
   <meta name="twitter:description" content="Um cacto de escritório que te lembra de beber água e de te levantar. Para iPhone.">
@@ -32,7 +32,7 @@
   <link rel="apple-touch-icon" href="img/icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" as="image" href="img/shots/home-light.png" fetchpriority="high">
-  <link rel="stylesheet" href="style.css?v=c4f17a65">
+  <link rel="stylesheet" href="style.css?v=ffab4ad1">
   <script>document.documentElement.classList.add('js')</script>
   <script type="application/ld+json">
 {
@@ -160,7 +160,7 @@
           "name": "Há para Android?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Por agora não. A Cactoo é feita só para iPhone, com iOS 17 ou mais recente."
+            "text": "Está a caminho. A Cactoo chega primeiro ao iPhone (iOS 17 ou mais recente) e a versão Android, no Google Play, vem a seguir."
           }
         }
       ]
@@ -200,7 +200,7 @@
         <a href="#funcionalidades">Funcionalidades</a>
         <a href="#precos">Preços</a>
         <a href="#perguntas">Perguntas</a>
-        <a class="pill pill--light pill--sm" href="#app-store">Em breve na App Store</a>
+        <a class="pill pill--light pill--sm" href="#app-store">Descarregar</a>
       </div>
     </nav>
 
@@ -209,9 +209,12 @@
       <p class="sub after">Um cacto de escritório, um bocado sarcástico, que seca quando te esqueces de beber e adormece quando ficas sentado demasiado tempo.</p>
       <div class="actions after">
         <a class="pill pill--green" href="#experimenta">Experimentar o cacto <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="pill pill--dark" href="#app-store" id="app-store">Em breve na App Store</a>
       </div>
-      <p class="note after">Para iPhone, com iOS 17 ou mais recente.</p>
+      <div class="stores after" id="app-store">
+        <span class="store-badge" role="img" aria-label="Em breve na App Store"><img src="img/badges/app-store-pt.svg" alt="" width="144" height="48"></span>
+        <span class="store-badge store-badge--gp" role="img" aria-label="Em breve no Google Play"><img src="img/badges/google-play-pt.png" alt="" width="164" height="63"></span>
+      </div>
+      <p class="note after">Em breve no iPhone (iOS 17 ou mais recente). A versão Android vem a seguir.</p>
     </div>
   </div>
 
@@ -480,7 +483,7 @@
           <details class="reveal"><summary>Quanta água devo beber?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>Na introdução, a app sugere uma meta a partir do teu peso, e podes mudá-la quando quiseres. A Cactoo é um lembrete simpático, não um conselho médico: se tens alguma condição de saúde, segue o que o teu médico te disser.</p></div></details>
           <details class="reveal"><summary>Vai encher-me de notificações?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>Só dentro do teu horário de trabalho e nos dias que escolheres. Quando cumpres a meta da água, deixa de te lembrar. Se dois lembretes calharem quase juntos, fica só um.</p></div></details>
           <details class="reveal"><summary>E os anúncios?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>Na versão gratuita há um cartão de anúncio no fim do ecrã Hoje, marcado como «Patrocinado». Nada de anúncios em ecrã inteiro. Com qualquer plano Premium desaparece.</p></div></details>
-          <details class="reveal"><summary>Há para Android?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>Por agora não. A Cactoo é feita só para iPhone, com iOS 17 ou mais recente.</p></div></details>
+          <details class="reveal"><summary>Há para Android?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="answer"><p>Está a caminho. A Cactoo chega primeiro ao iPhone (iOS 17 ou mais recente) e a versão Android, no Google Play, vem a seguir.</p></div></details>
         </div>
       </section>
     </div>
@@ -489,10 +492,14 @@
   <section class="final center" aria-labelledby="final-title">
     <div class="container">
       <h2 class="h-lg reveal" id="final-title">O teu cacto<br><span class="accent-green">está à espera.</span></h2>
-      <p class="sub reveal">A Cactoo chega em breve à App Store. Até lá, vai beber um copo de água. Ele agradece.</p>
+      <p class="sub reveal">A Cactoo chega em breve à App Store e depois ao Google Play. Até lá, vai beber um copo de água. Ele agradece.</p>
       <div class="actions reveal">
         <a class="pill pill--green" href="#experimenta">Voltar a experimentar</a>
         <a class="pill pill--dark" href="mailto:support@cactooapp.com?subject=Avisa-me%20quando%20a%20Cactoo%20chegar">Avisa-me quando chegar</a>
+      </div>
+      <div class="stores reveal" aria-label="Lojas">
+        <span class="store-badge" role="img" aria-label="Em breve na App Store"><img src="img/badges/app-store-pt.svg" alt="" width="144" height="48" loading="lazy"></span>
+        <span class="store-badge store-badge--gp" role="img" aria-label="Em breve no Google Play"><img src="img/badges/google-play-pt.png" alt="" width="164" height="63" loading="lazy"></span>
       </div>
     </div>
     <div class="glowwrap" aria-hidden="true"><div class="horizon"></div></div>
