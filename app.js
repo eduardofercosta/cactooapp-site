@@ -126,7 +126,7 @@
   /* ---------- Pricing switch ---------- */
   const periods = {
     month: { price: '1,99 € <small>/mês</small>', note: 'Cancelas quando quiseres.', tag: 'Mensal' },
-    year: { price: '9,99 € <small>/ano</small>', note: 'Cerca de 0,83 € por mês.', tag: 'Poupa 58%' },
+    year: { price: '9,99 € <small>/ano</small>', note: '7 dias grátis, depois cerca de 0,83 € por mês.', tag: 'Poupa 58%' },
   };
   const switchBtns = document.querySelectorAll('.switch button');
   switchBtns.forEach((btn) => btn.addEventListener('click', () => {
