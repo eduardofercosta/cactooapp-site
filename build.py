@@ -66,8 +66,13 @@ def base_of(code):
     return "/" if code == MAIN else f"/{code}/"
 
 
+def page_path(code, page):
+    """Address of a page, without .html (the .htaccess serves the file behind it)."""
+    return base_of(code) + ("" if page == "index.html" else page.removesuffix(".html"))
+
+
 def page_url(code, page):
-    return SITE + base_of(code) + ("" if page == "index.html" else page)
+    return SITE + page_path(code, page)
 
 
 def render(template, words, ctx):
@@ -96,7 +101,7 @@ def render(template, words, ctx):
 def lang_menu(code, page, words):
     name = next(n for c, _, _, n in LANGS if c == code)
     items = "\n".join(
-        f'          <li><a href="{base_of(c) + ("" if page == "index.html" else page)}" hreflang="{hl}" lang="{hl}" data-lang="{c}"'
+        f'          <li><a href="{page_path(c, page)}" hreflang="{hl}" lang="{hl}" data-lang="{c}"'
         + (' aria-current="true"' if c == code else "")
         + f">{n}</a></li>"
         for c, hl, _, n in LANGS
@@ -143,7 +148,7 @@ def main():
             "@alternates": alternates,
             "@langmenu": lang_menu(code, page, words),
             "@langlist": "".join(
-                f'<li><a href="{base_of(c) + ("" if page == "index.html" else page)}" hreflang="{h}" lang="{h}" data-lang="{c}">{n}</a></li>'
+                f'<li><a href="{page_path(c, page)}" hreflang="{h}" lang="{h}" data-lang="{c}">{n}</a></li>'
                 for c, h, _, n in LANGS
             ),
             "@topid": "top" if page == "index.html" else "text",

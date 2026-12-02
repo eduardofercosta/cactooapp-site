@@ -15,8 +15,8 @@ Options -Indexes
   RewriteRule ^(pt|es|de|fr|ja)/index\.html$ /$1/ [R=301,L]
 
   # Old Portuguese addresses (the app and App Store Connect may still link to them)
-  RewriteRule ^privacidade\.html$ /pt/privacy.html [R=301,L]
-  RewriteRule ^termos\.html$ /pt/terms.html [R=301,L]
+  RewriteRule ^privacidade(\.html)?$ /pt/privacy [R=301,L]
+  RewriteRule ^termos(\.html)?$ /pt/terms [R=301,L]
   RewriteRule ^img/og-cactoo\.png$ /img/og/pt.png [R=301,L]
 
   # Build sources are not part of the site
@@ -25,6 +25,14 @@ Options -Indexes
 
   # /pt → /pt/
   RewriteRule ^(pt|es|de|fr|ja)$ /$1/ [R=301,L]
+
+  # Addresses without .html: /pt/privacy.html → /pt/privacy (only for what the browser asked for)
+  RewriteCond %{THE_REQUEST} \s/+([^?\s]+)\.html[\s?] [NC]
+  RewriteRule ^ /%1 [R=301,L,NE]
+  # … and /pt/privacy serves /pt/privacy.html
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+)$ /$1.html [L]
 </IfModule>
 
 # Compressão

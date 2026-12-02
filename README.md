@@ -34,7 +34,7 @@ A escolha no menu de línguas fica guardada no browser (`localStorage`), e não 
   na página inicial; `BreadcrumbList` nas páginas legais.
 - `robots.txt`, `sitemap.xml` (gerado, com as versões de cada página noutras línguas), `site.webmanifest`.
 - `404.html` e `.htaccess`: página de erro, redirecionamentos dos endereços antigos
-  (`/privacidade.html` → `/pt/privacy.html`, `/termos.html` → `/pt/terms.html`), compressão, cache
+  (`/privacidade.html` → `/pt/privacy`, `/termos.html` → `/pt/terms`) e endereços sem `.html` (`/pt/privacy` serve `pt/privacy.html`; quem pede `.html` é redirecionado), compressão, cache
   e cabeçalhos de segurança. `src/`, `i18n/` e `build.py` não são servidos.
 - Quando a app sair: pôr o link da App Store nos botões `#app-store` e acrescentar
   `<meta name="apple-itunes-app" content="app-id=…">` no `<head>` de `src/index.html`.
