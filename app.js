@@ -2,7 +2,7 @@
 // the pricing switch, the lines carousel and section entrances.
 (() => {
   // Version of the cactus images (set by bump-assets.sh), so browsers fetch new ones.
-  const ART_V = '28484ad6';
+  const ART_V = '1f8b989c';
   const root = document.documentElement;
   requestAnimationFrame(() => root.classList.add('loaded'));
 
@@ -20,6 +20,11 @@
   tabs.forEach((tab, i) => {
     tab.addEventListener('click', () => select(tab));
     tab.addEventListener('keydown', (e) => {
+      if (e.key === 'Home' || e.key === 'End') {
+        e.preventDefault();
+        select(tabs[e.key === 'Home' ? 0 : tabs.length - 1], true);
+        return;
+      }
       const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
       if (!step) return;
       e.preventDefault();
@@ -46,7 +51,10 @@
     restless: '#8A847A', sleepy: '#8A847A', asleep: '#5F5A53',
   };
   const waterML = [0, 500, 1000, 1500, 2000];
-  const sittingMin = [0, 30, 55, 80, 110];
+  // The sitting slider runs from "sitting for ages" (left) to "just stood up" (right),
+  // so both sliders make the cactus happier to the right.
+  const sittingMin = [110, 80, 55, 30, 0];
+  const fillTrack = (input) => input.style.setProperty('--p', `${(Number(input.value) / Number(input.max)) * 100}%`);
 
   const stage = document.getElementById('stage');
   const water = document.getElementById('water');
@@ -87,12 +95,16 @@
     };
     const update = () => {
       const w = Number(water.value);
-      const s = Number(sitting.value);
-      const amounts = { ml: num.format(waterML[w]), max: num.format(2000), min: num.format(sittingMin[s]) };
+      const v = Number(sitting.value);
+      const s = 4 - v;
+      const minutes = sittingMin[v];
+      const amounts = { ml: num.format(waterML[w]), max: num.format(2000), min: num.format(minutes) };
       waterOut.textContent = fill(fmt.water, amounts);
       water.setAttribute('aria-valuetext', fill(fmt.water_aria, amounts));
-      sittingOut.textContent = fill(fmt.sit, amounts);
-      sitting.setAttribute('aria-valuetext', fill(fmt.sit_aria, amounts));
+      sittingOut.textContent = minutes ? fill(fmt.sit, amounts) : fmt.sit_now;
+      sitting.setAttribute('aria-valuetext', minutes ? fill(fmt.sit_aria, amounts) : fmt.sit_now_aria);
+      fillTrack(water);
+      fillTrack(sitting);
       const key = `w${w}-s${s}`;
       show(`state-${key}`, moods[key]);
     };
@@ -100,7 +112,7 @@
     sitting.addEventListener('input', update);
     document.getElementById('bloom').addEventListener('click', () => {
       water.value = 4;
-      sitting.value = 0;
+      sitting.value = 4;
       update();
       show('bloom', 'thriving');
     });

@@ -17,6 +17,9 @@ ROOT = pathlib.Path(__file__).resolve().parent
 SRC = ROOT / "src"
 SITE = "https://cactooapp.com"
 UPDATED = "2026-12-01"
+# TestFlight public link (https://testflight.apple.com/join/XXXXXXXX). While it is set, the
+# App Store badges open it and wear a "Beta" tag; leave empty to show the plain badge.
+TESTFLIGHT_URL = "https://testflight.apple.com/join/Ws4kux19"
 
 # code, <html lang>, Open Graph locale, name in its own language
 LANGS = [
@@ -145,6 +148,9 @@ def main():
             "@url": page_url(code, page),
             "@og": f"{SITE}/img/og/{code}.png?v={art}",
             "@as_w": badge_width(code),
+            "@as_open": (f'<a class="store-badge store-badge--beta" href="{TESTFLIGHT_URL}" target="_blank" rel="noopener" aria-label="{html.escape(plain(words["stores"]["beta"]))}">'
+                         if TESTFLIGHT_URL else f'<span class="store-badge" role="img" aria-label="{html.escape(plain(words["stores"]["as"]))}">'),
+            "@as_close": ('<span class="soon" aria-hidden="true" translate="no">Beta</span></a>' if TESTFLIGHT_URL else "</span>"),
             "@alternates": alternates,
             "@langmenu": lang_menu(code, page, words),
             "@langlist": "".join(

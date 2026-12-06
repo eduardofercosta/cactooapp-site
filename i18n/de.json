@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Cactoo — Erinnerungen ans Trinken und an Pausen fürs iPhone",
-    "desc": "iPhone-App, die dich bei der Arbeit ans Wassertrinken und Aufstehen erinnert. Ein Bürokaktus, der austrocknet, wenn du nicht trinkst, und einschläft, wenn du zu lange sitzt.",
+    "desc": "App für iPhone, iPad und Apple Watch, die dich bei der Arbeit ans Wassertrinken und Aufstehen erinnert. Ein Bürokaktus, der austrocknet, wenn du nicht trinkst, und einschläft, wenn du zu lange sitzt.",
     "og_title": "Cactoo — Trink mehr Wasser. Steh öfter auf.",
     "og_desc": "Ein Bürokaktus, der austrocknet, wenn du nicht trinkst, und einschläft, wenn du nicht aufstehst. Trink- und Pausenerinnerungen fürs iPhone.",
     "og_alt": "Der Cactoo-Kaktus in Blüte, mit dem Text „Trink mehr Wasser. Steh öfter auf.“, den Badges von App Store und Google Play, „Keine KI“ und „Keine Datenerhebung“.",
@@ -28,7 +28,10 @@
       "Pausen werden über die Schritte des iPhone erkannt",
       "Widgets und Siri-Kurzbefehle",
       "Verlauf mit Stempeln und Blumensammlung",
-      "Kleiderschrank für den Kaktus"
+      "Kleiderschrank für den Kaktus",
+      "App für die Apple Watch",
+      "Wecker, die auch im Stumm-Modus klingeln",
+      "iCloud-Synchronisierung zwischen iPhone, iPad und Mac"
     ]
   },
   "picos": "Picos",
@@ -46,13 +49,15 @@
     "h1b": "Steh öfter auf.",
     "sub": "Ein leicht sarkastischer Bürokaktus, der austrocknet, wenn du das Trinken vergisst, und einschläft, wenn du zu lange sitzt.",
     "cta": "Kaktus ausprobieren",
-    "note": "Bald fürs iPhone (iOS 17 oder neuer). Die Android-Version folgt.",
+    "note": "Bald für iPhone, iPad und Mac (iOS 17 oder neuer), mit App für die Apple Watch. Android folgt danach.",
     "phone_alt": "Der Heute-Bildschirm von Cactoo: der Kaktus, 1.250 von 2.000 ml Wasser und 3 von 6 Pausen"
   },
   "stores": {
     "as": "Bald im App Store",
     "gp": "Bald bei Google Play",
-    "label": "Stores"
+    "label": "Stores",
+    "soon": "Bald",
+    "beta": "Beta über TestFlight testen"
   },
   "num": {
     "accounts": "Konten anzulegen",
@@ -66,7 +71,7 @@
     "sub": "Du sagst ihm einmal deine Arbeitszeit. Um den Rest kümmert er sich, und außerhalb davon lässt er dich in Ruhe.",
     "tab1": "Heute",
     "tab2": "Erinnerungen",
-    "tab3": "Widgets",
+    "tab3": "Widgets & Watch",
     "tab4": "Verlauf",
     "tab5": "Kleiderschrank"
   },
@@ -81,17 +86,17 @@
   "p2": {
     "h3": "Erinnert dich nur, wenn es Sinn ergibt.",
     "p": "Während deiner Arbeitszeit und an den Tagen, die du wählst. Ist dein Trinkziel erreicht, ist er still.",
-    "t1": "Wasser alle 45, 60, 90 oder 120 Minuten.",
-    "t2": "Aufstehen, sobald dein Sitzlimit erreicht ist.",
-    "t3": "Antworte direkt in der Mitteilung: „+250 ml“ oder „Aufstehen“.",
+    "t1": "Wasser alle 45, 60, 90 oder 120 Minuten, und Aufstehen, wenn dein Sitzlimit erreicht ist.",
+    "t2": "Antworte direkt in der Mitteilung: „+250 ml“ oder „Aufstehen“.",
+    "t3": "Wecker zum Trinken, Aufstehen, Essen oder Dehnen, die auch im Stumm-Modus klingeln (Premium).",
     "alt": "Die Einstellungen der Trink- und Aufsteherinnerungen"
   },
   "p3": {
     "h3": "Eintragen, ohne die App zu öffnen.",
-    "p": "Widgets für Home- und Sperrbildschirm, mit Tasten, die direkt dort funktionieren.",
+    "p": "Widgets für den Home-Bildschirm und den Sperrbildschirm sowie eine App für die Apple Watch, mit Tasten, die direkt dort funktionieren.",
     "t1": "Klein, mittel und drei Größen für den Sperrbildschirm.",
-    "t2": "Siri und Kurzbefehle: ein Glas oder eine Pause per Sprache eintragen.",
-    "t3": "Hell oder dunkel, passend zu deinem iPhone.",
+    "t2": "Auf der Apple Watch: der Kaktus, dein Wasser und deine Pausen, mit „Trinken“ und „Aufstehen“ am Handgelenk.",
+    "t3": "Siri und Kurzbefehle: ein Glas oder eine Pause per Sprache eintragen.",
     "alt": "Das mittlere Widget: 1.250 von 2.000 ml, 3 von 6 Pausen und die Tasten Trinken und Aufstehen"
   },
   "p4": {
@@ -135,17 +140,21 @@
     "water_init": "1.500 von 2.000 ml",
     "water_init_aria": "1.500 ml von 2.000 ml",
     "water_hint": "Grün, wenn du rechtzeitig trinkst, oliv bei Durst, braun, wenn du es vergisst.",
-    "sit": "Sitzzeit",
-    "sit_init": "0 Min.",
-    "sit_init_aria": "0 Minuten Sitzen",
-    "sit_hint": "Bei 45 Minuten Limit: Er sinkt ein, setzt Staub an und schläft beim Doppelten ein.",
-    "bloom": "Tag schaffen"
+    "sit": "Letzte Pause",
+    "sit_init": "gerade eben",
+    "sit_init_aria": "Du bist gerade aufgestanden",
+    "sit_hint": "Nach rechts stehst du auf, nach links bleibst du sitzen: Nach 45 Min. sinkt er ein und verstaubt, beim Doppelten schläft er ein.",
+    "bloom": "Tag schaffen",
+    "water_lo": "Leeres Glas",
+    "water_hi": "Ziel erreicht",
+    "sit_lo": "Fast 2 Std. gesessen",
+    "sit_hi": "Aufgestanden"
   },
   "mini": {
     "h1": "Kein Konto",
     "p1": "Gib dem Kaktus einen Namen, ein Ziel und deine Arbeitszeit. Mehr nicht.",
-    "h2": "Daten auf dem iPhone",
-    "p2": "Wasser, Pausen und Schritte bleiben auf deinem Handy.",
+    "h2": "Deine Daten bei dir",
+    "p2": "Auf deinem iPhone und, wenn du willst, in deiner iCloud. Und alles als Datei exportierbar.",
     "h3": "Siri und Kurzbefehle",
     "p3": "Trag ein Glas oder eine Pause nur mit deiner Stimme ein.",
     "h4": "Dunkelmodus",
@@ -184,15 +193,16 @@
     "note": "Keine Werbung, kein Konto.",
     "l1": "Wasser, Pausen und der Kaktus",
     "l2": "Erinnerungen in deiner Arbeitszeit",
-    "l3": "Widgets und Siri"
+    "l3": "Widgets, Siri und Apple Watch"
   },
   "prem": {
     "who": "Für alle, die den ganzen Kaktus wollen.",
     "cta": "7 Tage kostenlos testen",
     "l1": "Ganzer Verlauf, Stempel und Serien",
-    "l2": "Alle Töpfe, Farben und Accessoires",
-    "l3": "Klassischer Stil, Themen und 8 weitere Symbole",
-    "l4": "Einträge jedes Tages bearbeiten"
+    "l2": "Wecker, die auch im Stumm-Modus klingeln",
+    "l3": "Alle Töpfe, Farben und Accessoires",
+    "l4": "Klassischer Stil, Themen und 8 weitere Symbole",
+    "l5": "Einträge jedes Tages bearbeiten"
   },
   "life": {
     "h3": "Lebenslang",
@@ -207,13 +217,13 @@
   },
   "priv": {
     "h2a": "Deine Daten",
-    "h2b": "bleiben auf dem iPhone.",
+    "h2b": "bleiben bei dir.",
     "sub": "Kein Konto, kein Login, kein eigener Server. Cactoo erhebt keine Daten.",
     "cta": "Datenschutzerklärung lesen",
     "s1": "Wasser, Pausen und Schritte.",
-    "l1": "Nur auf deinem Handy gespeichert und gelesen.",
+    "l1": "Gespeichert auf deinen Geräten und, wenn du willst, in deiner privaten iCloud. Wir haben keinen Zugriff.",
     "s2": "Keine Werbung, kein Tracking.",
-    "l2": "Die App hat keine Werbe- oder Analysesysteme, und deine Einträge verlassen dein Handy nicht.",
+    "l2": "Die App enthält keine Werbe- oder Analysesysteme, und deine Einträge erreichen uns nie.",
     "s3": "Keine KI.",
     "l3": "Die Sprüche des Kaktus und die Wochenberichte sind von Hand geschrieben, mit Vorlagen."
   },
@@ -230,9 +240,11 @@
     "q4": "Werde ich mit Mitteilungen überschüttet?",
     "a4": "<p>Nur während deiner Arbeitszeit und an den Tagen, die du wählst. Sobald du dein Trinkziel erreichst, hört er auf zu erinnern. Fallen zwei Erinnerungen fast zusammen, bekommst du nur eine.</p>",
     "q5": "Gibt es Werbung, oder werden Daten erhoben?",
-    "a5": "<p>Nein. Cactoo hat keine Werbung, kein Konto und keinen eigenen Server. Deine Einträge bleiben auf dem iPhone, und in der App gibt es keine Werbe- oder Analysesysteme. Premium-Käufe wickelt Apple ab.</p>",
+    "a5": "<p>Nein. Cactoo hat keine Werbung, kein Konto und keinen eigenen Server. Deine Einträge bleiben auf deinen Geräten und, wenn du die Synchronisierung einschaltest, in deiner privaten iCloud, auf die wir keinen Zugriff haben. In der App gibt es keine Werbe- oder Analysesysteme. Premium-Käufe wickelt Apple ab.</p>",
     "q6": "Gibt es eine Android-Version?",
-    "a6": "<p>Sie ist unterwegs. Cactoo kommt zuerst aufs iPhone (iOS 17 oder neuer), danach folgt die Android-Version bei Google Play.</p>"
+    "a6": "<p>Sie ist unterwegs. Cactoo kommt zuerst aufs iPhone (iOS 17 oder neuer), danach folgt die Android-Version bei Google Play.</p>",
+    "q7": "Funktioniert es auf iPad, Mac und Apple Watch?",
+    "a7": "<p>Ja. Cactoo läuft auf iPhone und iPad sowie auf Macs mit Apple Chip und auf der Apple Vision Pro. Mit eingeschalteter iCloud-Synchronisierung sind deine Einträge überall gleich.</p><p>Auf der Apple Watch siehst du den Kaktus, dein Wasser und deine Pausen und trägst ein Glas oder eine Pause direkt am Handgelenk ein.</p>"
   },
   "final": {
     "h2a": "Dein Kaktus",
@@ -257,7 +269,7 @@
   "legal": {
     "skip": "Zum Text springen",
     "nav_cta": "Zur App",
-    "updated": "Gültig ab 1. Dezember 2026.",
+    "updated": "Zuletzt aktualisiert am 6. Dezember 2026.",
     "summary": "Kurz gesagt",
     "translation_note": "Dies ist eine Übersetzung des portugiesischen Originaltextes, die der Einfachheit halber bereitgestellt wird. Bei Abweichungen gilt die portugiesische Fassung."
   },
@@ -271,15 +283,15 @@
   },
   "privacy": {
     "title": "Datenschutzerklärung",
-    "desc": "Datenschutzerklärung von Cactoo: Die App erhebt keine Daten. Kein Konto, keine Werbung, keine Statistiken; deine Einträge bleiben auf dem iPhone.",
+    "desc": "Datenschutzerklärung von Cactoo: Die App erhebt keine Daten. Kein Konto, keine Werbung, keine Analyse; deine Einträge bleiben auf deinen Geräten und in deiner iCloud.",
     "img_alt": "Der Kaktus mit Krawatte und Brille, mit einer Kaffeetasse",
     "summary": [
       "<strong>Cactoo erhebt keine Daten.</strong> Kein Konto, kein Login, kein eigener Server, keine Werbung und keine Nutzungsstatistiken.",
-      "Wasser, Pausen, Schritte und Einstellungen bleiben nur auf deinem iPhone.",
+      "Wasser, Pausen, Schritte und Einstellungen bleiben auf deinen Geräten und, wenn du willst, in deiner privaten iCloud, auf die wir keinen Zugriff haben.",
       "Wir nutzen keine KI und senden nichts an Dienste Dritter.",
       "Premium-Zahlungen wickelt Apple ab. Deine Kartendaten sehen wir nie."
     ],
-    "body": "<h2>Verantwortlicher</h2>\n<p>Die App Cactoo („die App“) wird von <a href='https://eduardofercosta.com' rel='author'>Eduardo Fernandes da Costa</a> entwickelt und veröffentlicht. Bei Fragen zum Datenschutz schreib an <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>.</p>\n<h2>Wir erheben keine Daten</h2>\n<p>Cactoo wurde so gebaut, dass es funktioniert, ohne zu wissen, wer du bist. Es gibt kein Konto und keinen Login, keinen eigenen Server und keine Werbung oder Analyse-, Tracking- oder Absturzberichts-Tools von Dritten. Nichts, was du in der App tust, wird an uns oder an andere Unternehmen gesendet.</p>\n<p>Deshalb lautet das App-Store-Datenschutzetikett von Cactoo „Keine Daten erfasst“.</p>\n<h2>Was auf deinem iPhone gespeichert wird</h2>\n<p>Damit sie funktioniert, speichert die App auf deinem Gerät:</p>\n<ul>\n<li>den Namen, den du dem Kaktus gibst;</li>\n<li>das Gewicht, das du bei der Einrichtung angibst, nur um ein Trinkziel vorzuschlagen;</li>\n<li>dein Trinkziel, die Glasgröße, dein Sitzlimit und deine Arbeitszeit;</li>\n<li>deine Einträge zu Wasser, Pausen sowie Steh- und Sitzzeit, die Stempel und freigeschalteten Blumen;</li>\n<li>deine Darstellungswahl (Kaktus, Topf, Accessoires, Symbol, Thema).</li>\n</ul>\n<p>Diese Daten liegen in einer lokalen Datenbank, die nur die App und ihre Widgets auf demselben iPhone teilen. Wir haben keinen Zugriff darauf. Wenn deine iPhone-Backups aktiv sind (iCloud oder Computer), werden sie Teil dieser Backups, die von Apple oder von dir verwaltet werden. Sie bleiben auf dem iPhone, bis du die App löschst; mit der App werden sie gelöscht.</p>\n<h2>Bewegung &amp; Fitness</h2>\n<p>Wenn du es erlaubst, liest die App die Schrittzahl, die das iPhone ohnehin misst (Bewegung &amp; Fitness), um zu erkennen, wann du aufgestanden bist, und deine Pausen zu zählen. Die Schritte werden auf dem Gerät gelesen und verwendet und verlassen es nicht. Du kannst die Erlaubnis unter Einstellungen › Datenschutz &amp; Sicherheit › Bewegung &amp; Fitness widerrufen.</p>\n<h2>Mitteilungen</h2>\n<p>Erinnerungen sind lokale Mitteilungen, die das iPhone selbst innerhalb deiner Arbeitszeit plant. Sie laufen über keinen Server. Du kannst sie in den Einstellungen der App oder des iPhone ausschalten.</p>\n<h2>Siri, Kurzbefehle und Widgets</h2>\n<p>Siri-Kurzbefehle und Widgets tragen Wasser und Pausen direkt in die lokale Datenbank der App ein. Sie funktionieren auf deinem iPhone, ohne uns deine Einträge zu senden.</p>\n<h2>Käufe und Abos</h2>\n<p>Premium-Käufe werden von Apple über den App Store abgewickelt, gemäß der Datenschutzrichtlinie von Apple. Die App erhält nur die Bestätigung, dass du einen gültigen Kauf hast, um Funktionen freizuschalten. Sie erhält weder deinen Namen noch deine E-Mail-Adresse oder Zahlungsdaten.</p>\n<h2>Deine Rechte</h2>\n<p>Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Da die Daten der App nur auf deinem iPhone liegen, kannst du sie direkt in der App ansehen, ändern und löschen oder die App löschen. Bei Fragen schreib an <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>. Du kannst dich auch bei der portugiesischen Datenschutzbehörde CNPD (<a href='https://www.cnpd.pt' rel='noopener'>cnpd.pt</a>) oder bei der Aufsichtsbehörde deines Landes beschweren.</p>\n<h2>Diese Website</h2>\n<p>cactooapp.com verwendet keine Cookies, keine Besucherstatistiken und keine Tools von Dritten. Sie speichert nur die Sprache, die du wählst, in deinem Browser (lokaler Speicher), um dir die Seite in dieser Sprache zu zeigen. Der Hosting-Anbieter (Hostinger) kann technische Zugriffsprotokolle wie die IP-Adresse für kurze Zeit aus Sicherheits- und Betriebsgründen speichern. Wenn du uns eine E-Mail schreibst, nutzen wir deine Adresse nur, um dir zu antworten.</p>\n<h2>Kinder</h2>\n<p>Die App richtet sich nicht an Kinder unter 13 Jahren und erhebt von niemandem Daten, auch nicht von Kindern.</p>\n<h2>Sicherheit</h2>\n<p>Deine Daten sind durch die Sicherheit des iPhone selbst geschützt: Code, Face ID oder Touch ID und Geräteverschlüsselung.</p>\n<h2>Änderungen dieser Erklärung</h2>\n<p>Wenn wir diese Erklärung ändern, aktualisieren wir das Datum oben auf dieser Seite. Bei wichtigen Änderungen informieren wir dich in der App.</p>"
+    "body": "<h2>Verantwortlicher</h2>\n<p>Die App Cactoo („die App“) wird von <a href='https://eduardofercosta.com' rel='author'>Eduardo Fernandes da Costa</a> entwickelt und veröffentlicht. Bei Fragen zum Datenschutz schreib an <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>.</p>\n<h2>Wir erheben keine Daten</h2>\n<p>Cactoo wurde so gebaut, dass es funktioniert, ohne zu wissen, wer du bist. Es gibt kein Konto und keinen Login, keinen eigenen Server und keine Werbung oder Analyse-, Tracking- oder Absturzberichts-Tools von Dritten. Nichts, was du in der App tust, wird an uns oder an andere Unternehmen gesendet.</p>\n<p>Deshalb lautet das App-Store-Datenschutzetikett von Cactoo „Keine Daten erfasst“.</p>\n<h2>Was auf deinen Geräten gespeichert wird</h2>\n<p>Damit sie funktioniert, speichert die App auf deinem Gerät:</p>\n<ul>\n<li>den Namen, den du deinem Kaktus gibst;</li>\n<li>das Gewicht, das du bei der Einrichtung angibst, nur um ein Wasserziel vorzuschlagen;</li>\n<li>dein Wasserziel, die Glasgröße, das Sitzlimit und deine Arbeitszeiten;</li>\n<li>deine Einträge zu Wasser, Pausen und Steh- und Sitzzeit, Stempel und freigeschaltete Blumen;</li>\n<li>die Wecker, die du erstellst;</li>\n<li>deine Aussehens-Einstellungen (Kaktus, Topf, Accessoires, Symbol, Thema).</li>\n</ul>\n<p>Diese Daten liegen in einer lokalen Datenbank, die nur die App, ihre Widgets und ihre Apple-Watch-App teilen. Wir haben keinen Zugriff darauf. Wenn deine Backups eingeschaltet sind (iCloud oder Computer), werden sie Teil dieser Backups, die Apple oder du verwaltest. Sie bleiben auf dem Gerät, bis du die App löschst; dann werden sie von diesem Gerät gelöscht.</p>\n<h2>iCloud-Synchronisierung</h2>\n<p>Wenn du bei iCloud angemeldet bist, legt die App eine Kopie dieser Daten in deiner privaten iCloud-Datenbank ab, damit sie auf iPhone, iPad und Mac und auf einem neuen Telefon gleich sind. Diese Kopie liegt in deinem Apple Account und wird von Apple gemäß seiner Datenschutzrichtlinie gespeichert und geschützt. Wir haben keinen Zugriff darauf.</p>\n<p>Die Synchronisierung ist standardmäßig eingeschaltet; du kannst sie in der App unter Einstellungen › Daten ausschalten. Um die iCloud-Kopie zu löschen, öffne auf dem iPhone Einstellungen › [dein Name] › iCloud › Speicher verwalten.</p>\n<h2>Apple Watch</h2>\n<p>Die Apple-Watch-App erhält vom iPhone den Stand des Tages (Wasser, Pausen und den Kaktus) und schickt ihm zurück, was du auf der Uhr einträgst. Das geschieht direkt zwischen deinen Geräten, ohne über uns zu laufen.</p>\n<h2>Exportieren und Importieren</h2>\n<p>Unter Einstellungen › Daten kannst du alle Einträge in eine Datei exportieren und auf einem anderen Gerät importieren. Die Datei bleibt dort, wo du sie speicherst; nur du entscheidest, mit wem du sie teilst.</p>\n<h2>Bewegung &amp; Fitness</h2>\n<p>Wenn du es erlaubst, liest die App die Schrittzahl, die das iPhone ohnehin misst (Bewegung &amp; Fitness), um zu erkennen, wann du aufgestanden bist, und deine Pausen zu zählen. Die Schritte werden auf dem Gerät gelesen und verwendet und verlassen es nicht. Du kannst die Erlaubnis unter Einstellungen › Datenschutz &amp; Sicherheit › Bewegung &amp; Fitness widerrufen.</p>\n<h2>Mitteilungen</h2>\n<p>Erinnerungen sind lokale Mitteilungen, die das iPhone selbst innerhalb deiner Arbeitszeit plant. Sie laufen über keinen Server. Du kannst sie in den Einstellungen der App oder des iPhone ausschalten.</p>\n<h2>Siri, Kurzbefehle und Widgets</h2>\n<p>Siri-Kurzbefehle und Widgets tragen Wasser und Pausen direkt in die lokale Datenbank der App ein. Sie funktionieren auf deinem iPhone, ohne uns deine Einträge zu senden.</p>\n<h2>Käufe und Abos</h2>\n<p>Premium-Käufe werden von Apple über den App Store abgewickelt, gemäß der Datenschutzrichtlinie von Apple. Die App erhält nur die Bestätigung, dass du einen gültigen Kauf hast, um Funktionen freizuschalten. Sie erhält weder deinen Namen noch deine E-Mail-Adresse oder Zahlungsdaten.</p>\n<h2>Deine Rechte</h2>\n<p>Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Da die Daten der App nur auf deinem iPhone liegen, kannst du sie direkt in der App ansehen, ändern und löschen oder die App löschen. Bei Fragen schreib an <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>. Du kannst dich auch bei der portugiesischen Datenschutzbehörde CNPD (<a href='https://www.cnpd.pt' rel='noopener'>cnpd.pt</a>) oder bei der Aufsichtsbehörde deines Landes beschweren.</p>\n<h2>Diese Website</h2>\n<p>cactooapp.com verwendet keine Cookies, keine Besucherstatistiken und keine Tools von Dritten. Sie speichert nur die Sprache, die du wählst, in deinem Browser (lokaler Speicher), um dir die Seite in dieser Sprache zu zeigen. Der Hosting-Anbieter (Hostinger) kann technische Zugriffsprotokolle wie die IP-Adresse für kurze Zeit aus Sicherheits- und Betriebsgründen speichern. Wenn du uns eine E-Mail schreibst, nutzen wir deine Adresse nur, um dir zu antworten.</p>\n<h2>Kinder</h2>\n<p>Die App richtet sich nicht an Kinder unter 13 Jahren und erhebt von niemandem Daten, auch nicht von Kindern.</p>\n<h2>Sicherheit</h2>\n<p>Deine Daten sind durch die Sicherheit des iPhone selbst geschützt: Code, Face ID oder Touch ID und Geräteverschlüsselung.</p>\n<h2>Änderungen dieser Erklärung</h2>\n<p>Wenn wir diese Erklärung ändern, aktualisieren wir das Datum oben auf dieser Seite. Bei wichtigen Änderungen informieren wir dich in der App.</p>"
   },
   "terms": {
     "title": "Nutzungsbedingungen",
@@ -291,7 +303,7 @@
       "Abos verlängern sich automatisch, bis du sie in deinem Apple-Account kündigst.",
       "Erstattungen beantragst du bei Apple."
     ],
-    "body": "<h2>Wer wir sind und was diese Bedingungen sind</h2>\n<p>Diese Bedingungen regeln die Nutzung der App Cactoo („die App“), entwickelt von <a href='https://eduardofercosta.com' rel='author'>Eduardo Fernandes da Costa</a>. Mit dem Laden oder Nutzen der App akzeptierst du diese Bedingungen und die <a href='https://www.apple.com/legal/internet-services/itunes/dev/stdeula/' rel='noopener'>Standard-Endbenutzer-Lizenzvereinbarung von Apple</a>, die für alles gilt, was diese Bedingungen nicht regeln. Kontakt: <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>.</p>\n<h2>Kein medizinischer Rat</h2>\n<p>Cactoo hilft dir, bei der Arbeit ans Wassertrinken und Aufstehen zu denken. Die vorgeschlagenen Ziele sind Richtwerte und ersetzen nicht den Rat medizinischer Fachleute. Wenn du eine Erkrankung hast (zum Beispiel Nieren- oder Herzprobleme oder eine Trinkmengenbeschränkung), folge den Anweisungen deiner Ärztin oder deines Arztes. Die Zählung von Schritten und Sitzzeit hängt vom iPhone ab und ist möglicherweise nicht exakt.</p>\n<h2>Deine Lizenz</h2>\n<p>Wir gewähren dir eine persönliche, nicht exklusive und nicht übertragbare Lizenz, die App auf Apple-Geräten zu nutzen, die du kontrollierst, gemäß den Regeln des App Store. Du darfst die App nicht kopieren, verändern, dekompilieren oder weiterverkaufen und sie nicht rechtswidrig nutzen. Der Kaktus, die Illustrationen, die Sprüche und alle übrigen Inhalte der App gehören Eduardo Fernandes da Costa.</p>\n<h2>Kostenlose Version</h2>\n<p>Die kostenlose Version enthält die Hauptfunktionen (Wasser, Pausen, den Kaktus, Erinnerungen, Widgets und Siri-Kurzbefehle), ohne Werbung und ohne zeitliche Begrenzung.</p>\n<h2>Premium</h2>\n<p>Premium schaltet zusätzliche Funktionen frei, etwa den ganzen Verlauf, mehr Looks für den Kaktus, alternative Symbole und Statistiken. Es gibt drei Optionen:</p>\n<table>\n<thead><tr><th scope='col'>Plan</th><th scope='col'>Preis in Portugal</th><th scope='col'>Laufzeit</th></tr></thead>\n<tbody>\n<tr><td>Monatlich</td><td>1,99 €</td><td>Verlängert sich jeden Monat</td></tr>\n<tr><td>Jährlich</td><td>9,99 €</td><td>Verlängert sich jedes Jahr. Beim ersten Abo 7 Tage gratis</td></tr>\n<tr><td>Lebenslang</td><td>69,99 €</td><td>Einmalzahlung, keine Verlängerung</td></tr>\n</tbody>\n</table>\n<p>Die Preise enthalten MwSt. und können in anderen Ländern und Währungen abweichen; es gilt der Preis, den dir der App Store vor dem Bestätigen des Kaufs anzeigt.</p>\n<h3>Kostenloser Test</h3>\n<p>Das Jahresabo kann einen kostenlosen Test von 7 Tagen enthalten, einmal pro Apple-Account. Wenn du nicht mindestens 24 Stunden vor Ende des Tests kündigst, beginnt das Jahresabo und wird am Ende der 7 Tage berechnet. Kündigst du während des Tests, zahlst du nichts und behältst Premium bis zum Ende des Tests. Die App schickt dir am Vortag eine Mitteilung, wenn Mitteilungen aktiviert sind.</p>\n<h3>Abos</h3>\n<ul>\n<li>Die Zahlung wird deinem Apple-Account belastet, wenn du den Kauf bestätigst.</li>\n<li>Das Abo verlängert sich automatisch um denselben Zeitraum zum selben Preis, sofern du es nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums kündigst.</li>\n<li>Die Verlängerung wird innerhalb der 24 Stunden vor Ende des Zeitraums berechnet.</li>\n<li>Du kannst Abos auf dem iPhone unter Einstellungen › [dein Name] › Abonnements verwalten und kündigen. Eine Kündigung erstattet den bereits bezahlten Zeitraum nicht, aber du behältst Premium bis zu dessen Ende.</li>\n<li>Um Käufe auf einem neuen iPhone wiederherzustellen, nutze „Käufe wiederherstellen“ auf der Premium-Seite der App.</li>\n</ul>\n<h3>Erstattungen</h3>\n<p>Käufe werden von Apple getätigt und abgerechnet, daher beantragst du Erstattungen bei Apple unter <a href='https://reportaproblem.apple.com' rel='noopener'>reportaproblem.apple.com</a>, nach deren Regeln. Deine Verbraucherrechte nach portugiesischem und europäischem Recht bleiben davon unberührt.</p>\n<h2>Deine Daten</h2>\n<p>Deine Einträge bleiben auf deinem iPhone, wie in der <a href='{{@base}}privacy'>Datenschutzerklärung</a> beschrieben. Da wir keine Kopien speichern, können wir Daten, die du löschst oder durch das Löschen der App verlierst, nicht wiederherstellen. Lass deine iPhone-Backups aktiviert, wenn du sie behalten willst.</p>\n<h2>Änderungen und Verfügbarkeit</h2>\n<p>Wir können Funktionen verbessern, ändern oder entfernen. Fällt durch eine Änderung etwas Wichtiges weg, wofür du bezahlt hast, bemühen wir uns um eine angemessene Alternative. Wir können diese Bedingungen auch aktualisieren; das Datum oben zeigt die gültige Fassung, und wichtige Änderungen kündigen wir in der App an.</p>\n<h2>Haftung</h2>\n<p>Die App wird so bereitgestellt, wie sie ist. Wir tun unser Bestes, damit sie gut funktioniert, garantieren aber nicht, dass sie nie ausfällt, dass Erinnerungen immer pünktlich kommen oder dass nie Daten verloren gehen. Soweit gesetzlich zulässig, haften wir nicht für indirekte Schäden aus der Nutzung der App. Nichts in diesen Bedingungen schließt eine Haftung aus, die gesetzlich nicht ausgeschlossen werden kann, oder schränkt deine gesetzlichen Verbraucherrechte ein.</p>\n<h2>Anwendbares Recht und Streitigkeiten</h2>\n<p>Diese Bedingungen unterliegen portugiesischem Recht. Im Streitfall kannst du dich an eine Schlichtungsstelle für Verbraucherstreitigkeiten wenden; die Liste findest du im portugiesischen <a href='https://www.consumidor.gov.pt' rel='noopener'>Verbraucherportal</a>. Außerdem steht dir das <a href='https://www.livroreclamacoes.pt' rel='noopener'>elektronische Beschwerdebuch</a> zur Verfügung.</p>\n<h2>Apple</h2>\n<p>Diese Bedingungen gelten zwischen dir und Eduardo Fernandes da Costa, nicht mit Apple. Apple ist weder für die App noch für deren Support verantwortlich und hat keine Wartungs- oder Gewährleistungspflichten über die gesetzlichen und die Regeln des App Store hinaus. iPhone, Siri und App Store sind Marken der Apple Inc.</p>"
+    "body": "<h2>Wer wir sind und was diese Bedingungen sind</h2>\n<p>Diese Bedingungen regeln die Nutzung der App Cactoo („die App“), entwickelt von <a href='https://eduardofercosta.com' rel='author'>Eduardo Fernandes da Costa</a>. Mit dem Laden oder Nutzen der App akzeptierst du diese Bedingungen und die <a href='https://www.apple.com/legal/internet-services/itunes/dev/stdeula/' rel='noopener'>Standard-Endbenutzer-Lizenzvereinbarung von Apple</a>, die für alles gilt, was diese Bedingungen nicht regeln. Kontakt: <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>.</p>\n<h2>Kein medizinischer Rat</h2>\n<p>Cactoo hilft dir, bei der Arbeit ans Wassertrinken und Aufstehen zu denken. Die vorgeschlagenen Ziele sind Richtwerte und ersetzen nicht den Rat medizinischer Fachleute. Wenn du eine Erkrankung hast (zum Beispiel Nieren- oder Herzprobleme oder eine Trinkmengenbeschränkung), folge den Anweisungen deiner Ärztin oder deines Arztes. Die Zählung von Schritten und Sitzzeit hängt vom iPhone ab und ist möglicherweise nicht exakt.</p>\n<h2>Deine Lizenz</h2>\n<p>Wir gewähren dir eine persönliche, nicht exklusive und nicht übertragbare Lizenz, die App auf Apple-Geräten zu nutzen, die du kontrollierst, gemäß den Regeln des App Store. Du darfst die App nicht kopieren, verändern, dekompilieren oder weiterverkaufen und sie nicht rechtswidrig nutzen. Der Kaktus, die Illustrationen, die Sprüche und alle übrigen Inhalte der App gehören Eduardo Fernandes da Costa.</p>\n<h2>Kostenlose Version</h2>\n<p>Die kostenlose Version enthält die Hauptfunktionen (Wasser, Pausen, den Kaktus, Erinnerungen, Widgets, Siri-Kurzbefehle, die Apple-Watch-App und die iCloud-Synchronisierung), ohne Werbung und ohne Zeitlimit.</p>\n<h2>Premium</h2>\n<p>Premium schaltet zusätzliche Funktionen frei, etwa den vollständigen Verlauf, die Wecker, mehr Looks für den Kaktus, alternative Symbole und Statistiken. Es gibt drei Optionen:</p>\n<table>\n<thead><tr><th scope='col'>Plan</th><th scope='col'>Preis in Portugal</th><th scope='col'>Laufzeit</th></tr></thead>\n<tbody>\n<tr><td>Monatlich</td><td>1,99 €</td><td>Verlängert sich jeden Monat</td></tr>\n<tr><td>Jährlich</td><td>9,99 €</td><td>Verlängert sich jedes Jahr. Beim ersten Abo 7 Tage gratis</td></tr>\n<tr><td>Lebenslang</td><td>69,99 €</td><td>Einmalzahlung, keine Verlängerung</td></tr>\n</tbody>\n</table>\n<p>Die Preise enthalten MwSt. und können in anderen Ländern und Währungen abweichen; es gilt der Preis, den dir der App Store vor dem Bestätigen des Kaufs anzeigt.</p>\n<h3>Kostenloser Test</h3>\n<p>Das Jahresabo kann einen kostenlosen Test von 7 Tagen enthalten, einmal pro Apple-Account. Wenn du nicht mindestens 24 Stunden vor Ende des Tests kündigst, beginnt das Jahresabo und wird am Ende der 7 Tage berechnet. Kündigst du während des Tests, zahlst du nichts und behältst Premium bis zum Ende des Tests. Die App schickt dir am Vortag eine Mitteilung, wenn Mitteilungen aktiviert sind.</p>\n<h3>Abos</h3>\n<ul>\n<li>Die Zahlung wird deinem Apple-Account belastet, wenn du den Kauf bestätigst.</li>\n<li>Das Abo verlängert sich automatisch um denselben Zeitraum zum selben Preis, sofern du es nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums kündigst.</li>\n<li>Die Verlängerung wird innerhalb der 24 Stunden vor Ende des Zeitraums berechnet.</li>\n<li>Du kannst Abos auf dem iPhone unter Einstellungen › [dein Name] › Abonnements verwalten und kündigen. Eine Kündigung erstattet den bereits bezahlten Zeitraum nicht, aber du behältst Premium bis zu dessen Ende.</li>\n<li>Um Käufe auf einem neuen iPhone wiederherzustellen, nutze „Käufe wiederherstellen“ auf der Premium-Seite der App.</li>\n</ul>\n<h3>Erstattungen</h3>\n<p>Käufe werden von Apple getätigt und abgerechnet, daher beantragst du Erstattungen bei Apple unter <a href='https://reportaproblem.apple.com' rel='noopener'>reportaproblem.apple.com</a>, nach deren Regeln. Deine Verbraucherrechte nach portugiesischem und europäischem Recht bleiben davon unberührt.</p>\n<h2>Deine Daten</h2>\n<p>Deine Einträge bleiben auf deinen Geräten und, wenn die Synchronisierung eingeschaltet ist, in deiner iCloud, wie in der <a href='{{@base}}privacy'>Datenschutzerklärung</a> beschrieben. Da wir keine Kopien aufbewahren, können wir Daten, die du löschst oder verlierst, nicht wiederherstellen. Um sie zu behalten, lass die iCloud-Synchronisierung oder die Backups eingeschaltet oder exportiere sie unter Einstellungen › Daten.</p>\n<h2>Änderungen und Verfügbarkeit</h2>\n<p>Wir können Funktionen verbessern, ändern oder entfernen. Fällt durch eine Änderung etwas Wichtiges weg, wofür du bezahlt hast, bemühen wir uns um eine angemessene Alternative. Wir können diese Bedingungen auch aktualisieren; das Datum oben zeigt die gültige Fassung, und wichtige Änderungen kündigen wir in der App an.</p>\n<h2>Haftung</h2>\n<p>Die App wird so bereitgestellt, wie sie ist. Wir tun unser Bestes, damit sie gut funktioniert, garantieren aber nicht, dass sie nie ausfällt, dass Erinnerungen immer pünktlich kommen oder dass nie Daten verloren gehen. Soweit gesetzlich zulässig, haften wir nicht für indirekte Schäden aus der Nutzung der App. Nichts in diesen Bedingungen schließt eine Haftung aus, die gesetzlich nicht ausgeschlossen werden kann, oder schränkt deine gesetzlichen Verbraucherrechte ein.</p>\n<h2>Anwendbares Recht und Streitigkeiten</h2>\n<p>Diese Bedingungen unterliegen portugiesischem Recht. Im Streitfall kannst du dich an eine Schlichtungsstelle für Verbraucherstreitigkeiten wenden; die Liste findest du im portugiesischen <a href='https://www.consumidor.gov.pt' rel='noopener'>Verbraucherportal</a>. Außerdem steht dir das <a href='https://www.livroreclamacoes.pt' rel='noopener'>elektronische Beschwerdebuch</a> zur Verfügung.</p>\n<h2>Apple</h2>\n<p>Diese Bedingungen gelten zwischen dir und Eduardo Fernandes da Costa, nicht mit Apple. Apple ist weder für die App noch für deren Support verantwortlich und hat keine Wartungs- oder Gewährleistungspflichten über die gesetzlichen und die Regeln des App Store hinaus. iPhone, Siri und App Store sind Marken der Apple Inc.</p>"
   },
   "js": {
     "lines": {
@@ -324,12 +336,22 @@
     "fmt": {
       "water": "{ml} von {max} ml",
       "water_aria": "{ml} ml von {max} ml",
-      "sit": "{min} Min.",
-      "sit_aria": "{min} Minuten Sitzen"
+      "sit": "vor {min} Min.",
+      "sit_aria": "Letzte Pause vor {min} Minuten",
+      "sit_now": "gerade eben",
+      "sit_now_aria": "Du bist gerade aufgestanden"
     },
     "periods": {
-      "month": { "price": "1,99 € <small>/Monat</small>", "note": "Jederzeit kündbar.", "tag": "Monatlich" },
-      "year": { "price": "9,99 € <small>/Jahr</small>", "note": "7 Tage gratis, danach etwa 0,83 € pro Monat.", "tag": "58 % sparen" }
+      "month": {
+        "price": "1,99 € <small>/Monat</small>",
+        "note": "Jederzeit kündbar.",
+        "tag": "Monatlich"
+      },
+      "year": {
+        "price": "9,99 € <small>/Jahr</small>",
+        "note": "7 Tage gratis, danach etwa 0,83 € pro Monat.",
+        "tag": "58 % sparen"
+      }
     }
   }
 }
