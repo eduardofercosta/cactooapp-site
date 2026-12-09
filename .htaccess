@@ -19,6 +19,10 @@ Options -Indexes
   RewriteRule ^termos(\.html)?$ /pt/terms [R=301,L]
   RewriteRule ^img/og-cactoo\.png$ /img/og/pt.png [R=301,L]
 
+  # Hidden files and folders (.git, .taste-skill, .htaccess…) are never served;
+  # .well-known stays open for SSL and app links.
+  RewriteRule (^|/)\.(?!well-known(/|$)) - [R=404,L]
+
   # Build sources are not part of the site
   RewriteRule ^(src|i18n)(/|$) - [R=404,L]
   RewriteRule ^(build\.py|README\.md)$ - [R=404,L]
@@ -59,6 +63,14 @@ AddType application/manifest+json .webmanifest
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set X-Frame-Options "SAMEORIGIN"
+  # Everything (scripts, styles, images, manifest) comes from this site.
+  # 'unsafe-inline' stays for the small inline scripts (language redirect, .js class)
+  # and the one inline style; nothing else may load or run.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  # Browsers only use HTTPS for a year once they've seen the site over HTTPS.
+  Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
 </IfModule>
 
 # Quando o SSL estiver ativo, liga "Forçar HTTPS" no hPanel (Segurança › SSL)

@@ -21,7 +21,6 @@
     "offer_free": "Grátis",
     "offer_month": "Premium mensal",
     "offer_year": "Premium anual",
-    "offer_life": "Premium vitalício",
     "features": [
       "Lembretes para beber água no horário de trabalho",
       "Lembretes para te levantares ao fim do tempo sentado",
@@ -34,7 +33,7 @@
       "Sincronização com iCloud entre iPhone, iPad e Mac"
     ]
   },
-  "picos": "Picos",
+  "picos": "Cactoo",
   "nav": {
     "skip": "Saltar para o conteúdo",
     "label": "Principal",
@@ -116,12 +115,12 @@
     "alt": "O guarda-roupa do cacto, com a escolha de estilo e espécie"
   },
   "day": {
-    "h2a": "Um dia com o Picos,",
+    "h2a": "Um dia com o Cactoo,",
     "h2b": "das 9h às 18h.",
     "sub": "O cacto segue o teu horário de trabalho e muda conforme bebes e te mexes. Isto é o que vais ver.",
     "t1": "09:00",
     "m1h": "Começas o dia.",
-    "m1p": "O horário começa e o Picos acorda contigo. Com o copo vazio às 9h ainda não se zanga: compara com o que já devias ter bebido.",
+    "m1p": "O horário começa e o Cactoo acorda contigo. Com o copo vazio às 9h ainda não se zanga: compara com o que já devias ter bebido.",
     "t2": "11:30",
     "m2h": "Esqueceste-te de beber.",
     "m2p": "Fica cor de oliva e chega um lembrete. Tocas em «+250 ml» na notificação e pronto, sem abrir a app.",
@@ -133,7 +132,7 @@
     "m4p": "Água e pausas feitas: o cacto floresce e o dia ganha um selo dourado para a tua coleção de flores."
   },
   "try": {
-    "h2a": "Experimenta o Picos",
+    "h2a": "Experimenta o Cactoo",
     "h2b": "aqui mesmo.",
     "sub": "É o cacto da app, desenhado pelo mesmo código. Mexe na água e no tempo sentado como se fosse o teu dia.",
     "water": "Água bebida hoje",
@@ -203,17 +202,6 @@
     "l3": "Todos os vasos, cores e acessórios",
     "l4": "Estilo Clássico, temas e 8 ícones extra",
     "l5": "Editar registos de qualquer dia"
-  },
-  "life": {
-    "h3": "Vitalício",
-    "tag": "Pagas uma vez",
-    "who": "Para quem já sabe que vai ficar.",
-    "price": "69,99 €",
-    "note": "Sem renovações.",
-    "cta": "Escolher na app",
-    "l1": "Tudo o que o Premium tem",
-    "l2": "As flores raras",
-    "l3": "Estatísticas avançadas"
   },
   "priv": {
     "h2a": "Os teus dados",
@@ -303,7 +291,7 @@
       "As subscrições renovam-se sozinhas até as cancelares na tua conta Apple.",
       "Reembolsos são pedidos à Apple."
     ],
-    "body": "<h2>Quem somos e o que são estes termos</h2>\n<p>Estes termos regem a utilização da app Cactoo («a app»), desenvolvida por <a href='https://eduardofercosta.com' rel='author'>Eduardo Fernandes da Costa</a>. Ao descarregar ou usar a app, aceitas estes termos e o <a href='https://www.apple.com/legal/internet-services/itunes/dev/stdeula/' rel='noopener'>Contrato de Licença de Utilizador Final padrão da Apple</a>, que se aplica em tudo o que estes termos não disserem. Contacto: <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>.</p>\n<h2>Não é aconselhamento médico</h2>\n<p>A Cactoo ajuda-te a lembrar de beber água e de te levantares durante o trabalho. As metas que sugere são indicativas e não substituem a opinião de um profissional de saúde. Se tens uma condição médica (por exemplo, problemas renais ou cardíacos, ou uma restrição de líquidos), segue as indicações do teu médico. A contagem de passos e de tempo sentado depende do iPhone e pode não ser exata.</p>\n<h2>A tua licença</h2>\n<p>Damos-te uma licença pessoal, não exclusiva e intransmissível para usar a app nos dispositivos Apple que controlas, nos termos das regras da App Store. Não podes copiar, modificar, descompilar ou revender a app, nem usá-la de forma ilegal. O cacto, as ilustrações, as frases e o resto do conteúdo da app pertencem a Eduardo Fernandes da Costa.</p>\n<h2>Versão gratuita</h2>\n<p>A versão gratuita inclui as funcionalidades principais (água, pausas, o cacto, lembretes, widgets, atalhos da Siri, a app do Apple Watch e a sincronização com iCloud), sem anúncios e sem prazo.</p>\n<h2>Premium</h2>\n<p>O Premium desbloqueia funcionalidades extra, como o histórico completo, os alarmes, mais aparências para o cacto, ícones alternativos e estatísticas. Há três opções:</p>\n<table>\n<thead><tr><th scope='col'>Plano</th><th scope='col'>Preço em Portugal</th><th scope='col'>Duração</th></tr></thead>\n<tbody>\n<tr><td>Mensal</td><td>1,99 €</td><td>Renova-se todos os meses</td></tr>\n<tr><td>Anual</td><td>9,99 €</td><td>Renova-se todos os anos. Inclui 7 dias grátis na primeira subscrição</td></tr>\n<tr><td>Vitalício</td><td>69,99 €</td><td>Pagamento único, sem renovação</td></tr>\n</tbody>\n</table>\n<p>Os preços incluem IVA e podem variar noutros países e moedas; o preço que vale é o que a App Store te mostrar antes de confirmares a compra.</p>\n<h3>Teste gratuito</h3>\n<p>O plano anual pode incluir um teste gratuito de 7 dias, uma vez por conta Apple. Se não cancelares pelo menos 24 horas antes do fim do teste, a subscrição anual começa e é cobrada no fim dos 7 dias. Se cancelares durante o teste, não pagas nada e manténs o Premium até ao fim do teste. A app envia-te uma notificação na véspera, se tiveres as notificações ligadas.</p>\n<h3>Subscrições</h3>\n<ul>\n<li>O pagamento é cobrado na tua conta Apple quando confirmas a compra.</li>\n<li>A subscrição renova-se automaticamente pelo mesmo período e preço, a não ser que a canceles pelo menos 24 horas antes do fim do período atual.</li>\n<li>A renovação é cobrada nas 24 horas antes do fim do período.</li>\n<li>Podes gerir e cancelar as subscrições em Definições › [o teu nome] › Subscrições, no iPhone. Cancelar não devolve o período já pago, mas manténs o Premium até ao fim dele.</li>\n<li>Para restaurar compras num iPhone novo, usa «Restaurar compras» na página Premium da app.</li>\n</ul>\n<h3>Reembolsos</h3>\n<p>As compras são feitas e cobradas pela Apple, por isso os reembolsos são pedidos à Apple em <a href='https://reportaproblem.apple.com' rel='noopener'>reportaproblem.apple.com</a>, segundo as regras dela. Isto não limita os teus direitos enquanto consumidor ao abrigo da lei portuguesa e europeia.</p>\n<h2>Os teus dados</h2>\n<p>Os teus registos ficam nos teus aparelhos e, se tiveres a sincronização ligada, no teu iCloud, como explica a <a href='{{@base}}privacy'>política de privacidade</a>. Como não guardamos cópias, não conseguimos recuperar dados que apagues ou percas. Para os guardares, mantém a sincronização com iCloud ou as cópias de segurança ligadas, ou exporta-os em Definições › Dados.</p>\n<h2>Alterações e disponibilidade</h2>\n<p>Podemos melhorar, mudar ou retirar funcionalidades. Se uma mudança tirar algo importante que pagaste, procuraremos dar-te uma alternativa razoável. Podemos também atualizar estes termos; a data no topo indica a versão em vigor, e mudanças importantes serão avisadas na app.</p>\n<h2>Responsabilidade</h2>\n<p>A app é fornecida tal como está. Fazemos o possível para que funcione bem, mas não garantimos que nunca falhe, que os lembretes cheguem sempre a horas ou que os dados nunca se percam. Na medida permitida por lei, não somos responsáveis por danos indiretos resultantes do uso da app. Nada nestes termos exclui responsabilidades que a lei não permita excluir, nem os teus direitos legais como consumidor.</p>\n<h2>Lei aplicável e litígios</h2>\n<p>Estes termos regem-se pela lei portuguesa. Em caso de litígio, podes recorrer a um centro de arbitragem de conflitos de consumo; a lista está no <a href='https://www.consumidor.gov.pt' rel='noopener'>Portal do Consumidor</a>. Tens também acesso ao <a href='https://www.livroreclamacoes.pt' rel='noopener'>Livro de Reclamações Eletrónico</a>.</p>\n<h2>Apple</h2>\n<p>Estes termos são entre ti e Eduardo Fernandes da Costa, não com a Apple. A Apple não é responsável pela app nem pelo seu suporte, e não tem obrigações de manutenção ou de garantia além das previstas na lei e nas regras da App Store. iPhone, Siri e App Store são marcas da Apple Inc.</p>"
+    "body": "<h2>Quem somos e o que são estes termos</h2>\n<p>Estes termos regem a utilização da app Cactoo («a app»), desenvolvida por <a href='https://eduardofercosta.com' rel='author'>Eduardo Fernandes da Costa</a>. Ao descarregar ou usar a app, aceitas estes termos e o <a href='https://www.apple.com/legal/internet-services/itunes/dev/stdeula/' rel='noopener'>Contrato de Licença de Utilizador Final padrão da Apple</a>, que se aplica em tudo o que estes termos não disserem. Contacto: <a href='mailto:support@cactooapp.com'>support@cactooapp.com</a>.</p>\n<h2>Não é aconselhamento médico</h2>\n<p>A Cactoo ajuda-te a lembrar de beber água e de te levantares durante o trabalho. As metas que sugere são indicativas e não substituem a opinião de um profissional de saúde. Se tens uma condição médica (por exemplo, problemas renais ou cardíacos, ou uma restrição de líquidos), segue as indicações do teu médico. A contagem de passos e de tempo sentado depende do iPhone e pode não ser exata.</p>\n<h2>A tua licença</h2>\n<p>Damos-te uma licença pessoal, não exclusiva e intransmissível para usar a app nos dispositivos Apple que controlas, nos termos das regras da App Store. Não podes copiar, modificar, descompilar ou revender a app, nem usá-la de forma ilegal. O cacto, as ilustrações, as frases e o resto do conteúdo da app pertencem a Eduardo Fernandes da Costa.</p>\n<h2>Versão gratuita</h2>\n<p>A versão gratuita inclui as funcionalidades principais (água, pausas, o cacto, lembretes, widgets, atalhos da Siri, a app do Apple Watch e a sincronização com iCloud), sem anúncios e sem prazo.</p>\n<h2>Premium</h2>\n<p>O Premium desbloqueia funcionalidades extra, como o histórico completo, os alarmes, mais aparências para o cacto, ícones alternativos e estatísticas. Há duas opções:</p>\n<table>\n<thead><tr><th scope='col'>Plano</th><th scope='col'>Preço em Portugal</th><th scope='col'>Duração</th></tr></thead>\n<tbody>\n<tr><td>Mensal</td><td>1,99 €</td><td>Renova-se todos os meses</td></tr>\n<tr><td>Anual</td><td>9,99 €</td><td>Renova-se todos os anos. Inclui 7 dias grátis na primeira subscrição</td></tr>\n</tbody>\n</table>\n<p>Os preços incluem IVA e podem variar noutros países e moedas; o preço que vale é o que a App Store te mostrar antes de confirmares a compra.</p>\n<h3>Teste gratuito</h3>\n<p>O plano anual pode incluir um teste gratuito de 7 dias, uma vez por conta Apple. Se não cancelares pelo menos 24 horas antes do fim do teste, a subscrição anual começa e é cobrada no fim dos 7 dias. Se cancelares durante o teste, não pagas nada e manténs o Premium até ao fim do teste. A app envia-te uma notificação na véspera, se tiveres as notificações ligadas.</p>\n<h3>Subscrições</h3>\n<ul>\n<li>O pagamento é cobrado na tua conta Apple quando confirmas a compra.</li>\n<li>A subscrição renova-se automaticamente pelo mesmo período e preço, a não ser que a canceles pelo menos 24 horas antes do fim do período atual.</li>\n<li>A renovação é cobrada nas 24 horas antes do fim do período.</li>\n<li>Podes gerir e cancelar as subscrições em Definições › [o teu nome] › Subscrições, no iPhone. Cancelar não devolve o período já pago, mas manténs o Premium até ao fim dele.</li>\n<li>Para restaurar compras num iPhone novo, usa «Restaurar compras» na página Premium da app.</li>\n</ul>\n<h3>Reembolsos</h3>\n<p>As compras são feitas e cobradas pela Apple, por isso os reembolsos são pedidos à Apple em <a href='https://reportaproblem.apple.com' rel='noopener'>reportaproblem.apple.com</a>, segundo as regras dela. Isto não limita os teus direitos enquanto consumidor ao abrigo da lei portuguesa e europeia.</p>\n<h2>Os teus dados</h2>\n<p>Os teus registos ficam nos teus aparelhos e, se tiveres a sincronização ligada, no teu iCloud, como explica a <a href='{{@base}}privacy'>política de privacidade</a>. Como não guardamos cópias, não conseguimos recuperar dados que apagues ou percas. Para os guardares, mantém a sincronização com iCloud ou as cópias de segurança ligadas, ou exporta-os em Definições › Dados.</p>\n<h2>Alterações e disponibilidade</h2>\n<p>Podemos melhorar, mudar ou retirar funcionalidades. Se uma mudança tirar algo importante que pagaste, procuraremos dar-te uma alternativa razoável. Podemos também atualizar estes termos; a data no topo indica a versão em vigor, e mudanças importantes serão avisadas na app.</p>\n<h2>Responsabilidade</h2>\n<p>A app é fornecida tal como está. Fazemos o possível para que funcione bem, mas não garantimos que nunca falhe, que os lembretes cheguem sempre a horas ou que os dados nunca se percam. Na medida permitida por lei, não somos responsáveis por danos indiretos resultantes do uso da app. Nada nestes termos exclui responsabilidades que a lei não permita excluir, nem os teus direitos legais como consumidor.</p>\n<h2>Lei aplicável e litígios</h2>\n<p>Estes termos regem-se pela lei portuguesa. Em caso de litígio, podes recorrer a um centro de arbitragem de conflitos de consumo; a lista está no <a href='https://www.consumidor.gov.pt' rel='noopener'>Portal do Consumidor</a>. Tens também acesso ao <a href='https://www.livroreclamacoes.pt' rel='noopener'>Livro de Reclamações Eletrónico</a>.</p>\n<h2>Apple</h2>\n<p>Estes termos são entre ti e Eduardo Fernandes da Costa, não com a Apple. A Apple não é responsável pela app nem pelo seu suporte, e não tem obrigações de manutenção ou de garantia além das previstas na lei e nas regras da App Store. iPhone, Siri e App Store são marcas da Apple Inc.</p>"
   },
   "js": {
     "lines": {

@@ -229,7 +229,8 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.1); }
 .switch button[aria-pressed="true"] { background: var(--ink); color: #fff; }
 .switch .save { color: var(--cactus); }
 .switch button[aria-pressed="true"] .save { color: var(--cactus-light); }
-.plans { margin-top: 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: stretch; }
+.plans { margin-top: 36px; display: grid; grid-template-columns: 1fr 1.45fr; gap: 16px; align-items: stretch; }
+.plan--dark ul { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
 .plan { display: flex; flex-direction: column; padding: 28px; border-radius: var(--r-lg); background: var(--card); }
 .plan-head { display: flex; align-items: center; gap: 12px; }
 .plan-head img { width: 44px; height: 55px; object-fit: contain; }
@@ -336,7 +337,7 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.1); }
 .store-badge--gp .soon, .store-badge--beta .soon { position: absolute; top: -15px; right: -12px; padding: 3px 9px; border-radius: 999px; background: var(--gold); color: var(--gold-ink); font-size: 11px; font-weight: 700; letter-spacing: .02em; line-height: 1.3; white-space: nowrap; box-shadow: 0 2px 6px rgba(0, 0, 0, .18); pointer-events: none; }
 .hero .note { margin-top: 12px; }
 
-/* ---------- A day with Picos ---------- */
+/* ---------- A day with Cactoo ---------- */
 .timeline { position: relative; margin-top: 52px; padding: 34px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; list-style: none; }
 /* The working day as a track: 9h to 18h, coloured by how the cactus feels */
 .timeline::before { content: ""; position: absolute; top: 9px; left: 12.5%; right: 12.5%; height: 4px; border-radius: 2px; background: linear-gradient(90deg, var(--water-light), var(--terracotta-light) 38%, var(--ink-dim) 62%, var(--gold) 100%); }
@@ -431,7 +432,8 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.1); }
   .try-card { grid-template-columns: 1fr; }
   .mini { grid-template-columns: repeat(2, 1fr); }
   .pricing-top { grid-template-columns: 1fr; }
-  .plans { grid-template-columns: 1fr; max-width: 560px; }
+  .plans { grid-template-columns: 1fr 1.2fr; }
+  .plan--dark ul { grid-template-columns: 1fr; }
   .privacy-band, .faq { grid-template-columns: 1fr; }
   .foot-top { grid-template-columns: 1fr 1fr; }
   .doc .layout { grid-template-columns: 1fr; }
@@ -440,6 +442,7 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.1); }
 
 /* ---------- Phone ---------- */
 @media (max-width: 640px) {
+  .plans { grid-template-columns: 1fr; }
   body { font-size: 16px; }
   .nav-links a:not(.pill) { display: none; }
   .hero h1 { font-size: 9.2vw; }
@@ -468,7 +471,7 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.1); }
   .panel h3 { font-size: 24px; }
   .panel .media .phone { width: 200px; }
   .panel .media .widget { margin-bottom: 24px; }
-  /* A day with Picos: the text gets more of the width */
+  /* A day with Cactoo: the text gets more of the width */
   .moment .art { width: 84px; place-items: center; }
   .moment .art img { width: 76px; transform: none; }
   .moment h3 { margin-top: 8px; font-size: 17px; }
