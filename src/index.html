@@ -9,6 +9,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Eduardo Fernandes da Costa">
   <meta name="theme-color" content="#0E0E0D">
+  <meta name="apple-itunes-app" content="app-id={{@as_id}}">
   <meta name="color-scheme" content="dark light">
   <link rel="canonical" href="{{@url}}">
 {{@alternates}}
@@ -61,6 +62,7 @@
       "description": {{json:ld.desc}},
       "operatingSystem": {{json:ld.os}},
       "applicationCategory": "HealthApplication",
+      "downloadUrl": "{{@as_url}}",
       "applicationSubCategory": {{json:ld.subcat}},
       "inLanguage": ["pt-PT", "en"],
       "image": "{{@og}}",
@@ -394,7 +396,7 @@
       <p class="sub reveal">{{final.sub}}</p>
       <div class="actions reveal">
         <a class="pill pill--green" href="#try">{{final.again}}</a>
-        <a class="pill pill--dark" href="mailto:support@cactooapp.com?subject={{url:final.subject}}">{{final.notify}}</a>
+        <a class="pill pill--dark" href="{{@as_url}}" target="_blank" rel="noopener">{{final.get}}</a>
       </div>
       <div class="stores reveal" aria-label="{{stores.label}}">
         {{@as_open}}<img src="/img/badges/app-store-{{@lang}}.svg" alt="" width="{{@as_w}}" height="48" loading="lazy">{{@as_close}}

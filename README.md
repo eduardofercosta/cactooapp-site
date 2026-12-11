@@ -36,5 +36,6 @@ A escolha no menu de línguas fica guardada no browser (`localStorage`), e não 
 - `404.html` e `.htaccess`: página de erro, redirecionamentos dos endereços antigos
   (`/privacidade.html` → `/pt/privacy`, `/termos.html` → `/pt/terms`) e endereços sem `.html` (`/pt/privacy` serve `pt/privacy.html`; quem pede `.html` é redirecionado), compressão, cache
   e cabeçalhos de segurança. `src/`, `i18n/` e `build.py` não são servidos.
-- Quando a app sair: pôr o link da App Store nos botões `#app-store` e acrescentar
-  `<meta name="apple-itunes-app" content="app-id=…">` no `<head>` de `src/index.html`.
+- A app está na App Store desde 2026-12-10: `APP_STORE_ID` em `build.py` liga os botões `#app-store`,
+  o botão final e o `downloadUrl` do JSON-LD, e preenche o `apple-itunes-app` (faixa do Safari no iPhone).
+  Para voltar a mostrar uma beta, põe o link em `TESTFLIGHT_URL`.

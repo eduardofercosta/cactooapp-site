@@ -48,11 +48,11 @@
     "h1b": "もっと立ち上がろう。",
     "sub": "ちょっぴり皮肉屋なデスクのサボテン。水を飲み忘れると枯れて、座りっぱなしだと眠ってしまいます。",
     "cta": "サボテンを試す",
-    "note": "iPhone・iPad・Mac（iOS 17以降）にまもなく登場。Apple Watchアプリ付きです。Android版はその後に登場します。",
+    "note": "iPhone・iPad・Mac（iOS 17以降）で配信中。Apple Watchアプリ付きです。Android版はその後に登場します。",
     "phone_alt": "Cactooの「今日」画面：サボテン、水2,000 mlのうち1,250 ml、休憩6回のうち3回"
   },
   "stores": {
-    "as": "App Storeでまもなく配信",
+    "as": "App Storeからダウンロード",
     "gp": "Google Playでまもなく配信",
     "label": "ストア",
     "soon": "近日公開",
@@ -237,10 +237,9 @@
   "final": {
     "h2a": "あなたのサボテンが",
     "h2b": "待っています。",
-    "sub": "CactooはまもなくApp Storeに、その後Google Playに登場します。それまでは、コップ1杯の水をどうぞ。サボテンも喜びます。",
+    "sub": "CactooはApp Storeで配信中です。Google Play版はその後に登場します。ダウンロードしたら、コップ1杯の水をどうぞ。サボテンも喜びます。",
     "again": "もう一度試す",
-    "notify": "配信開始を知らせて",
-    "subject": "Cactooの配信開始を知らせてください"
+    "get": "Cactooをダウンロード"
   },
   "foot": {
     "tagline": "水を飲んで、立ち上がる習慣をくれるデスクのサボテン。",

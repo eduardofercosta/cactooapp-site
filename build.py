@@ -19,7 +19,10 @@ SITE = "https://cactooapp.com"
 UPDATED = "2026-12-01"
 # TestFlight public link (https://testflight.apple.com/join/XXXXXXXX). While it is set, the
 # App Store badges open it and wear a "Beta" tag; leave empty to show the plain badge.
-TESTFLIGHT_URL = "https://testflight.apple.com/join/Ws4kux19"
+TESTFLIGHT_URL = ""
+# App Store page. When set (and TESTFLIGHT_URL is empty), the App Store badges link to it.
+APP_STORE_ID = "6843737029"
+APP_STORE_URL = f"https://apps.apple.com/app/id{APP_STORE_ID}" if APP_STORE_ID else ""
 
 # code, <html lang>, Open Graph locale, name in its own language
 LANGS = [
@@ -149,8 +152,13 @@ def main():
             "@og": f"{SITE}/img/og/{code}.png?v={art}",
             "@as_w": badge_width(code),
             "@as_open": (f'<a class="store-badge store-badge--beta" href="{TESTFLIGHT_URL}" target="_blank" rel="noopener" aria-label="{html.escape(plain(words["stores"]["beta"]))}">'
-                         if TESTFLIGHT_URL else f'<span class="store-badge" role="img" aria-label="{html.escape(plain(words["stores"]["as"]))}">'),
-            "@as_close": ('<span class="soon" aria-hidden="true" translate="no">Beta</span></a>' if TESTFLIGHT_URL else "</span>"),
+                         if TESTFLIGHT_URL else
+                         f'<a class="store-badge store-badge--live" href="{APP_STORE_URL}" target="_blank" rel="noopener" aria-label="{html.escape(plain(words["stores"]["as"]))}">'
+                         if APP_STORE_URL else f'<span class="store-badge" role="img" aria-label="{html.escape(plain(words["stores"]["as"]))}">'),
+            "@as_close": ('<span class="soon" aria-hidden="true" translate="no">Beta</span></a>' if TESTFLIGHT_URL
+                          else "</a>" if APP_STORE_URL else "</span>"),
+            "@as_url": TESTFLIGHT_URL or APP_STORE_URL or "#app-store",
+            "@as_id": APP_STORE_ID,
             "@alternates": alternates,
             "@langmenu": lang_menu(code, page, words),
             "@langlist": "".join(

@@ -48,11 +48,11 @@
     "h1b": "Levanta-te mais vezes.",
     "sub": "Um cacto de escritório, um bocado sarcástico, que seca quando te esqueces de beber e adormece quando ficas sentado demasiado tempo.",
     "cta": "Experimentar o cacto",
-    "note": "Em breve no iPhone, no iPad e no Mac (iOS 17 ou mais recente), com app para o Apple Watch. A versão Android vem a seguir.",
+    "note": "Já disponível no iPhone, no iPad e no Mac (iOS 17 ou mais recente), com app para o Apple Watch. A versão Android vem a seguir.",
     "phone_alt": "O ecrã Hoje da Cactoo: o cacto, 1250 de 2000 ml de água e 3 de 6 pausas"
   },
   "stores": {
-    "as": "Em breve na App Store",
+    "as": "Descarregar na App Store",
     "gp": "Em breve no Google Play",
     "label": "Lojas",
     "soon": "Em breve",
@@ -237,10 +237,9 @@
   "final": {
     "h2a": "O teu cacto",
     "h2b": "está à espera.",
-    "sub": "A Cactoo chega em breve à App Store e depois ao Google Play. Até lá, vai beber um copo de água. Ele agradece.",
+    "sub": "A Cactoo já está na App Store, e o Google Play vem a seguir. Descarrega-a e vai beber um copo de água. Ele agradece.",
     "again": "Voltar a experimentar",
-    "notify": "Avisa-me quando chegar",
-    "subject": "Avisa-me quando a Cactoo chegar"
+    "get": "Descarregar a Cactoo"
   },
   "foot": {
     "tagline": "O cacto de escritório que te põe a beber água e a levantar.",

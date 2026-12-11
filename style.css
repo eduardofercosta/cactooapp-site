@@ -330,10 +330,10 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.1); }
 .store-badge img { height: 48px; width: auto; }
 /* Google's PNG has its clear space built in: scale it so the black shapes match */
 .store-badge--gp img { height: 63px; margin: 0 -6px; }
-.store-badge--gp, .store-badge--beta { position: relative; }
-.store-badge--beta { transition: transform .2s var(--ease); }
-.store-badge--beta:hover { transform: translateY(-2px); }
-.store-badge--beta:active { transform: scale(.97); }
+.store-badge--gp, .store-badge--beta, .store-badge--live { position: relative; }
+.store-badge--beta, .store-badge--live { transition: transform .2s var(--ease); }
+.store-badge--beta:hover, .store-badge--live:hover { transform: translateY(-2px); }
+.store-badge--beta:active, .store-badge--live:active { transform: scale(.97); }
 .store-badge--gp .soon, .store-badge--beta .soon { position: absolute; top: -15px; right: -12px; padding: 3px 9px; border-radius: 999px; background: var(--gold); color: var(--gold-ink); font-size: 11px; font-weight: 700; letter-spacing: .02em; line-height: 1.3; white-space: nowrap; box-shadow: 0 2px 6px rgba(0, 0, 0, .18); pointer-events: none; }
 .hero .note { margin-top: 12px; }
 

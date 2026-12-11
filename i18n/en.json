@@ -48,11 +48,11 @@
     "h1b": "Stand up more often.",
     "sub": "A slightly sarcastic desk cactus that dries out when you forget to drink and falls asleep when you sit for too long.",
     "cta": "Try the cactus",
-    "note": "Coming soon to iPhone, iPad and Mac (iOS 17 or later), with an Apple Watch app. Android comes next.",
+    "note": "Now on iPhone, iPad and Mac (iOS 17 or later), with an Apple Watch app. Android comes next.",
     "phone_alt": "The Cactoo Today screen: the cactus, 1,250 of 2,000 ml of water and 3 of 6 breaks"
   },
   "stores": {
-    "as": "Coming soon to the App Store",
+    "as": "Download on the App Store",
     "gp": "Coming soon to Google Play",
     "label": "Stores",
     "soon": "Soon",
@@ -237,10 +237,9 @@
   "final": {
     "h2a": "Your cactus",
     "h2b": "is waiting.",
-    "sub": "Cactoo is coming soon to the App Store, then Google Play. Until then, go and drink a glass of water. It’ll thank you.",
+    "sub": "Cactoo is now on the App Store, and Google Play comes next. Download it, then go and drink a glass of water. It’ll thank you.",
     "again": "Try it again",
-    "notify": "Tell me when it’s out",
-    "subject": "Tell me when Cactoo is out"
+    "get": "Download Cactoo"
   },
   "foot": {
     "tagline": "The desk cactus that gets you drinking water and standing up.",

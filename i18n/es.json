@@ -48,11 +48,11 @@
     "h1b": "Levántate más a menudo.",
     "sub": "Un cactus de escritorio, un poco sarcástico, que se seca cuando olvidas beber y se duerme cuando pasas demasiado tiempo sentado.",
     "cta": "Probar el cactus",
-    "note": "Muy pronto en iPhone, iPad y Mac (iOS 17 o posterior), con app para el Apple Watch. La versión para Android llegará después.",
+    "note": "Ya disponible en iPhone, iPad y Mac (iOS 17 o posterior), con app para el Apple Watch. La versión para Android llegará después.",
     "phone_alt": "La pantalla Hoy de Cactoo: el cactus, 1250 de 2000 ml de agua y 3 de 6 pausas"
   },
   "stores": {
-    "as": "Muy pronto en App Store",
+    "as": "Descárgalo en App Store",
     "gp": "Muy pronto en Google Play",
     "label": "Tiendas",
     "soon": "Pronto",
@@ -237,10 +237,9 @@
   "final": {
     "h2a": "Tu cactus",
     "h2b": "te está esperando.",
-    "sub": "Cactoo llega muy pronto a App Store y después a Google Play. Mientras tanto, ve a beber un vaso de agua. Él te lo agradece.",
+    "sub": "Cactoo ya está en App Store, y Google Play llegará después. Descárgala y ve a beber un vaso de agua. Él te lo agradece.",
     "again": "Volver a probar",
-    "notify": "Avísame cuando salga",
-    "subject": "Avísame cuando salga Cactoo"
+    "get": "Descargar Cactoo"
   },
   "foot": {
     "tagline": "El cactus de escritorio que te hace beber agua y levantarte.",

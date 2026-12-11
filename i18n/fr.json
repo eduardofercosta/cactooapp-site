@@ -48,11 +48,11 @@
     "h1b": "Lève-toi plus souvent.",
     "sub": "Un cactus de bureau, un brin sarcastique, qui se dessèche quand tu oublies de boire et s’endort quand tu restes assis trop longtemps.",
     "cta": "Essayer le cactus",
-    "note": "Bientôt sur iPhone, iPad et Mac (iOS 17 ou ultérieur), avec une app pour l’Apple Watch. La version Android suivra.",
+    "note": "Disponible sur iPhone, iPad et Mac (iOS 17 ou ultérieur), avec une app pour l’Apple Watch. La version Android suivra.",
     "phone_alt": "L’écran Aujourd’hui de Cactoo : le cactus, 1 250 ml d’eau sur 2 000 et 3 pauses sur 6"
   },
   "stores": {
-    "as": "Bientôt sur l’App Store",
+    "as": "Télécharger dans l’App Store",
     "gp": "Bientôt sur Google Play",
     "label": "Boutiques",
     "soon": "Bientôt",
@@ -237,10 +237,9 @@
   "final": {
     "h2a": "Ton cactus",
     "h2b": "t’attend.",
-    "sub": "Cactoo arrive bientôt sur l’App Store, puis sur Google Play. En attendant, va boire un verre d’eau. Il te remercie.",
+    "sub": "Cactoo est disponible sur l’App Store, et Google Play suivra. Télécharge-la, puis va boire un verre d’eau. Il te remercie.",
     "again": "Essayer à nouveau",
-    "notify": "Préviens-moi à la sortie",
-    "subject": "Préviens-moi quand Cactoo sort"
+    "get": "Télécharger Cactoo"
   },
   "foot": {
     "tagline": "Le cactus de bureau qui te fait boire de l’eau et te lever.",

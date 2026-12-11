@@ -48,11 +48,11 @@
     "h1b": "Steh öfter auf.",
     "sub": "Ein leicht sarkastischer Bürokaktus, der austrocknet, wenn du das Trinken vergisst, und einschläft, wenn du zu lange sitzt.",
     "cta": "Kaktus ausprobieren",
-    "note": "Bald für iPhone, iPad und Mac (iOS 17 oder neuer), mit App für die Apple Watch. Android folgt danach.",
+    "note": "Jetzt für iPhone, iPad und Mac (iOS 17 oder neuer), mit App für die Apple Watch. Android folgt danach.",
     "phone_alt": "Der Heute-Bildschirm von Cactoo: der Kaktus, 1.250 von 2.000 ml Wasser und 3 von 6 Pausen"
   },
   "stores": {
-    "as": "Bald im App Store",
+    "as": "Laden im App Store",
     "gp": "Bald bei Google Play",
     "label": "Stores",
     "soon": "Bald",
@@ -237,10 +237,9 @@
   "final": {
     "h2a": "Dein Kaktus",
     "h2b": "wartet auf dich.",
-    "sub": "Cactoo kommt bald in den App Store und danach zu Google Play. Bis dahin: Trink ein Glas Wasser. Er dankt es dir.",
+    "sub": "Cactoo ist jetzt im App Store, Google Play folgt. Lade sie herunter und trink ein Glas Wasser. Er dankt es dir.",
     "again": "Nochmal ausprobieren",
-    "notify": "Sag mir Bescheid",
-    "subject": "Sag mir Bescheid, wenn Cactoo erscheint"
+    "get": "Cactoo laden"
   },
   "foot": {
     "tagline": "Der Bürokaktus, der dich zum Trinken und Aufstehen bringt.",
